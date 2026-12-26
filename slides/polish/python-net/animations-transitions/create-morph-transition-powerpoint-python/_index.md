@@ -81,6 +81,7 @@ Zapisz swoją pracę:
 ```python
     # Zapisz prezentację w określonym katalogu wyjściowym.
 presentation.save("YOUR_OUTPUT_DIRECTORY/transition_SupportOfMorphTransition_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

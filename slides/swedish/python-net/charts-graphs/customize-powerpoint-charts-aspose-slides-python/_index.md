@@ -68,7 +68,7 @@ Den här funktionen förbättrar läsbarheten genom att låta dig justera tecken
    
    Lägg till ett diagram i din presentationsbild på en angiven position och med en angiven dimension.
    
-   ```python
+```python
 klass Presentationsexempel(Presentationsexempel):
     def add_chart(själv):
         med slides.Presentation() som pres:
@@ -81,7 +81,7 @@ klass Presentationsexempel(Presentationsexempel):
    
    Adjust the font size of the legend to improve legibility.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def customize_legend(self):
         with slides.Presentation() as pres:
@@ -97,7 +97,7 @@ class PresentationExample(PresentationExample):
    
    Spara ändringarna för att säkerställa att dina ändringar tillämpas.
    
-   ```python
+```python
 klass Presentationsexempel(Presentationsexempel):
     def spara_presentation(själv, sökväg):
         med slides.Presentation() som pres:
@@ -120,7 +120,7 @@ Customizing the vertical axis range allows you to better control how data is dis
    
    Similar to setting up for legend customization, start by adding your chart.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def add_chart(self):
         with slides.Presentation() as pres:
@@ -133,7 +133,7 @@ class PresentationExample(PresentationExample):
    
    Ange anpassade minimi- och maximivärden för den vertikala axeln.
    
-   ```python
+```python
 klass Presentationsexempel(Presentationsexempel):
     def anpassa_axel(själv):
         med slides.Presentation() som pres:
@@ -153,7 +153,7 @@ klass Presentationsexempel(Presentationsexempel):
    
    Ensure your changes are stored.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def save_presentation(self, file_path):
         with slides.Presentation() as pres:

@@ -147,7 +147,7 @@ A diagram adatpontjainak törléséhez nyissa meg a PPTX‑et a `new Presentatio
 ### Lépésről‑lépésre megvalósítás
 
 1. **Töltse be a prezentációt** – hozzon létre egy `Presentation` példányt, amely a forrásfájlra mutat.  
-   ```xml
+```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -157,12 +157,12 @@ A diagram adatpontjainak törléséhez nyissa meg a PPTX‑et a `new Presentatio
 ```
 
 2. **Érje el a diát és a diagramot** – szerezze be a diát (általában index 0), és castolja az első alakzatot `IChart`‑ra.  
-   ```gradle
+```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
 3. **Iteráljon a cél sorozaton** – válassza ki a törölni kívánt sorozatot (pl. `chart.getChartData().getSeries().get_Item(0)`), és iteráljon az adatpontjain, mindkét X és Y cella értékét `null`‑ra állítva.  
-   ```java
+```java
 import com.aspose.slides.*;
 
 public class ChartManipulation {

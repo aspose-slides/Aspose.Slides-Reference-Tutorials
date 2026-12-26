@@ -99,7 +99,7 @@ Cette fonctionnalité vous permet de dupliquer une diapositive d'un fichier Powe
    
    Utilisez le `insert_clone` méthode pour dupliquer une diapositive spécifique de la présentation source vers la position souhaitée dans la destination :
    
-   ```python
+```python
 définition insert_cloned_slide(destination, source, index) :
     slide_collection = destination.slides
     # Insérer la deuxième diapositive de la source à l'index 1 de la destination

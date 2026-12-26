@@ -114,6 +114,7 @@ Ini mendefinisikan rentang Unicode untuk emoji.
 ##### Langkah 2: Buat Aturan Fallback
 ```csharp
 string[] fontNamesEmoji = { "Segoe UI Emoji, Segoe UI Symbol\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

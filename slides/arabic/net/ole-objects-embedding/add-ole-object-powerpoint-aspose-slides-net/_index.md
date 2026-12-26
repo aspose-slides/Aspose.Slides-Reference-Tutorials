@@ -115,6 +115,7 @@ oleFrame.IsObjectIcon = true;
 ```csharp
 string outputDir = \@"YOUR_OUTPUT_DIRECTORY";
 pres.Save(outputDir + "SetFileTypeForAnEmbeddingObject.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

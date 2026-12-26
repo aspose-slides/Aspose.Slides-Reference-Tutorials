@@ -128,6 +128,7 @@ Presentation presentation = new Presentation();
    変更が保存されていることを確認します。
    ```csharp
    pres.Save(dataDir + "/ModifiedPresentation.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

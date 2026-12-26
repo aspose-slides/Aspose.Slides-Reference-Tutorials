@@ -134,6 +134,7 @@ Este segmento processa cada ponto de dados para calcular sua porcentagem do tota
 def save_presentation(presentation, output_directory):
     # Salve sua apresentação com modificações
     presentation.save(f"{output_directory}/charts_display_percentage_as_labels_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

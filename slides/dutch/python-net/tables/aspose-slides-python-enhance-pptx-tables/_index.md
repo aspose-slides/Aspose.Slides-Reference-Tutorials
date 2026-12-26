@@ -78,13 +78,13 @@ portion_format.font_height = 25  # Set desired font height in points
 
 # Apply the text formatting to the table
 table.set_text_format(portion_format)
-```
 
 #### Stap 3: Sla uw presentatie op
 Nadat u de wijzigingen hebt aangebracht, slaat u uw presentatie op met een nieuwe bestandsnaam:
 
 ```python
 presentation.save("YOUR_OUTPUT_DIRECTORY/tables_set_font_height_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -82,6 +82,7 @@ Ta funkcja umożliwia dostosowanie krycia efektu cienia zastosowanego do tekstu 
 Załaduj plik programu PowerPoint za pomocą Aspose.Slides dla .NET.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -84,7 +84,7 @@ Célunk, hogy egy dián belüli adott alakzatokat az alternatív szöveg attrib�
 
 2. **Az alakzatkereső függvény definiálása**
    Hozz létre egy függvényt, amely adott alternatív szöveggel rendelkező alakzatokat keres:
-   ```python
+```python
 def alakzat_keresés(dia, alt_szöveg):
     """
     Alakzat keresése a megadott alternatív szöveggel.
@@ -104,7 +104,7 @@ def alakzat_keresés(dia, alt_szöveg):
 
 3. **Locate a Shape within a Slide**
    Implement a function to locate and print details of the shape:
-   ```python
+```python
 def find_shape_in_slide(presentation_path, slide_index=0):
     """
     Locate a shape within a specified slide of a presentation.

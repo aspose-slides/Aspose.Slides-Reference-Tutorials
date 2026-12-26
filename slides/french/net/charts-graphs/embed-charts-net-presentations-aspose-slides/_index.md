@@ -98,6 +98,7 @@ Passons en revue les étapes pour créer et ajouter un graphique à votre prése
 1. **Aperçu**: Enregistrez la présentation dans un fichier après avoir ajouté le graphique.
    ```csharp
    pres.Save("YOUR_DOCUMENT_DIRECTORY\\Chart_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

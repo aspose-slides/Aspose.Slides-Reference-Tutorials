@@ -130,7 +130,7 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 1. **ライブラリのインストール** – Maven または Gradle を使用するか、[Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/) から直接ダウンロードします。  
 2. **ライセンス取得** – [Temporary License](https://purchase.aspose.com/temporary-license/) で無料トライアルを開始し、本番環境では [Purchase Aspose.Slides](https://purchase.aspose.com/buy) から正式ライセンスにアップグレードします。  
 3. **基本的な初期化** – 新しい `Presentation` オブジェクトを作成し、必要に応じてスライドをロードまたは作成します。  
-   ```java
+```java
 import com.aspose.slides.*;
 
 Presentation pres = new Presentation();

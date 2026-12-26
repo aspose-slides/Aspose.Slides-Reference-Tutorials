@@ -53,7 +53,7 @@ setup_aspose()
 Tüm özelliklerin kilidini açmak için şu adımları izleyin:
 1. **Geçici Lisans İndir**Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/).
 2. **Lisansı Uygula**:
-   ```python
+```python
 aspose.slides'tan Lisansı içe aktar
 
 def apply_license():

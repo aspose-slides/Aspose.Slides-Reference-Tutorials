@@ -134,6 +134,7 @@ Dieses Segment verarbeitet jeden Datenpunkt, um seinen Prozentsatz vom Gesamtwer
 def save_presentation(presentation, output_directory):
     # Speichern Sie Ihre Präsentation mit Änderungen
     presentation.save(f"{output_directory}/charts_display_percentage_as_labels_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

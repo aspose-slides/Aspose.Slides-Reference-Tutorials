@@ -77,7 +77,7 @@ presentation = slides.Presentation()
 1. **加载源演示文稿：**
    加载您的原始演示文稿文件以访问其属性和内容。
    
-   ```python
+```python
 data_dir =“您的文档目录/”
 out_dir =“您的输出目录/”
 
@@ -89,7 +89,7 @@ out_dir =“您的输出目录/”
 2. **Create an Auxiliary Presentation:**
    This is where you'll clone your slides.
 
-   ```python
+```python
 with slides.Presentation() as aux_presentation:
     ...
 ```
@@ -97,7 +97,7 @@ with slides.Presentation() as aux_presentation:
 3. **设置幻灯片大小：**
    将辅助演示文稿的幻灯片大小与源幻灯片大小相匹配。
    
-   ```python
+```python
 幻灯片 = 演示文稿.幻灯片[0]
 aux_presentation.slide_size.设置大小（
     演示文稿.幻灯片尺寸.类型，
@@ -108,7 +108,7 @@ aux_presentation.slide_size.设置大小（
 4. **Clone and Modify Slides:**
    Clone a specific slide to the new presentation.
 
-   ```python
+```python
 # Clone the first slide from original to auxiliary presentation
 aux_presentation.slides.insert_clone(0, slide)
 

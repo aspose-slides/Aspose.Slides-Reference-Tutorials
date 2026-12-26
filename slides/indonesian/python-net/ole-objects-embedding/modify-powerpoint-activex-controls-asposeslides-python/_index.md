@@ -59,7 +59,7 @@ Fitur ini memungkinkan Anda memperbarui teks dalam kontrol ActiveX TextBox dan m
 1. **Muat Presentasi**:
    Mulailah dengan memuat presentasi PowerPoint Anda yang berisi kontrol ActiveX.
 
-   ```python
+```python
 def mengubah_kotak_teks_dan_gambar():
     dengan slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") sebagai presentasi:
         slide = presentasi.slides[0]
@@ -67,7 +67,7 @@ def mengubah_kotak_teks_dan_gambar():
 2. **Access the TextBox Control**:
    Access the specific control you intend to modify.
 
-   ```python
+```python
         control = slide.controls[0]
         if control.name == "TextBox1" and control.properties is not None:
             new_text = "Changed text"
@@ -79,7 +79,7 @@ def mengubah_kotak_teks_dan_gambar():
 3. **Buat Gambar Pengganti**:
    Hasilkan gambar untuk menggantikan konten asli selama aktivasi ActiveX.
 
-   ```python
+```python
             import aspose.pydrawing as drawing
 
             # Buat gambar dengan dimensi yang ditentukan
@@ -103,7 +103,7 @@ def mengubah_kotak_teks_dan_gambar():
 4. **Add the Image to Presentation**:
    Finally, add this image as a substitute for the ActiveX control.
 
-   ```python
+```python
                 # Add the created image to presentation images
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
@@ -115,7 +115,7 @@ Perbarui keterangan tombol dalam kontrol ActiveX presentasi Anda, menyediakan ke
 1. **Muat Presentasi**:
    Seperti sebelumnya, mulailah dengan memuat berkas PowerPoint.
 
-   ```python
+```python
 def ubah_keterangan_tombol_dan_gambar():
     dengan slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") sebagai presentasi:
         slide = presentasi.slides[0]
@@ -123,7 +123,7 @@ def ubah_keterangan_tombol_dan_gambar():
 2. **Access the Button Control**:
    Identify and modify the button control's caption.
 
-   ```python
+```python
         control = slide.controls[1]
         if control.name == "CommandButton1" and control.properties is not None:
             new_caption = "MessageBox"
@@ -133,7 +133,7 @@ def ubah_keterangan_tombol_dan_gambar():
 3. **Buat Gambar Pengganti**:
    Hasilkan gambar untuk penggantian visual.
 
-   ```python
+```python
             # Buat bitmap untuk dimensi tombol
             image = drawing.Bitmap(int(control.frame.width), int(control.frame.height))
             with drawing.Graphics.from_image(image) as graphics:
@@ -156,7 +156,7 @@ def ubah_keterangan_tombol_dan_gambar():
 4. **Add the Image to Presentation**:
    Save the newly created image in your presentation.
 
-   ```python
+```python
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
 ### Fitur: Pindahkan Kontrol ActiveX ke Bawah dan Simpan Presentasi
@@ -167,7 +167,7 @@ Pelajari cara memposisikan ulang kontrol ActiveX dalam slide, meningkatkan fleks
 1. **Muat Presentasi**:
    Buka dokumen PowerPoint Anda untuk diedit.
 
-   ```python
+```python
 def pindahkan_aktif_x_kontrol_dan_simpan():
     dengan slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") sebagai presentasi:
         slide = presentasi.slides[0]
@@ -175,7 +175,7 @@ def pindahkan_aktif_x_kontrol_dan_simpan():
 2. **Reposition Controls**:
    Iterate through controls to adjust their positions.
 
-   ```python
+```python
         for ctl in slide.controls:
             frame = ctl.frame
             # Move each control down by 100 points on the y-axis

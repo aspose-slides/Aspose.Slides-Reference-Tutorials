@@ -77,7 +77,7 @@ presentation = slides.Presentation()
 1. **تحميل العرض التقديمي المصدر:**
    قم بتحميل ملف العرض التقديمي الأصلي الخاص بك للوصول إلى خصائصه ومحتواه.
    
-   ```python
+```python
 data_dir = "دليل المستندات الخاص بك/"
 out_dir = "دليل الإخراج الخاص بك/"
 
@@ -89,7 +89,7 @@ out_dir = "دليل الإخراج الخاص بك/"
 2. **Create an Auxiliary Presentation:**
    This is where you'll clone your slides.
 
-   ```python
+```python
 with slides.Presentation() as aux_presentation:
     ...
 ```
@@ -97,7 +97,7 @@ with slides.Presentation() as aux_presentation:
 3. **تعيين حجم الشريحة:**
    قم بمطابقة حجم شريحة العرض التقديمي المساعد مع حجم المصدر.
    
-   ```python
+```python
 الشريحة = العرض التقديمي.الشرائح[0]
 عرض تقديمي إضافي.حجم الشريحة.تعيين الحجم(
     نوع العرض التقديمي، حجم الشريحة،
@@ -108,7 +108,7 @@ with slides.Presentation() as aux_presentation:
 4. **Clone and Modify Slides:**
    Clone a specific slide to the new presentation.
 
-   ```python
+```python
 # Clone the first slide from original to auxiliary presentation
 aux_presentation.slides.insert_clone(0, slide)
 

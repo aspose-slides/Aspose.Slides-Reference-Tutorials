@@ -110,6 +110,7 @@ Nakonec uložte prezentaci s upraveným grafem do nového souboru.
 ```csharp
     // Uložit aktualizovanou prezentaci
     presentation.Save(dataDir + "/ChangeChartCategoryAxis_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

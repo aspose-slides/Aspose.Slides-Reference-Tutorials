@@ -79,6 +79,7 @@ Zdefiniuj, kto dodaje komentarz i gdzie będzie się on pojawiał na slajdzie:
 ```python
 # Dodaj komentarz autor
 author = presentation.comment_authors.add_author("Jawad\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

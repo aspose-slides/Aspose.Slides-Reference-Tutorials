@@ -99,7 +99,7 @@ def load_presentation(file_path):
    
    사용하세요 `insert_clone` 소스 프레젠테이션의 특정 슬라이드를 대상의 원하는 위치로 복제하는 방법:
    
-   ```python
+```python
 def insert_cloned_slide(대상, 소스, 인덱스):
     슬라이드 컬렉션 = 대상.슬라이드
     # 목적지의 인덱스 1에 소스의 두 번째 슬라이드를 삽입합니다.

@@ -85,7 +85,7 @@ document_directory =“您的文档目录/”
 2. **访问幻灯片和图表**
    浏览演示文稿的结构以识别特定图表。
 
-    ```python
+```python
 幻灯片 = pres.slides[0]
 chart = slide.shapes[0] # 假设第一个形状是图表
 ```
@@ -93,7 +93,7 @@ chart = slide.shapes[0] # 假设第一个形状是图表
 3. **Retrieve Data Source Type**
    Check if the chart uses an external workbook as its data source and retrieve relevant details.
 
-    ```python
+```python
 source_type = chart.chart_data.data_source_type
 
 if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
@@ -104,7 +104,7 @@ if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
 4. **保存更改**
    获取必要的数据后，保存您的演示文稿。
 
-    ```python
+```python
 输出目录 = “您的输出目录/”
 pres.save（输出目录 + “charts_data_source_type_property_added_out.pptx”，slides.export.SaveFormat.PPTX）
 ```

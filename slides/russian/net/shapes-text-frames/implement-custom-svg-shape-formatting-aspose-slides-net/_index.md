@@ -95,6 +95,7 @@ public void FormatShape(ISvgShape svgShape, IShape shape)
 {
     // Присвоить уникальный идентификатор на основе его индекса
     svgShape.Id = string.Format("shape-{0}\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

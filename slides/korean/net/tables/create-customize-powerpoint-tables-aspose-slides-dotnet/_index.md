@@ -126,6 +126,7 @@ cell.CellFormat.BorderRight.Width = 5;
 ```csharp
 // 지정된 파일 이름과 형식으로 프레젠테이션을 저장합니다.
 pres.Save("StandardTables_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

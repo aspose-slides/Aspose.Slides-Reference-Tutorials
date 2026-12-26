@@ -109,6 +109,7 @@ Végül mentse el a prezentációt egy megadott könyvtárba:
 
 ```python
 # Mentse el a prezentációt a SmartArt\presentation.save("A_KIMENETI_KÖNYVTÁR/smart_art_organization_chart_layout_out.pptx\ paranccsal
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

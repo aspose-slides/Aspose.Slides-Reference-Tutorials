@@ -125,6 +125,7 @@ Gå igenom varje justeringspunkt och visa hur man hämtar och eventuellt ändrar
 foreach (var adj in shape.Adjustments)
 {
     // Exempel: Console.WriteLine("\ Typ för punkt {0} är \"{1}\"\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

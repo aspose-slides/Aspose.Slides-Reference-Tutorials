@@ -92,6 +92,7 @@ pdfOptions.EmbedFullFonts = true; // يتأكد من تضمين الخطوط ف�
 ```csharp
 // احفظ العرض التقديمي بصيغة PDF مع بيانات OLE.
 presentation.Save(outFilePath + "ExportedPresentation.pdf\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -98,6 +98,7 @@ Crea un flusso di file per scrivere il contenuto della diapositiva in un file SV
 
 ```csharp
 using (FileStream svgStream = new FileStream(dataDir + "/pptxFileName.svg\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

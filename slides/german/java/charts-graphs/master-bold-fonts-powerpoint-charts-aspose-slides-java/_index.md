@@ -128,6 +128,7 @@ Speichern Sie abschließend Ihre Präsentation mit den vorgenommenen Änderungen
 #### Schritt 5: Präsentation speichern
 ```java
 pres.save("YOUR_OUTPUT_DIRECTORY/output.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

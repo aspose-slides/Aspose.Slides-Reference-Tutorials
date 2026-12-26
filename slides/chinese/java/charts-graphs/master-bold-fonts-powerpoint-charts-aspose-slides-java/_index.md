@@ -128,6 +128,7 @@ chart.getChartDataTable().getTextFormat().getPortionFormat().setFontHeight(20);
 #### 步骤 5：保存演示文稿
 ```java
 pres.save("YOUR_OUTPUT_DIRECTORY/output.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

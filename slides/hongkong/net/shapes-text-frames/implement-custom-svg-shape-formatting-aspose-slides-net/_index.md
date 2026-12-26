@@ -95,6 +95,7 @@ public void FormatShape(ISvgShape svgShape, IShape shape)
 {
     // 根據索引分配唯一 ID
     svgShape.Id = string.Format("shape-{0}\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

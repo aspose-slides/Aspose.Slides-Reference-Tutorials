@@ -68,7 +68,7 @@ with slides.Presentation() as presentation:
 #### Этапы внедрения
 1. **Определить путь документа**
    
-   ```python
+```python
 document_path = "ВАШ_КАТАЛОГ_ДОКУМЕНТОВ/welcome-to-powerpoint.pptx"
 ```
 
@@ -76,7 +76,7 @@ document_path = "ВАШ_КАТАЛОГ_ДОКУМЕНТОВ/welcome-to-powerpoin
    
    Use a context manager to ensure resources are managed efficiently:
 
-   ```python
+```python
 with slides.Presentation(document_path) as presentation:
     # Proceed to manipulate slides
 ```
@@ -85,7 +85,7 @@ with slides.Presentation(document_path) as presentation:
    
    Доступ к слайдам по их индексу, начиная с нуля для первого слайда:
 
-   ```python
+```python
 слайд = презентация.слайды[0]
 return slide # Объект слайда теперь можно использовать для дальнейших операций
 ```
@@ -98,7 +98,7 @@ Creating a new PowerPoint presentation allows you to start with a fresh file and
 #### Implementation Steps
 1. **Define Output Path**
    
-   ```python
+```python
 output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
 ```
 
@@ -106,7 +106,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
    
    Используйте `Presentation` класс для создания нового экземпляра презентации:
 
-   ```python
+```python
 с slides.Presentation() в качестве презентации:
     # Добавьте слайды или контент сюда
 ```
@@ -115,7 +115,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
    
    Utilize predefined layouts for adding blank slides:
 
-   ```python
+```python
 blank_slide_layout = presentation.layout_slides.get_by_type(slides.SlideLayoutType.BLANK)
 presentation.slides.add_empty_slide(blank_slide_layout)
 ```
@@ -124,7 +124,7 @@ presentation.slides.add_empty_slide(blank_slide_layout)
    
    Сохраните новую презентацию в желаемом месте:
 
-   ```python
+```python
 презентация.сохранить(выходной_путь, слайды.экспорт.СохранитьФормат.PPTX)
 ```
 
@@ -136,7 +136,7 @@ Adding text to a slide is crucial for delivering content effectively in presenta
 #### Implementation Steps
 1. **Define Input and Output Paths**
    
-   ```python
+```python
 input_path = "YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx"
 output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
 ```
@@ -145,7 +145,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
    
    Используйте менеджер контекста для эффективной обработки ресурсов:
 
-   ```python
+```python
 со слайдами.Презентация(input_path) в качестве презентации:
     слайд = презентация.слайды[0]
 ```
@@ -154,7 +154,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
    
    Add and configure a text box shape:
 
-   ```python
+```python
 text_box = slide.shapes.add_auto_shape(slides.ShapeType.RECTANGLE, 100, 50, 300, 150)
 text_frame = text_box.text_frame
 text_frame.text = "Hello, Aspose.Slides!"
@@ -164,7 +164,7 @@ text_frame.text = "Hello, Aspose.Slides!"
    
    Сохраните изменения в новом файле:
 
-   ```python
+```python
 презентация.сохранить(выходной_путь, слайды.экспорт.СохранитьФормат.PPTX)
 ```
 

@@ -83,6 +83,7 @@ Läs det binära innehållet i filen du vill bädda in. Detta innebär att öppn
 
 ```python
 test_zip_path = os.path.join("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

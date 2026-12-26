@@ -126,6 +126,7 @@ pres.Slides.AddFromPdf(pdfFileName);
 ```
 
 **これがなぜ重要なのか:** 節約中 `SaveFormat.Pptx` 出力が PowerPoint アプリケーションと互換性があることを保証します。
+```
 
 ### トラブルシューティングのヒント
 

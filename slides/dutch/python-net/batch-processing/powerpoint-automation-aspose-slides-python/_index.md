@@ -68,7 +68,7 @@ Het openen van een dia via index is essentieel als u inhoud van een specifieke d
 #### Implementatiestappen
 1. **Documentpad definiëren**
    
-   ```python
+```python
 document_path = "UW_DOCUMENTENMAP/welkom-bij-powerpoint.pptx"
 ```
 
@@ -76,7 +76,7 @@ document_path = "UW_DOCUMENTENMAP/welkom-bij-powerpoint.pptx"
    
    Use a context manager to ensure resources are managed efficiently:
 
-   ```python
+```python
 with slides.Presentation(document_path) as presentation:
     # Proceed to manipulate slides
 ```
@@ -85,7 +85,7 @@ with slides.Presentation(document_path) as presentation:
    
    Open dia's met behulp van hun index, beginnend bij nul voor de eerste dia:
 
-   ```python
+```python
 dia = presentatie.slides[0]
 retour dia # Dia-object kan nu worden gebruikt voor verdere bewerkingen
 ```
@@ -98,7 +98,7 @@ Creating a new PowerPoint presentation allows you to start with a fresh file and
 #### Implementation Steps
 1. **Define Output Path**
    
-   ```python
+```python
 output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
 ```
 
@@ -106,7 +106,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
    
    Gebruik de `Presentation` klasse om een nieuw presentatie-exemplaar te maken:
 
-   ```python
+```python
 met slides.Presentation() als presentatie:
     # Voeg hier dia's of inhoud toe
 ```
@@ -115,7 +115,7 @@ met slides.Presentation() als presentatie:
    
    Utilize predefined layouts for adding blank slides:
 
-   ```python
+```python
 blank_slide_layout = presentation.layout_slides.get_by_type(slides.SlideLayoutType.BLANK)
 presentation.slides.add_empty_slide(blank_slide_layout)
 ```
@@ -124,7 +124,7 @@ presentation.slides.add_empty_slide(blank_slide_layout)
    
    Sla uw nieuwe presentatie op de gewenste locatie op:
 
-   ```python
+```python
 presentatie.save(uitvoerpad, dia's.export.SaveFormat.PPTX)
 ```
 
@@ -136,7 +136,7 @@ Adding text to a slide is crucial for delivering content effectively in presenta
 #### Implementation Steps
 1. **Define Input and Output Paths**
    
-   ```python
+```python
 input_path = "YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx"
 output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
 ```
@@ -145,7 +145,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
    
    Gebruik een contextmanager voor efficiënt resourcebeheer:
 
-   ```python
+```python
 met slides.Presentation(input_path) als presentatie:
     dia = presentatie.slides[0]
 ```
@@ -154,7 +154,7 @@ met slides.Presentation(input_path) als presentatie:
    
    Add and configure a text box shape:
 
-   ```python
+```python
 text_box = slide.shapes.add_auto_shape(slides.ShapeType.RECTANGLE, 100, 50, 300, 150)
 text_frame = text_box.text_frame
 text_frame.text = "Hello, Aspose.Slides!"
@@ -164,7 +164,7 @@ text_frame.text = "Hello, Aspose.Slides!"
    
    Wijzigingen opslaan in een nieuw bestand:
 
-   ```python
+```python
 presentatie.save(uitvoerpad, dia's.export.SaveFormat.PPTX)
 ```
 

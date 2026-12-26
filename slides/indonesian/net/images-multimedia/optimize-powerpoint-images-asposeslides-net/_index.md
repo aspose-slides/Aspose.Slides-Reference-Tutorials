@@ -82,6 +82,7 @@ Fitur ini memungkinkan Anda untuk mengompres gambar dalam presentasi PowerPoint 
 - Mulailah dengan memuat file PowerPoint Anda ke Aspose.Slides `Presentation` obyek.
 ```csharp
 string presentationName = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

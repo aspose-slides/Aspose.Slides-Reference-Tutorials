@@ -135,6 +135,7 @@ Nakonec uložte prezentaci s těmito úpravami:
 
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/charts_font_properties_for_individual_legend_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

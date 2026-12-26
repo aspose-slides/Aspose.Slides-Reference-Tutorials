@@ -343,7 +343,7 @@ Kích hoạt nhãn dữ liệu bằng `chart.getChartData().getSeries().get(0).g
     for (IChartSeries ser : chart.getChartData().getSeries()) {
         ser.getLabels().getDefaultDataLabelFormat().setShowValue(true);
     }
-    ```
+```
 
 ### Đặt màu nền cho thanh up/down
 #### Tổng quan
@@ -364,7 +364,7 @@ Kích hoạt nhãn dữ liệu bằng `chart.getChartData().getSeries().get(0).g
             ser.getFormat().getFill().getSolidFillColor().setColor(Color.DARKSEAGREEN); // Down bars in dark sea green
         }
     }
-    ```
+```
 
 ### Lưu tệp PowerPoint
 #### Tổng quan
@@ -377,7 +377,7 @@ Gọi `presentation.save("DynamicStockChart.pptx", SaveFormat.Pptx)` – lệnh 
 
 ```java
     pres.save("Add_Stock_Chart.pptx", com.aspose.slides.SaveFormat.Pptx);
-    ```
+```
 
 ## Các vấn đề thường gặp và khắc phục
 - **Chart not appearing** – đảm bảo tọa độ X/Y và kích thước của biểu đồ nằm trong giới hạn slide.  

@@ -77,7 +77,7 @@ Tính năng này cho phép bạn so sánh kích thước trang chiếu của b�
 1. **Tải bản trình bày nguồn:**
    Tải tệp trình bày gốc của bạn để truy cập vào các thuộc tính và nội dung của nó.
    
-   ```python
+```python
 data_dir = "THƯ MỤC TÀI LIỆU CỦA BẠN/"
 out_dir = "THƯ MỤC ĐẦU RA CỦA BẠN/"
 
@@ -89,7 +89,7 @@ với slides.Presentation(data_dir + "welcome-to-powerpoint.pptx") làm bài thu
 2. **Create an Auxiliary Presentation:**
    This is where you'll clone your slides.
 
-   ```python
+```python
 with slides.Presentation() as aux_presentation:
     ...
 ```
@@ -97,7 +97,7 @@ with slides.Presentation() as aux_presentation:
 3. **Đặt kích thước slide:**
    So sánh kích thước slide của bài thuyết trình phụ với kích thước của bài thuyết trình nguồn.
    
-   ```python
+```python
 slide = bài thuyết trình.slides[0]
 aux_presentation.slide_size.set_size(
     trình bày.slide_size.type,
@@ -108,7 +108,7 @@ aux_presentation.slide_size.set_size(
 4. **Clone and Modify Slides:**
    Clone a specific slide to the new presentation.
 
-   ```python
+```python
 # Clone the first slide from original to auxiliary presentation
 aux_presentation.slides.insert_clone(0, slide)
 

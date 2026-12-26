@@ -85,7 +85,7 @@ với slides.Presentation(document_directory + "charts_with_external_workbook.pp
 2. **Truy cập Slide và Biểu đồ**
    Xem qua cấu trúc bài thuyết trình của bạn để xác định biểu đồ cụ thể.
 
-    ```python
+```python
 slide = pres.slides[0]
 chart = slide.shapes[0] # Giả sử hình dạng đầu tiên là một biểu đồ
 ```
@@ -93,7 +93,7 @@ chart = slide.shapes[0] # Giả sử hình dạng đầu tiên là một biểu 
 3. **Retrieve Data Source Type**
    Check if the chart uses an external workbook as its data source and retrieve relevant details.
 
-    ```python
+```python
 source_type = chart.chart_data.data_source_type
 
 if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
@@ -104,7 +104,7 @@ if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
 4. **Lưu thay đổi của bạn**
    Sau khi lấy dữ liệu cần thiết, hãy lưu bản trình bày của bạn.
 
-    ```python
+```python
 thư_mục_ra = "THƯ_MỤC_ĐẦU_ra_của_BẠN/"
 pres.save(thư mục đầu ra + "charts_data_source_type_property_added_out.pptx", slides.export.SaveFormat.PPTX)
 ```

@@ -139,6 +139,7 @@ Végül mentse el a módosított prezentációt egy megadott könyvtárba.
 ```python
 # Mentse el a prezentációt
 presentation.save("YOUR_OUTPUT_DIRECTORY/tables_clone_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

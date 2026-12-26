@@ -84,7 +84,7 @@ class PresentationWithSlides:
 
 2. **Определить функцию поиска формы**
    Создайте функцию для поиска фигур с определенным альтернативным текстом:
-   ```python
+```python
 def find_shape(слайд, альтернативный_текст):
     """
     Найдите фигуру с указанным альтернативным текстом.
@@ -104,7 +104,7 @@ def find_shape(слайд, альтернативный_текст):
 
 3. **Locate a Shape within a Slide**
    Implement a function to locate and print details of the shape:
-   ```python
+```python
 def find_shape_in_slide(presentation_path, slide_index=0):
     """
     Locate a shape within a specified slide of a presentation.

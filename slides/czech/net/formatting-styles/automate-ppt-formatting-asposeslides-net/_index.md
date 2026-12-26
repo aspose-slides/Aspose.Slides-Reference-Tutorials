@@ -131,6 +131,7 @@ port.PortionFormat.FillFormat.SolidFillColor.Color = Color.Blue;
 ##### Krok 4: Uložte prezentaci
 ```csharp
 pres.Save(dataDir + "/pptxFont_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

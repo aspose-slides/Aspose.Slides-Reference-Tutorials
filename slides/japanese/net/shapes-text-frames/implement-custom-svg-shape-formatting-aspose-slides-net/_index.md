@@ -95,6 +95,7 @@ public void FormatShape(ISvgShape svgShape, IShape shape)
 {
     // インデックスに基づいて一意のIDを割り当てる
     svgShape.Id = string.Format("shape-{0}\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

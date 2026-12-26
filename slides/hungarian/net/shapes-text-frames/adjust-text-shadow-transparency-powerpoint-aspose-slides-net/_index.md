@@ -82,6 +82,7 @@ Ez a funkció lehetővé teszi a dián belüli szövegre alkalmazott árnyékeff
 Töltsd be a PowerPoint fájlodat az Aspose.Slides for .NET segítségével.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

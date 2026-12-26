@@ -89,6 +89,7 @@ A continuación, aplicaremos formato a nuestra forma de rectángulo, incluido el
    Por último, guarde la presentación en un archivo.
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

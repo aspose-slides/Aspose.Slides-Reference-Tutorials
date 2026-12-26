@@ -68,7 +68,7 @@ class PresentationExample:
    
    أضف مخططًا إلى شريحة العرض التقديمي الخاصة بك في موضع وأبعاد محددة.
    
-   ```python
+```python
 الفئة PresentationExample(PresentationExample):
     def add_chart(self):
         مع slides.Presentation() كعرض تقديمي:
@@ -81,7 +81,7 @@ class PresentationExample:
    
    Adjust the font size of the legend to improve legibility.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def customize_legend(self):
         with slides.Presentation() as pres:
@@ -97,7 +97,7 @@ class PresentationExample(PresentationExample):
    
    احفظ التغييرات للتأكد من تطبيق التعديلات التي أجريتها.
    
-   ```python
+```python
 الفئة PresentationExample(PresentationExample):
     def save_presentation(self, file_path):
         مع slides.Presentation() كعرض تقديمي:
@@ -120,7 +120,7 @@ Customizing the vertical axis range allows you to better control how data is dis
    
    Similar to setting up for legend customization, start by adding your chart.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def add_chart(self):
         with slides.Presentation() as pres:
@@ -133,7 +133,7 @@ class PresentationExample(PresentationExample):
    
    تعيين الحد الأدنى والأقصى للقيم المخصصة للمحور الرأسي.
    
-   ```python
+```python
 الفئة PresentationExample(PresentationExample):
     def customize_axis(self):
         مع slides.Presentation() كعرض تقديمي:
@@ -153,7 +153,7 @@ class PresentationExample(PresentationExample):
    
    Ensure your changes are stored.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def save_presentation(self, file_path):
         with slides.Presentation() as pres:

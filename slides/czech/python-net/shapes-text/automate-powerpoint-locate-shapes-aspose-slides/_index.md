@@ -84,7 +84,7 @@ Naším cílem je najít konkrétní tvary na snímku na základě jejich atribu
 
 2. **Definování funkce vyhledávání tvarů**
    Vytvořte funkci pro vyhledávání tvarů s konkrétním alternativním textem:
-   ```python
+```python
 def najít_tvar(snímek, alternativní_text):
     """
     Vyhledejte tvar s daným alternativním textem.
@@ -104,7 +104,7 @@ def najít_tvar(snímek, alternativní_text):
 
 3. **Locate a Shape within a Slide**
    Implement a function to locate and print details of the shape:
-   ```python
+```python
 def find_shape_in_slide(presentation_path, slide_index=0):
     """
     Locate a shape within a specified slide of a presentation.

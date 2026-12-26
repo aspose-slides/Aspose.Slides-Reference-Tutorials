@@ -84,7 +84,7 @@ Kami bertujuan untuk menemukan bentuk tertentu dalam slide berdasarkan atribut t
 
 2. **Tentukan Fungsi Pencarian Bentuk**
    Buat fungsi untuk mencari bentuk dengan teks alternatif tertentu:
-   ```python
+```python
 def temukan_bentuk(slide, alt_teks):
     """
     Cari bentuk dengan teks alternatif yang diberikan.
@@ -104,7 +104,7 @@ def temukan_bentuk(slide, alt_teks):
 
 3. **Locate a Shape within a Slide**
    Implement a function to locate and print details of the shape:
-   ```python
+```python
 def find_shape_in_slide(presentation_path, slide_index=0):
     """
     Locate a shape within a specified slide of a presentation.

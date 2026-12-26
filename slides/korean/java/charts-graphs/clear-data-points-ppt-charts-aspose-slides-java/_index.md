@@ -142,7 +142,7 @@ Aspose.Slides for Java는 Microsoft Office 없이도 PowerPoint 파일을 생성
 ### 단계별 구현
 
 1. **프레젠테이션 로드** – 소스 파일을 가리키는 `Presentation` 인스턴스를 생성합니다.  
-   ```xml
+```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -152,12 +152,12 @@ Aspose.Slides for Java는 Microsoft Office 없이도 PowerPoint 파일을 생성
 ```
 
 2. **슬라이드와 차트에 접근** – 슬라이드(보통 인덱스 0)를 가져오고 첫 번째 도형을 `IChart`로 캐스팅합니다.  
-   ```gradle
+```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
 3. **대상 시리즈 순회** – 지우려는 시리즈를 선택하고(예: `chart.getChartData().getSeries().get_Item(0)`) 데이터 포인트를 반복하면서 X와 Y 셀 값을 모두 `null`로 설정합니다.  
-   ```java
+```java
 import com.aspose.slides.*;
 
 public class ChartManipulation {

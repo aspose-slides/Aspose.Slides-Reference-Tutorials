@@ -107,6 +107,7 @@ Finally, save this thumbnail to your desired location in JPEG format:
 
 ```python
 image.save("YOUR_OUTPUT_DIRECTORY/shapes_create_smartart_thumbnail_out.jpeg\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

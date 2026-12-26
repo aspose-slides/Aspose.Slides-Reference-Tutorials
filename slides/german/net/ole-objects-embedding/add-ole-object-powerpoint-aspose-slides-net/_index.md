@@ -115,6 +115,7 @@ Erfahren Sie, wie Sie Ihre geänderte Präsentation mit Aspose.Slides für .NET 
 ```csharp
 string outputDir = \@"YOUR_OUTPUT_DIRECTORY";
 pres.Save(outputDir + "SetFileTypeForAnEmbeddingObject.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

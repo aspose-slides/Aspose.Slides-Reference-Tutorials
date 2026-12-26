@@ -344,7 +344,7 @@ Activez les étiquettes de données avec `chart.getChartData().getSeries().get(0
     for (IChartSeries ser : chart.getChartData().getSeries()) {
         ser.getLabels().getDefaultDataLabelFormat().setShowValue(true);
     }
-    ```
+```
 
 ### Définir la couleur de remplissage des barres haut/bas
 #### Vue d’ensemble
@@ -365,7 +365,7 @@ Appliquez `chart.getUpDownBars().getUpBar().getFillFormat().setFillType(FillType
             ser.getFormat().getFill().getSolidFillColor().setColor(Color.DARKSEAGREEN); // Down bars in dark sea green
         }
     }
-    ```
+```
 
 ### Enregistrer le fichier PowerPoint
 #### Vue d’ensemble
@@ -378,7 +378,7 @@ Appelez `presentation.save("DynamicStockChart.pptx", SaveFormat.Pptx)` – cela 
 
 ```java
     pres.save("Add_Stock_Chart.pptx", com.aspose.slides.SaveFormat.Pptx);
-    ```
+```
 
 ## Problèmes courants et dépannage
 

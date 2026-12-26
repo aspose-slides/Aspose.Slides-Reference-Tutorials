@@ -92,6 +92,7 @@ pdfOptions.EmbedFullFonts = true; // Đảm bảo phông chữ được nhúng v
 ```csharp
 // Lưu bản trình bày dưới dạng PDF với dữ liệu OLE.
 presentation.Save(outFilePath + "ExportedPresentation.pdf\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

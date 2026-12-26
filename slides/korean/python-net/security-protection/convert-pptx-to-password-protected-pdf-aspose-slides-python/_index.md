@@ -98,6 +98,7 @@ def save(presentation, path, format, options):
 
 # 설명을 위해 실제 Aspose.Slides 함수를 시뮬레이션하기 위해 모의 메서드를 사용합니다.
 save(presentation, output_dir + "secure_pptx.pdf\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

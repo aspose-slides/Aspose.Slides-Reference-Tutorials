@@ -139,6 +139,7 @@ Sla ten slotte de presentatie op met de gevulde vormen:
 
 ```python
 pres.save(out_dir + "shapes_filltype_picture_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

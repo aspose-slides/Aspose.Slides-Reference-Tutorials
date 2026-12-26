@@ -145,7 +145,7 @@ Aspose.Slides for Java هو API شامل يتيح إنشاء وتحرير وتح
 ### تنفيذ خطوة بخطوة
 
 1. **تحميل العرض التقديمي** – أنشئ مثيل `Presentation` يشير إلى ملف المصدر الخاص بك.  
-   ```xml
+```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -155,12 +155,12 @@ Aspose.Slides for Java هو API شامل يتيح إنشاء وتحرير وتح
 ```
 
 2. **الوصول إلى الشريحة والمخطط** – استخرج الشريحة (عادةً الفهرس 0) وحول الشكل الأول إلى `IChart`.  
-   ```gradle
+```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
 3. **التكرار عبر السلسلة المستهدفة** – اختر السلسلة التي تريد مسحها (مثلاً `chart.getChartData().getSeries().get_Item(0)`) وتكرّر عبر نقاط البيانات الخاصة بها، مع ضبط قيم خلايا X و Y إلى `null`.  
-   ```java
+```java
 import com.aspose.slides.*;
 
 public class ChartManipulation {

@@ -68,7 +68,7 @@ class PresentationExample:
    
    指定した位置と寸法でプレゼンテーション スライドにグラフを追加します。
    
-   ```python
+```python
 クラスPresentationExample(PresentationExample):
     デフadd_chart(self):
         slides.Presentation() を pres として使用します:
@@ -81,7 +81,7 @@ class PresentationExample:
    
    Adjust the font size of the legend to improve legibility.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def customize_legend(self):
         with slides.Presentation() as pres:
@@ -97,7 +97,7 @@ class PresentationExample(PresentationExample):
    
    変更を確実に適用するには、変更を保存してください。
    
-   ```python
+```python
 クラスPresentationExample(PresentationExample):
     def save_presentation(self, file_path):
         slides.Presentation() を pres として使用します:
@@ -120,7 +120,7 @@ Customizing the vertical axis range allows you to better control how data is dis
    
    Similar to setting up for legend customization, start by adding your chart.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def add_chart(self):
         with slides.Presentation() as pres:
@@ -133,7 +133,7 @@ class PresentationExample(PresentationExample):
    
    垂直軸のカスタム最小値と最大値を設定します。
    
-   ```python
+```python
 クラスPresentationExample(PresentationExample):
     定義：customize_axis(self):
         slides.Presentation() を pres として使用します:
@@ -153,7 +153,7 @@ class PresentationExample(PresentationExample):
    
    Ensure your changes are stored.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def save_presentation(self, file_path):
         with slides.Presentation() as pres:

@@ -59,7 +59,7 @@
 1. **تحميل العرض التقديمي**:
    ابدأ بتحميل عرض PowerPoint الذي يحتوي على عناصر التحكم ActiveX.
 
-   ```python
+```python
 def change_textbox_and_image():
     مع slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") كعرض تقديمي:
         الشريحة = العرض التقديمي.الشرائح[0]
@@ -67,7 +67,7 @@ def change_textbox_and_image():
 2. **Access the TextBox Control**:
    Access the specific control you intend to modify.
 
-   ```python
+```python
         control = slide.controls[0]
         if control.name == "TextBox1" and control.properties is not None:
             new_text = "Changed text"
@@ -79,7 +79,7 @@ def change_textbox_and_image():
 3. **إنشاء صورة بديلة**:
    إنشاء صورة لاستبدال المحتوى الأصلي أثناء تنشيط ActiveX.
 
-   ```python
+```python
             import aspose.pydrawing as drawing
 
             # إنشاء صورة بأبعاد محددة
@@ -103,7 +103,7 @@ def change_textbox_and_image():
 4. **Add the Image to Presentation**:
    Finally, add this image as a substitute for the ActiveX control.
 
-   ```python
+```python
                 # Add the created image to presentation images
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
@@ -115,7 +115,7 @@ def change_textbox_and_image():
 1. **تحميل العرض التقديمي**:
    كما في السابق، ابدأ بتحميل ملف PowerPoint.
 
-   ```python
+```python
 def change_button_caption_and_image():
     مع slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") كعرض تقديمي:
         الشريحة = العرض التقديمي.الشرائح[0]
@@ -123,7 +123,7 @@ def change_button_caption_and_image():
 2. **Access the Button Control**:
    Identify and modify the button control's caption.
 
-   ```python
+```python
         control = slide.controls[1]
         if control.name == "CommandButton1" and control.properties is not None:
             new_caption = "MessageBox"
@@ -133,7 +133,7 @@ def change_button_caption_and_image():
 3. **إنشاء صورة بديلة**:
    إنشاء صورة للاستبدال البصري.
 
-   ```python
+```python
             # إنشاء خريطة نقطية لأبعاد الزر
             image = drawing.Bitmap(int(control.frame.width), int(control.frame.height))
             with drawing.Graphics.from_image(image) as graphics:
@@ -156,7 +156,7 @@ def change_button_caption_and_image():
 4. **Add the Image to Presentation**:
    Save the newly created image in your presentation.
 
-   ```python
+```python
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
 ### الميزة: نقل عناصر التحكم ActiveX لأسفل وحفظ العرض التقديمي
@@ -167,7 +167,7 @@ def change_button_caption_and_image():
 1. **تحميل العرض التقديمي**:
    افتح مستند PowerPoint الخاص بك للتحرير.
 
-   ```python
+```python
 def move_active_x_controls_and_save():
     مع slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") كعرض تقديمي:
         الشريحة = العرض التقديمي.الشرائح[0]
@@ -175,7 +175,7 @@ def move_active_x_controls_and_save():
 2. **Reposition Controls**:
    Iterate through controls to adjust their positions.
 
-   ```python
+```python
         for ctl in slide.controls:
             frame = ctl.frame
             # Move each control down by 100 points on the y-axis

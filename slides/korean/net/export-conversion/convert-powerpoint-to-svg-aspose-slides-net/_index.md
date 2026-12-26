@@ -98,6 +98,7 @@ SVG 파일에 슬라이드 내용을 쓰기 위한 파일 스트림을 생성합
 
 ```csharp
 using (FileStream svgStream = new FileStream(dataDir + "/pptxFileName.svg\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

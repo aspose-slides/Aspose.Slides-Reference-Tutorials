@@ -82,6 +82,7 @@ Bu özellik, şekillerin boyutlarına göre boyutlarını ayarlayarak ve çözü
 - PowerPoint dosyanızı bir Aspose.Slides'a yükleyerek başlayın `Presentation` nesne.
 ```csharp
 string presentationName = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

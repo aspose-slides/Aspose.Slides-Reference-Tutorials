@@ -110,7 +110,7 @@ Ajustar las propiedades booleanas es crucial para mantener la integridad de la p
 
 2. **Modificar propiedades booleanas**
    - Cambiar la configuración del documento como `setLinksUpToDate`.
-   ```java
+```java
 documentProperties.setLinksUpToDate(verdadero);
 ``` 
 

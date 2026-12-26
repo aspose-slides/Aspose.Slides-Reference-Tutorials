@@ -76,7 +76,7 @@ To ensure your content fits within specific dimensions without altering its aspe
 2. **Load Your Presentation**:
    Specify the path to your document and output files.
    
-   ```python
+```python
 document_path = 'YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx'
 output_path = 'YOUR_OUTPUT_DIRECTORY/layout_slide_size_scale_out.pptx'
 ```

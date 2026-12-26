@@ -147,6 +147,7 @@ Son olarak sununuzu istediğiniz bir yere kaydedin:
 
 ```python
 # Çıktı dizinini tanımlayın ve sunumu kaydedin\sunum.save("ÇIKTI_DİZİNİNİZ/metin_ayarla_bağlantı_metni_çıkışı.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -59,7 +59,7 @@ Tính năng này cho phép bạn cập nhật văn bản trong điều khiển A
 1. **Tải bài thuyết trình**:
    Bắt đầu bằng cách tải bản trình bày PowerPoint có chứa các điều khiển ActiveX.
 
-   ```python
+```python
 def change_textbox_and_image():
     với slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") làm bài thuyết trình:
         slide = bài thuyết trình.slides[0]
@@ -67,7 +67,7 @@ def change_textbox_and_image():
 2. **Access the TextBox Control**:
    Access the specific control you intend to modify.
 
-   ```python
+```python
         control = slide.controls[0]
         if control.name == "TextBox1" and control.properties is not None:
             new_text = "Changed text"
@@ -79,7 +79,7 @@ def change_textbox_and_image():
 3. **Tạo hình ảnh thay thế**:
    Tạo hình ảnh để thay thế nội dung gốc trong quá trình kích hoạt ActiveX.
 
-   ```python
+```python
             import aspose.pydrawing as drawing
 
             # Tạo một hình ảnh có kích thước được chỉ định
@@ -103,7 +103,7 @@ def change_textbox_and_image():
 4. **Add the Image to Presentation**:
    Finally, add this image as a substitute for the ActiveX control.
 
-   ```python
+```python
                 # Add the created image to presentation images
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
@@ -115,7 +115,7 @@ Cập nhật chú thích nút trong các điều khiển ActiveX của bài thuy
 1. **Tải bài thuyết trình**:
    Như trước, hãy bắt đầu bằng cách tải tệp PowerPoint.
 
-   ```python
+```python
 định nghĩa change_button_caption_and_image():
     với slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") làm bài thuyết trình:
         slide = bài thuyết trình.slides[0]
@@ -123,7 +123,7 @@ Cập nhật chú thích nút trong các điều khiển ActiveX của bài thuy
 2. **Access the Button Control**:
    Identify and modify the button control's caption.
 
-   ```python
+```python
         control = slide.controls[1]
         if control.name == "CommandButton1" and control.properties is not None:
             new_caption = "MessageBox"
@@ -133,7 +133,7 @@ Cập nhật chú thích nút trong các điều khiển ActiveX của bài thuy
 3. **Tạo hình ảnh thay thế**:
    Tạo hình ảnh để thay thế trực quan.
 
-   ```python
+```python
             # Tạo một bitmap cho kích thước của nút
             image = drawing.Bitmap(int(control.frame.width), int(control.frame.height))
             with drawing.Graphics.from_image(image) as graphics:
@@ -156,7 +156,7 @@ Cập nhật chú thích nút trong các điều khiển ActiveX của bài thuy
 4. **Add the Image to Presentation**:
    Save the newly created image in your presentation.
 
-   ```python
+```python
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
 ### Tính năng: Di chuyển các điều khiển ActiveX xuống và lưu bản trình bày
@@ -167,7 +167,7 @@ Tìm hiểu cách định vị lại các điều khiển ActiveX trong slide, t
 1. **Tải bài thuyết trình**:
    Mở tài liệu PowerPoint của bạn để chỉnh sửa.
 
-   ```python
+```python
 định nghĩa move_active_x_controls_and_save():
     với slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") làm bài thuyết trình:
         slide = bài thuyết trình.slides[0]
@@ -175,7 +175,7 @@ Tìm hiểu cách định vị lại các điều khiển ActiveX trong slide, t
 2. **Reposition Controls**:
    Iterate through controls to adjust their positions.
 
-   ```python
+```python
         for ctl in slide.controls:
             frame = ctl.frame
             # Move each control down by 100 points on the y-axis

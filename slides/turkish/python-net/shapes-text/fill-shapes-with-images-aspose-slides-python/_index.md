@@ -139,6 +139,7 @@ Son olarak sunuyu doldurulmuş şekillerle kaydedin:
 
 ```python
 pres.save(out_dir + "shapes_filltype_picture_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -114,6 +114,7 @@ Esto define el rango Unicode para emojis.
 ##### Paso 2: Crear una regla de respaldo
 ```csharp
 string[] fontNamesEmoji = { "Segoe UI Emoji, Segoe UI Symbol\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

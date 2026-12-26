@@ -108,6 +108,7 @@ shape1.text_frame.paragraphs[0].portions[0].portion_format.font_height = 32
 ```python\presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
 ```
 يستبدل `YOUR_OUTPUT_DIRECTORY` مع المسار الفعلي الذي تريد حفظ الملف فيه.
+```
 
 ## التطبيقات العملية
 إن إضافة الارتباطات التشعبية قد يؤدي إلى تحسين العروض التقديمية بطرق مختلفة:

@@ -95,6 +95,7 @@ public void FormatShape(ISvgShape svgShape, IShape shape)
 {
     // تعيين معرف فريد بناءً على فهرسه
     svgShape.Id = string.Format("shape-{0}\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -59,7 +59,7 @@
 1. **โหลดงานนำเสนอ**-
    เริ่มต้นด้วยการโหลดงานนำเสนอ PowerPoint ของคุณที่มีตัวควบคุม ActiveX
 
-   ```python
+```python
 กำหนดการเปลี่ยนแปลง_กล่องข้อความและรูปภาพ():
     พร้อมสไลด์ Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") เป็นการนำเสนอ:
         สไลด์ = การนำเสนอ.สไลด์[0]
@@ -67,7 +67,7 @@
 2. **Access the TextBox Control**:
    Access the specific control you intend to modify.
 
-   ```python
+```python
         control = slide.controls[0]
         if control.name == "TextBox1" and control.properties is not None:
             new_text = "Changed text"
@@ -79,7 +79,7 @@
 3. **สร้างภาพทดแทน**-
    สร้างภาพเพื่อแทนที่เนื้อหาต้นฉบับในระหว่างการเปิดใช้งาน ActiveX
 
-   ```python
+```python
             import aspose.pydrawing as drawing
 
             # สร้างภาพที่มีขนาดตามที่กำหนด
@@ -103,7 +103,7 @@
 4. **Add the Image to Presentation**:
    Finally, add this image as a substitute for the ActiveX control.
 
-   ```python
+```python
                 # Add the created image to presentation images
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
@@ -115,7 +115,7 @@
 1. **โหลดงานนำเสนอ**-
    เริ่มต้นด้วยการโหลดไฟล์ PowerPoint เหมือนเดิม
 
-   ```python
+```python
 กำหนด change_button_caption_and_image():
     พร้อมสไลด์ Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") เป็นการนำเสนอ:
         สไลด์ = การนำเสนอ.สไลด์[0]
@@ -123,7 +123,7 @@
 2. **Access the Button Control**:
    Identify and modify the button control's caption.
 
-   ```python
+```python
         control = slide.controls[1]
         if control.name == "CommandButton1" and control.properties is not None:
             new_caption = "MessageBox"
@@ -133,7 +133,7 @@
 3. **สร้างภาพทดแทน**-
    สร้างภาพเพื่อการทดแทนภาพ
 
-   ```python
+```python
             # สร้างบิตแมปสำหรับขนาดของปุ่ม
             image = drawing.Bitmap(int(control.frame.width), int(control.frame.height))
             with drawing.Graphics.from_image(image) as graphics:
@@ -156,7 +156,7 @@
 4. **Add the Image to Presentation**:
    Save the newly created image in your presentation.
 
-   ```python
+```python
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
 ### คุณสมบัติ: ย้ายตัวควบคุม ActiveX ลงและบันทึกการนำเสนอ
@@ -167,7 +167,7 @@
 1. **โหลดงานนำเสนอ**-
    เปิดเอกสาร PowerPoint ของคุณเพื่อแก้ไข
 
-   ```python
+```python
 กำหนด move_active_x_controls_and_save():
     พร้อมสไลด์ Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") เป็นการนำเสนอ:
         สไลด์ = การนำเสนอ.สไลด์[0]
@@ -175,7 +175,7 @@
 2. **Reposition Controls**:
    Iterate through controls to adjust their positions.
 
-   ```python
+```python
         for ctl in slide.controls:
             frame = ctl.frame
             # Move each control down by 100 points on the y-axis

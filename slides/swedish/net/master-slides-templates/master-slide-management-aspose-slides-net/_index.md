@@ -128,6 +128,7 @@ Den här funktionen guidar dig genom att skapa en tom bild och lägga till den i
    Se till att dina ändringar sparas:
    ```csharp
    pres.Save(dataDir + "/ModifiedPresentation.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

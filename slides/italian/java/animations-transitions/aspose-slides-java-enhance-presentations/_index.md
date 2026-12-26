@@ -132,7 +132,7 @@ Puoi anche consultare le versioni su [Versioni di Aspose.Slides per Java](https:
 1. **Installa la libreria** – usa Maven o Gradle, o scaricala direttamente da [Versioni di Aspose.Slides per Java](https://releases.aspose.com/slides/java/).  
 2. **Acquisizione della licenza** – inizia con una prova gratuita dalla [Licenza temporanea](https://purchase.aspose.com/temporary-license/) e passa a una licenza completa su [Acquista Aspose.Slides](https://purchase.aspose.com/buy) per carichi di lavoro di produzione.  
 3. **Inizializzazione di base** – crea un nuovo oggetto `Presentation` e carica o crea diapositive secondo necessità.  
-   ```java
+```java
 import com.aspose.slides.*;
 
 Presentation pres = new Presentation();

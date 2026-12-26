@@ -59,7 +59,7 @@ Met deze functie kunt u de tekst in een TextBox ActiveX-besturingselement bijwer
 1. **Laad de presentatie**:
    Begin met het laden van uw PowerPoint-presentatie met de ActiveX-besturingselementen.
 
-   ```python
+```python
 def change_textbox_and_image():
     met slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") als presentatie:
         dia = presentatie.slides[0]
@@ -67,7 +67,7 @@ def change_textbox_and_image():
 2. **Access the TextBox Control**:
    Access the specific control you intend to modify.
 
-   ```python
+```python
         control = slide.controls[0]
         if control.name == "TextBox1" and control.properties is not None:
             new_text = "Changed text"
@@ -79,7 +79,7 @@ def change_textbox_and_image():
 3. **Vervangende afbeelding maken**:
    Genereer een afbeelding om de originele inhoud te vervangen tijdens ActiveX-activering.
 
-   ```python
+```python
             import aspose.pydrawing as drawing
 
             # Een afbeelding maken met opgegeven afmetingen
@@ -103,7 +103,7 @@ def change_textbox_and_image():
 4. **Add the Image to Presentation**:
    Finally, add this image as a substitute for the ActiveX control.
 
-   ```python
+```python
                 # Add the created image to presentation images
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
@@ -115,7 +115,7 @@ Werk knopbijschriften bij in de ActiveX-besturingselementen van uw presentatie e
 1. **Laad de presentatie**:
    Begin net als voorheen met het laden van het PowerPoint-bestand.
 
-   ```python
+```python
 def change_button_caption_and_image():
     met slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") als presentatie:
         dia = presentatie.slides[0]
@@ -123,7 +123,7 @@ def change_button_caption_and_image():
 2. **Access the Button Control**:
    Identify and modify the button control's caption.
 
-   ```python
+```python
         control = slide.controls[1]
         if control.name == "CommandButton1" and control.properties is not None:
             new_caption = "MessageBox"
@@ -133,7 +133,7 @@ def change_button_caption_and_image():
 3. **Vervangende afbeelding maken**:
    Genereer een afbeelding voor visuele vervanging.
 
-   ```python
+```python
             # Maak een bitmap voor de afmetingen van de knop
             image = drawing.Bitmap(int(control.frame.width), int(control.frame.height))
             with drawing.Graphics.from_image(image) as graphics:
@@ -156,7 +156,7 @@ def change_button_caption_and_image():
 4. **Add the Image to Presentation**:
    Save the newly created image in your presentation.
 
-   ```python
+```python
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
 ### Functie: ActiveX-besturingselementen naar beneden verplaatsen en presentatie opslaan
@@ -167,7 +167,7 @@ Leer hoe u ActiveX-besturingselementen binnen een dia kunt verplaatsen en zo de 
 1. **Laad de presentatie**:
    Open uw PowerPoint-document om het te bewerken.
 
-   ```python
+```python
 def move_active_x_controls_and_save():
     met slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") als presentatie:
         dia = presentatie.slides[0]
@@ -175,7 +175,7 @@ def move_active_x_controls_and_save():
 2. **Reposition Controls**:
    Iterate through controls to adjust their positions.
 
-   ```python
+```python
         for ctl in slide.controls:
             frame = ctl.frame
             # Move each control down by 100 points on the y-axis

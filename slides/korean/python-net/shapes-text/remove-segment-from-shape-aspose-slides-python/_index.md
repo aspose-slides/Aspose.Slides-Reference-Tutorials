@@ -95,6 +95,7 @@ shape.set_geometry_path(path)
 ```python
 # 업데이트된 프레젠테이션을 출력 디렉토리에 저장합니다.
 pres.save("YOUR_OUTPUT_DIRECTORY/shapes_geometry_path_remove_at_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

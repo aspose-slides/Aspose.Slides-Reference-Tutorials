@@ -110,7 +110,7 @@ Das Anpassen boolescher Eigenschaften ist für die Aufrechterhaltung der Präsen
 
 2. **Boolesche Eigenschaften ändern**
    - Ändern Sie Dokumenteinstellungen wie `setLinksUpToDate`.
-   ```java
+```java
 documentProperties.setLinksUpToDate(true);
 ``` 
 

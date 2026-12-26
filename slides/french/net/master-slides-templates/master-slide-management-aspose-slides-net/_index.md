@@ -128,6 +128,7 @@ Cette fonctionnalité vous guide dans la création d’une diapositive vierge et
    Assurez-vous que vos modifications sont enregistrées :
    ```csharp
    pres.Save(dataDir + "/ModifiedPresentation.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

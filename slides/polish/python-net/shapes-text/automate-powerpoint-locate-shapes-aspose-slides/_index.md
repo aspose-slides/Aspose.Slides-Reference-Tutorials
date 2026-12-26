@@ -84,7 +84,7 @@ Naszym celem jest znalezienie konkretnych kształtów na slajdzie na podstawie i
 
 2. **Zdefiniuj funkcję wyszukiwania kształtów**
    Utwórz funkcję wyszukującą kształty z określonym tekstem alternatywnym:
-   ```python
+```python
 def find_shape(slajd, alt_text):
     """
     Wyszukaj kształt z podanym tekstem alternatywnym.
@@ -104,7 +104,7 @@ def find_shape(slajd, alt_text):
 
 3. **Locate a Shape within a Slide**
    Implement a function to locate and print details of the shape:
-   ```python
+```python
 def find_shape_in_slide(presentation_path, slide_index=0):
     """
     Locate a shape within a specified slide of a presentation.

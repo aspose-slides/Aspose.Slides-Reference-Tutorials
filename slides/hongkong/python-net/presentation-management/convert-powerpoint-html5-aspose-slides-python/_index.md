@@ -53,7 +53,7 @@ setup_aspose()
 若要解鎖全部功能，請依照下列步驟操作：
 1. **下載臨時許可證**： 訪問 [Aspose 的臨時許可證頁面](https://purchase。aspose.com/temporary-license/).
 2. **應用許可證**：
-   ```python
+```python
 從 aspose.slides 導入許可證
 
 def apply_license（）：

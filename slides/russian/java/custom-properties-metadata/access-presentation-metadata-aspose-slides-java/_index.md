@@ -103,6 +103,7 @@ public class SlideInitialization {
    ```java
    // Открытие файла презентации с указанными параметрами загрузки
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

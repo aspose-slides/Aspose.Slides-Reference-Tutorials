@@ -83,6 +83,7 @@ Lesen Sie den Binärinhalt der Datei, die Sie einbetten möchten. Dazu müssen S
 
 ```python
 test_zip_path = os.path.join("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

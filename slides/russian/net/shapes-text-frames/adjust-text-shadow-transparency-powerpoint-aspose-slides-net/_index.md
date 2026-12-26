@@ -82,6 +82,7 @@ Install-Package Aspose.Slides
 Загрузите файл PowerPoint с помощью Aspose.Slides для .NET.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

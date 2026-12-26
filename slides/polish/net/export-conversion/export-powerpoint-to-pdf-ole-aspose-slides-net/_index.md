@@ -92,6 +92,7 @@ pdfOptions.EmbedFullFonts = true; // Zapewnia osadzenie czcionek w pliku PDF
 ```csharp
 // Zapisz prezentację jako plik PDF z danymi OLE.
 presentation.Save(outFilePath + "ExportedPresentation.pdf\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

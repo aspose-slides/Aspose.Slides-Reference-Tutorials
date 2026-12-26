@@ -110,6 +110,7 @@ Cuối cùng, lưu bài thuyết trình của bạn vào một vị trí cụ th
 
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/tables_create_table_out.ppt\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

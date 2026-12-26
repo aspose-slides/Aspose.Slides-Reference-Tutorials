@@ -82,6 +82,7 @@ Mit dieser Funktion können Sie Bilder in einer PowerPoint-Präsentation komprim
 - Beginnen Sie mit dem Laden Ihrer PowerPoint-Datei in ein Aspose.Slides `Presentation` Objekt.
 ```csharp
 string presentationName = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

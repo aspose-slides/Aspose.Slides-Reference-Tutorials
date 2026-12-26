@@ -95,6 +95,7 @@ public void FormatShape(ISvgShape svgShape, IShape shape)
 {
     // Αντιστοιχίστε ένα μοναδικό αναγνωριστικό με βάση το ευρετήριό του
     svgShape.Id = string.Format("shape-{0}\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

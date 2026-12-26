@@ -110,7 +110,7 @@ Aspose.Slides を制限なく完全に活用するには:
 
 2. **ブールプロパティの変更**
    - ドキュメント設定を変更する `setLinksUpToDate`。
-   ```java
+```java
 ドキュメントプロパティに LinkUpToDate を true に設定します。
 ``` 
 

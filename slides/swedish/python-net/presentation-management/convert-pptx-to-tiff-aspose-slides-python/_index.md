@@ -85,6 +85,7 @@ Konvertera och spara presentationen till TIFF-format med hjälp av Asposes progr
 
 ```python
 presentation.save(output_directory + "convert_to_tiff_out.tiff\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -71,7 +71,7 @@ license.set_license("path_to_your_license.lic")
 2. **プレゼンテーションを読み込む**：
    ドキュメントと出力ファイルへのパスを指定します。
    
-   ```python
+```python
 document_path = 'YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx'
 output_path = 'YOUR_OUTPUT_DIRECTORY/layout_slide_size_scale_out.pptx'
 ```

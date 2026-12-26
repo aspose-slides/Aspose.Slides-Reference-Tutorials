@@ -89,13 +89,13 @@ Met deze stap wordt ervoor gezorgd dat alle componenten correct zijn uitgelijnd 
 Het begrijpen van aswaarden is cruciaal voor de representatie van gegevens. Zo kunt u ze ophalen:
 1. **Verticale aswaarden ophalen:**
    Haal de maximale en minimale waarden op uit de verticale as.
-   ```csharp
+```csharp
 dubbele maxValue = chart.Axes.VerticalAxis.ActualMaxValue;
 dubbele minimumwaarde = chart.Axes.VerticalAxis.ActualMinValue;
 ```
 2. **Get Horizontal Axis Scales:**
    Obtain major and minor unit scales for horizontal axis adjustment.
-   ```csharp
+```csharp
 double majorUnit = chart.Axes.HorizontalAxis.ActualMajorUnit;
 double minorUnit = chart.Axes.HorizontalAxis.ActualMinorUnit;
 ```

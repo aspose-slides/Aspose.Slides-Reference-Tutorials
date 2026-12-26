@@ -107,6 +107,7 @@ import com.aspose.slides.*;
 // 표준 OLE 유형 라이브러리 참조를 정의하고 추가합니다.
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

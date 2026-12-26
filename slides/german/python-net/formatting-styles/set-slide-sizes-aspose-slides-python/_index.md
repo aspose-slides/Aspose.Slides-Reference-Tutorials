@@ -71,7 +71,7 @@ Um sicherzustellen, dass Ihr Inhalt in bestimmte Abmessungen passt, ohne das Sei
 2. **Laden Sie Ihre Präsentation**:
    Geben Sie den Pfad zu Ihrem Dokument und den Ausgabedateien an.
    
-   ```python
+```python
 Dokumentpfad = 'IHR DOKUMENTENVERZEICHNIS/willkommen-bei-powerpoint.pptx'
 Ausgabepfad = 'IHR_AUSGABEVERZEICHNIS/layout_slide_size_scale_out.pptx'
 ```

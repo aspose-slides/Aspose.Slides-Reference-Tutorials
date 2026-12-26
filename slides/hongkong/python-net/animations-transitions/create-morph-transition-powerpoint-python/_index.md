@@ -81,6 +81,7 @@ presentation.slides[1].slide_show_transition.type = slides.slideshow.TransitionT
 ```python
     # 將簡報儲存到指定的輸出目錄。
 presentation.save("YOUR_OUTPUT_DIRECTORY/transition_SupportOfMorphTransition_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

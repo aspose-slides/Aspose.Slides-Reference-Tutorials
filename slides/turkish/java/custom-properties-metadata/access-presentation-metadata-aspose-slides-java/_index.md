@@ -103,6 +103,7 @@ Bu özellik, parolaya ihtiyaç duymadan sunumlardan meta verileri almanıza olan
    ```java
    // Belirtilen yükleme seçenekleriyle sunum dosyasını açma
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

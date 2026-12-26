@@ -111,6 +111,7 @@ opts.setSlidesLayoutOptions(notesOptions);
 try {
     // カスタマイズされたオプションを使用してプレゼンテーションをTIFF形式で保存します
     pres.save(dir + "TestNotes_out.tiff\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

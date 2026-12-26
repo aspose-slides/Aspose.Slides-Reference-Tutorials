@@ -53,7 +53,7 @@ setup_aspose()
 Chcete-li odemknout všechny funkce, postupujte takto:
 1. **Stáhnout dočasnou licenci**Navštivte [Stránka s dočasnou licencí společnosti Aspose](https://purchase.aspose.com/temporary-license/).
 2. **Použít licenci**:
-   ```python
+```python
 z importu z aspose.slides licence
 
 def aplikovat_licenci():

@@ -111,6 +111,7 @@ effect.timing.rewind = True
 將變更儲存到新文件。
 ```python
 # 儲存修改後的簡報\presentation.save(YOUR_OUTPUT_DIRECTORY + "AnimationRewind-out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

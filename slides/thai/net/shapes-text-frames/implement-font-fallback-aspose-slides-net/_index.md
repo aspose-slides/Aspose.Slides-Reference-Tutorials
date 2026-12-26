@@ -114,6 +114,7 @@ uint endUnicodeIndexEmoji = 0x1F64F;   // สิ้นสุดช่วงอ�
 ##### ขั้นตอนที่ 2: สร้างกฎสำรอง
 ```csharp
 string[] fontNamesEmoji = { "Segoe UI Emoji, Segoe UI Symbol\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

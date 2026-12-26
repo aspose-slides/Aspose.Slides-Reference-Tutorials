@@ -341,7 +341,7 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
     for (IChartSeries ser : chart.getChartData().getSeries()) {
         ser.getLabels().getDefaultDataLabelFormat().setShowValue(true);
     }
-    ```
+```
 
 ### ตั้งค่าสีเติมของแถบ up/down
 #### ภาพรวม
@@ -362,7 +362,7 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
             ser.getFormat().getFill().getSolidFillColor().setColor(Color.DARKSEAGREEN); // Down bars in dark sea green
         }
     }
-    ```
+```
 
 ### บันทึกไฟล์ PowerPoint
 #### ภาพรวม
@@ -375,7 +375,7 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 
 ```java
     pres.save("Add_Stock_Chart.pptx", com.aspose.slides.SaveFormat.Pptx);
-    ```
+```
 
 ## ปัญหาทั่วไปและการแก้ไขข้อผิดพลาด
 - **แผนภูมิไม่แสดง** – ตรวจสอบให้แน่ใจว่า พิกัด X/Y และขนาดของแผนภูมิเยอะแนบอยู่ในขอบเขตของสไลด์.  

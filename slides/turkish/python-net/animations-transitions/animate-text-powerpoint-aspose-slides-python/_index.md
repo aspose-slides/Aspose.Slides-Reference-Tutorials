@@ -136,6 +136,7 @@ Son olarak sunumunuzu belirlediğiniz bir dizine kaydedin:
 ```python
     # Sunuyu animasyonlarla kaydedin
 presentation.save("YOUR_OUTPUT_DIRECTORY/AnimateTextEffect_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

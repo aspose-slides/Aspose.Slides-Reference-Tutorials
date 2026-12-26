@@ -110,7 +110,7 @@ Dostosowywanie właściwości logicznych jest kluczowe dla zachowania integralno
 
 2. **Modyfikuj właściwości logiczne**
    - Zmień ustawienia dokumentu, takie jak `setLinksUpToDate`.
-   ```java
+```java
 documentProperties.setLinksUpToDate(true);
 ``` 
 

@@ -103,6 +103,7 @@ Create a file stream to write the slide content into an SVG file:
 
 ```csharp
 using (FileStream svgStream = new FileStream(dataDir + "/pptxFileName.svg\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

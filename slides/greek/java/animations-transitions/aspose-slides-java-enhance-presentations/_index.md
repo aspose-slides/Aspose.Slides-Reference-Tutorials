@@ -133,7 +133,7 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 1. **Εγκατάσταση της βιβλιοθήκης** – χρησιμοποιήστε Maven ή Gradle, ή κατεβάστε την απευθείας από [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/).  
 2. **Απόκτηση άδειας** – ξεκινήστε με μια δωρεάν δοκιμή από [Temporary License](https://purchase.aspose.com/temporary-license/) και αναβαθμίστε σε πλήρη άδεια στο [Purchase Aspose.Slides](https://purchase.aspose.com/buy) για παραγωγικές εργασίες.  
 3. **Βασική αρχικοποίηση** – δημιουργήστε ένα νέο αντικείμενο `Presentation` και φορτώστε ή δημιουργήστε διαφάνειες όπως απαιτείται.  
-   ```java
+```java
 import com.aspose.slides.*;
 
 Presentation pres = new Presentation();

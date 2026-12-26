@@ -71,7 +71,7 @@ Om ervoor te zorgen dat uw inhoud binnen specifieke afmetingen past zonder de be
 2. **Laad uw presentatie**:
    Geef het pad naar uw document en uitvoerbestanden op.
    
-   ```python
+```python
 document_path = 'UW_DOCUMENTENMAP/welkom-bij-powerpoint.pptx'
 output_path = 'UW_UITVOERMAP/layout_slide_size_scale_out.pptx'
 ```

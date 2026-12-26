@@ -103,6 +103,7 @@ Esta función permite recuperar metadatos de presentaciones sin necesidad de con
    ```java
    // Abrir el archivo de presentación con las opciones de carga especificadas
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

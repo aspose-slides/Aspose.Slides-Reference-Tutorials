@@ -119,6 +119,7 @@ This defines the Unicode range for emojis.
 ##### Step 2: Create Fallback Rule
 ```csharp
 string[] fontNamesEmoji = { "Segoe UI Emoji, Segoe UI Symbol\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

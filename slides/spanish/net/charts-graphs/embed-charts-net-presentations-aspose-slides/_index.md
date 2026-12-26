@@ -98,6 +98,7 @@ Repasemos los pasos para crear y agregar un gráfico a su presentación.
 1. **Descripción general**:Guarde la presentación en un archivo después de agregar el gráfico.
    ```csharp
    pres.Save("YOUR_DOCUMENT_DIRECTORY\\Chart_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

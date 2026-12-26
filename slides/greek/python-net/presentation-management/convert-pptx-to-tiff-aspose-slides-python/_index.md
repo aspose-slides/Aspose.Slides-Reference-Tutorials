@@ -85,6 +85,7 @@ with slides.Presentation(input_directory + "welcome-to-powerpoint.pptx") as pres
 
 ```python
 presentation.save(output_directory + "convert_to_tiff_out.tiff\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

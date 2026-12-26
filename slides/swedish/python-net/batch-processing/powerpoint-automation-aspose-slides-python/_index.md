@@ -68,7 +68,7 @@ Att komma åt en bild via index är viktigt när du behöver manipulera eller h�
 #### Implementeringssteg
 1. **Definiera dokumentsökväg**
    
-   ```python
+```python
 dokument_sökväg = "DIN_DOKUMENT_KATALOG/välkommen-till-powerpoint.pptx"
 ```
 
@@ -76,7 +76,7 @@ dokument_sökväg = "DIN_DOKUMENT_KATALOG/välkommen-till-powerpoint.pptx"
    
    Use a context manager to ensure resources are managed efficiently:
 
-   ```python
+```python
 with slides.Presentation(document_path) as presentation:
     # Proceed to manipulate slides
 ```
@@ -85,7 +85,7 @@ with slides.Presentation(document_path) as presentation:
    
    Få åtkomst till bilder med hjälp av deras index, med början från noll för den första bilden:
 
-   ```python
+```python
 slide = presentation.slides[0]
 returnera bild # Bildobjektet kan nu användas för ytterligare åtgärder
 ```
@@ -98,7 +98,7 @@ Creating a new PowerPoint presentation allows you to start with a fresh file and
 #### Implementation Steps
 1. **Define Output Path**
    
-   ```python
+```python
 output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
 ```
 
@@ -106,7 +106,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
    
    Använd `Presentation` klass för att skapa en ny presentationsinstans:
 
-   ```python
+```python
 med slides.Presentation() som presentation:
     # Lägg till bilder eller innehåll här
 ```
@@ -115,7 +115,7 @@ med slides.Presentation() som presentation:
    
    Utilize predefined layouts for adding blank slides:
 
-   ```python
+```python
 blank_slide_layout = presentation.layout_slides.get_by_type(slides.SlideLayoutType.BLANK)
 presentation.slides.add_empty_slide(blank_slide_layout)
 ```
@@ -124,7 +124,7 @@ presentation.slides.add_empty_slide(blank_slide_layout)
    
    Spara din nya presentation på önskad plats:
 
-   ```python
+```python
 presentation.save(output_path, slides.export.SaveFormat.PPTX)
 ```
 
@@ -136,7 +136,7 @@ Adding text to a slide is crucial for delivering content effectively in presenta
 #### Implementation Steps
 1. **Define Input and Output Paths**
    
-   ```python
+```python
 input_path = "YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx"
 output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
 ```
@@ -145,7 +145,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
    
    Använd en kontexthanterare för effektiv resurshantering:
 
-   ```python
+```python
 med slides.Presentation(input_path) som presentation:
     slide = presentation.slides[0]
 ```
@@ -154,7 +154,7 @@ med slides.Presentation(input_path) som presentation:
    
    Add and configure a text box shape:
 
-   ```python
+```python
 text_box = slide.shapes.add_auto_shape(slides.ShapeType.RECTANGLE, 100, 50, 300, 150)
 text_frame = text_box.text_frame
 text_frame.text = "Hello, Aspose.Slides!"
@@ -164,7 +164,7 @@ text_frame.text = "Hello, Aspose.Slides!"
    
    Spara ändringar i en ny fil:
 
-   ```python
+```python
 presentation.save(output_path, slides.export.SaveFormat.PPTX)
 ```
 

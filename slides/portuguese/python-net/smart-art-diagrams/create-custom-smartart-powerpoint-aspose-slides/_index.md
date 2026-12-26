@@ -109,6 +109,7 @@ Por fim, salve sua apresentação em um diretório especificado:
 
 ```python
 # Salve a apresentação com SmartArt\presentation.save("SEU_DIRETÓRIO_DE_SAÍDA/smart_art_organization_chart_layout_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

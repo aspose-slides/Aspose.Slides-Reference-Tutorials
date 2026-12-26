@@ -59,7 +59,7 @@
 1. **Φόρτωση της παρουσίασης**:
    Ξεκινήστε φορτώνοντας την παρουσίαση PowerPoint που περιέχει τα στοιχεία ελέγχου ActiveX.
 
-   ```python
+```python
 def change_textbox_and_image():
     με slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") ως παρουσίαση:
         διαφάνεια = παρουσίαση.slides[0]
@@ -67,7 +67,7 @@ def change_textbox_and_image():
 2. **Access the TextBox Control**:
    Access the specific control you intend to modify.
 
-   ```python
+```python
         control = slide.controls[0]
         if control.name == "TextBox1" and control.properties is not None:
             new_text = "Changed text"
@@ -79,7 +79,7 @@ def change_textbox_and_image():
 3. **Δημιουργία εικόνας αντικατάστασης**:
    Δημιουργήστε μια εικόνα για να αντικαταστήσετε το αρχικό περιεχόμενο κατά την ενεργοποίηση του ActiveX.
 
-   ```python
+```python
             import aspose.pydrawing as drawing
 
             # Δημιουργήστε μια εικόνα με καθορισμένες διαστάσεις
@@ -103,7 +103,7 @@ def change_textbox_and_image():
 4. **Add the Image to Presentation**:
    Finally, add this image as a substitute for the ActiveX control.
 
-   ```python
+```python
                 # Add the created image to presentation images
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
@@ -115,7 +115,7 @@ def change_textbox_and_image():
 1. **Φόρτωση της παρουσίασης**:
    Όπως και πριν, ξεκινήστε φορτώνοντας το αρχείο PowerPoint.
 
-   ```python
+```python
 def change_button_caption_and_image():
     με slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") ως παρουσίαση:
         διαφάνεια = παρουσίαση.slides[0]
@@ -123,7 +123,7 @@ def change_button_caption_and_image():
 2. **Access the Button Control**:
    Identify and modify the button control's caption.
 
-   ```python
+```python
         control = slide.controls[1]
         if control.name == "CommandButton1" and control.properties is not None:
             new_caption = "MessageBox"
@@ -133,7 +133,7 @@ def change_button_caption_and_image():
 3. **Δημιουργία εικόνας αντικατάστασης**:
    Δημιουργήστε μια εικόνα για οπτική αντικατάσταση.
 
-   ```python
+```python
             # Δημιουργήστε ένα bitmap για τις διαστάσεις του κουμπιού
             image = drawing.Bitmap(int(control.frame.width), int(control.frame.height))
             with drawing.Graphics.from_image(image) as graphics:
@@ -156,7 +156,7 @@ def change_button_caption_and_image():
 4. **Add the Image to Presentation**:
    Save the newly created image in your presentation.
 
-   ```python
+```python
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
 ### Δυνατότητα: Μετακίνηση στοιχείων ελέγχου ActiveX προς τα κάτω και αποθήκευση παρουσίασης
@@ -167,7 +167,7 @@ def change_button_caption_and_image():
 1. **Φόρτωση της παρουσίασης**:
    Ανοίξτε το έγγραφο PowerPoint για επεξεργασία.
 
-   ```python
+```python
 def move_active_x_controls_and_save():
     με slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") ως παρουσίαση:
         διαφάνεια = παρουσίαση.slides[0]
@@ -175,7 +175,7 @@ def move_active_x_controls_and_save():
 2. **Reposition Controls**:
    Iterate through controls to adjust their positions.
 
-   ```python
+```python
         for ctl in slide.controls:
             frame = ctl.frame
             # Move each control down by 100 points on the y-axis

@@ -139,6 +139,7 @@ Cuối cùng, lưu bản trình bày đã chỉnh sửa của bạn vào một t
 ```python
 # Lưu bài thuyết trình
 presentation.save("YOUR_OUTPUT_DIRECTORY/tables_clone_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

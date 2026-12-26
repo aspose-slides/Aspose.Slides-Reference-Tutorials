@@ -56,7 +56,7 @@ Nach der Installation der Bibliothek können Sie eine temporäre Lizenz erwerben
 - Besuchen [Seite „Temporäre Lizenz“ von Aspose](https://purchase.aspose.com/temporary-license/).
 - Füllen Sie das Anforderungsformular aus und erhalten Sie Ihre Lizenzdatei.
 - Wenden Sie die Lizenz in Ihrem Skript wie folgt an:
-  ```python
+```python
 Importieren Sie aspose.slides als Folien
 
 # Laden Sie die Lizenz

@@ -89,6 +89,7 @@ Enfin, enregistrez votre présentation à l’emplacement souhaité :
 # Enregistrez la présentation dans un répertoire de sortie spécifié.
 pres.save(
     "YOUR_OUTPUT_DIRECTORY/charts_font_properties_for_chart_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -68,7 +68,7 @@ Fitur ini meningkatkan keterbacaan dengan memungkinkan Anda menyesuaikan ukuran 
    
    Tambahkan bagan ke slide presentasi Anda pada posisi dan dimensi yang ditentukan.
    
-   ```python
+```python
 kelas PresentationExample(PresentationExample):
     def tambahkan_chart(diri):
         dengan slides.Presentation() sebagai pres:
@@ -81,7 +81,7 @@ kelas PresentationExample(PresentationExample):
    
    Adjust the font size of the legend to improve legibility.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def customize_legend(self):
         with slides.Presentation() as pres:
@@ -97,7 +97,7 @@ class PresentationExample(PresentationExample):
    
    Simpan perubahan untuk memastikan modifikasi Anda diterapkan.
    
-   ```python
+```python
 kelas PresentationExample(PresentationExample):
     def simpan_presentasi(diri, jalur_berkas):
         dengan slides.Presentation() sebagai pres:
@@ -120,7 +120,7 @@ Customizing the vertical axis range allows you to better control how data is dis
    
    Similar to setting up for legend customization, start by adding your chart.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def add_chart(self):
         with slides.Presentation() as pres:
@@ -133,7 +133,7 @@ class PresentationExample(PresentationExample):
    
    Tetapkan nilai minimum dan maksimum khusus untuk sumbu vertikal.
    
-   ```python
+```python
 kelas PresentationExample(PresentationExample):
     def kustomisasi_sumbu(diri):
         dengan slides.Presentation() sebagai pres:
@@ -153,7 +153,7 @@ kelas PresentationExample(PresentationExample):
    
    Ensure your changes are stored.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def save_presentation(self, file_path):
         with slides.Presentation() as pres:

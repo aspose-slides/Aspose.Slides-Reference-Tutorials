@@ -134,6 +134,7 @@ Detta segment bearbetar varje datapunkt för att beräkna dess procentandel av t
 def save_presentation(presentation, output_directory):
     # Spara din presentation med ändringar
     presentation.save(f"{output_directory}/charts_display_percentage_as_labels_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

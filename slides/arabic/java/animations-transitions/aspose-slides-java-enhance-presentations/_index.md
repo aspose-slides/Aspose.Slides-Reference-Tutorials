@@ -134,7 +134,7 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 1. **تثبيت المكتبة** – استخدم Maven أو Gradle، أو قم بتنزيلها مباشرة من [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/).  
 2. **الحصول على الترخيص** – ابدأ بتجربة مجانية من [Temporary License](https://purchase.aspose.com/temporary-license/) وارتقِ إلى ترخيص كامل عبر [Purchase Aspose.Slides](https://purchase.aspose.com/buy) لأعباء العمل الإنتاجية.  
 3. **التهيئة الأساسية** – أنشئ كائن `Presentation` جديد وحمّل أو أنشئ الشرائح حسب الحاجة.  
-   ```java
+```java
 import com.aspose.slides.*;
 
 Presentation pres = new Presentation();

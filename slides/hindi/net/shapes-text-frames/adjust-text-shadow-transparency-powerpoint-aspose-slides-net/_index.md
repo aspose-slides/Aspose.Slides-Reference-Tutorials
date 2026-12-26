@@ -82,6 +82,7 @@ Aspose.Slides की सभी सुविधाओं तक पहुंच�
 .NET के लिए Aspose.Slides का उपयोग करके अपनी PowerPoint फ़ाइल लोड करें।
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

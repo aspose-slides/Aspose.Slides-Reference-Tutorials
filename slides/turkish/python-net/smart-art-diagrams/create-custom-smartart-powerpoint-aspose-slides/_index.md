@@ -109,6 +109,7 @@ Son olarak sununuzu belirtilen dizine kaydedin:
 
 ```python
 # Sunuyu SmartArt\presentation.save("ÇIKTI_DİZİNİNİZ/akıllı_sanat_kuruluş_şeması_düzeni_çıkışı.pptx\ ile kaydedin
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

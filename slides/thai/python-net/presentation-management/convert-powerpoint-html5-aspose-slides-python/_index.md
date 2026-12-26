@@ -53,7 +53,7 @@ setup_aspose()
 หากต้องการปลดล็อคคุณสมบัติครบถ้วน ให้ทำตามขั้นตอนเหล่านี้:
 1. **ดาวน์โหลดใบอนุญาตชั่วคราว**เยี่ยม [หน้าใบอนุญาตชั่วคราวของ Aspose](https://purchase-aspose.com/temporary-license/).
 2. **การสมัครใบอนุญาต**-
-   ```python
+```python
 จากการนำเข้า aspose.slides ใบอนุญาต
 
 def apply_license():

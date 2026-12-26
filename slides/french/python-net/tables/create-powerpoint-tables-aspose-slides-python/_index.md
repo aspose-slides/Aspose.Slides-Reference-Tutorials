@@ -110,6 +110,7 @@ Enfin, enregistrez votre présentation à un emplacement spécifié :
 
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/tables_create_table_out.ppt\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -114,6 +114,7 @@ uint endUnicodeIndexEmoji = 0x1F64F;   // Τέλος εύρους emoji
 ##### Βήμα 2: Δημιουργία εφεδρικού κανόνα
 ```csharp
 string[] fontNamesEmoji = { "Segoe UI Emoji, Segoe UI Symbol\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

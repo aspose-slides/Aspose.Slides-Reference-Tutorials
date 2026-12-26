@@ -60,7 +60,7 @@ Hiểu được số lượng khung OLE giúp quản lý nội dung hiệu quả
 ##### Các bước thực hiện
 1. **Nhập Aspose.Slides**: Đảm bảo thư viện đã được nhập.
 2. **Xác định hàm**:
-   ```python
+```python
 def get_ole_object_frame_count(slides_collection):
     số lượng khung hình, số lượng khung hình trống = 0, 0
     
@@ -92,7 +92,7 @@ Streamline your presentation by deleting all embedded binaries upon loading the 
 ##### Implementation Steps
 1. **Set Load Options**:
    Configure load options to delete binaries automatically.
-   ```python
+```python
 def delete_embedded_binary_objects():
     load_options = slides.LoadOptions()
     load_options.delete_embedded_binary_objects = True

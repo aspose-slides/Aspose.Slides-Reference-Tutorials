@@ -68,7 +68,7 @@ L'accesso a una diapositiva tramite indice è essenziale quando è necessario mo
 #### Fasi di implementazione
 1. **Definisci percorso documento**
    
-   ```python
+```python
 document_path = "DIRECTORY_DEL_TUO_DOCUMENTO/benvenuto-in-powerpoint.pptx"
 ```
 
@@ -76,7 +76,7 @@ document_path = "DIRECTORY_DEL_TUO_DOCUMENTO/benvenuto-in-powerpoint.pptx"
    
    Use a context manager to ensure resources are managed efficiently:
 
-   ```python
+```python
 with slides.Presentation(document_path) as presentation:
     # Proceed to manipulate slides
 ```
@@ -85,7 +85,7 @@ with slides.Presentation(document_path) as presentation:
    
    Accedi alle diapositive utilizzando il loro indice, partendo da zero per la prima diapositiva:
 
-   ```python
+```python
 slide = presentazione.slides[0]
 restituisci diapositiva # L'oggetto diapositiva può ora essere utilizzato per ulteriori operazioni
 ```
@@ -98,7 +98,7 @@ Creating a new PowerPoint presentation allows you to start with a fresh file and
 #### Implementation Steps
 1. **Define Output Path**
    
-   ```python
+```python
 output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
 ```
 
@@ -106,7 +106,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
    
    Utilizzare il `Presentation` classe per creare una nuova istanza di presentazione:
 
-   ```python
+```python
 con slides.Presentation() come presentazione:
     # Aggiungi diapositive o contenuti qui
 ```
@@ -115,7 +115,7 @@ con slides.Presentation() come presentazione:
    
    Utilize predefined layouts for adding blank slides:
 
-   ```python
+```python
 blank_slide_layout = presentation.layout_slides.get_by_type(slides.SlideLayoutType.BLANK)
 presentation.slides.add_empty_slide(blank_slide_layout)
 ```
@@ -124,7 +124,7 @@ presentation.slides.add_empty_slide(blank_slide_layout)
    
    Salva la nuova presentazione nella posizione desiderata:
 
-   ```python
+```python
 presentazione.salva(percorso_output, diapositive.esporta.SaveFormat.PPTX)
 ```
 
@@ -136,7 +136,7 @@ Adding text to a slide is crucial for delivering content effectively in presenta
 #### Implementation Steps
 1. **Define Input and Output Paths**
    
-   ```python
+```python
 input_path = "YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx"
 output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
 ```
@@ -145,7 +145,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
    
    Utilizzare un gestore di contesto per una gestione efficiente delle risorse:
 
-   ```python
+```python
 con slides.Presentation(input_path) come presentazione:
     slide = presentazione.slides[0]
 ```
@@ -154,7 +154,7 @@ con slides.Presentation(input_path) come presentazione:
    
    Add and configure a text box shape:
 
-   ```python
+```python
 text_box = slide.shapes.add_auto_shape(slides.ShapeType.RECTANGLE, 100, 50, 300, 150)
 text_frame = text_box.text_frame
 text_frame.text = "Hello, Aspose.Slides!"
@@ -164,7 +164,7 @@ text_frame.text = "Hello, Aspose.Slides!"
    
    Salva le modifiche in un nuovo file:
 
-   ```python
+```python
 presentazione.salva(percorso_output, diapositive.esporta.SaveFormat.PPTX)
 ```
 

@@ -126,6 +126,7 @@ pres.Slides.AddFromPdf(pdfFileName);
 ```
 
 **لماذا هذا مهم:** التوفير في `SaveFormat.Pptx` يضمن أن يكون الناتج الخاص بك متوافقًا مع تطبيقات PowerPoint.
+```
 
 ### نصائح استكشاف الأخطاء وإصلاحها
 

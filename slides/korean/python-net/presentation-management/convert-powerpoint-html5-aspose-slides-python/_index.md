@@ -53,7 +53,7 @@ setup_aspose()
 모든 기능을 사용하려면 다음 단계를 따르세요.
 1. **임시 라이센스 다운로드**방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/).
 2. **라이센스 적용**:
-   ```python
+```python
 aspose.slides에서 라이센스 가져오기
 
 def apply_license():

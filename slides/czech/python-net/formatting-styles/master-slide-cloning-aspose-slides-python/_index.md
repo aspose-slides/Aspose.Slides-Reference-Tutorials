@@ -77,7 +77,7 @@ Tato funkce umožňuje porovnat rozměry snímků klonované prezentace s rozmě
 1. **Načíst zdrojovou prezentaci:**
    Načtěte původní soubor prezentace, abyste získali přístup k jeho vlastnostem a obsahu.
    
-   ```python
+```python
 data_dir = "ADRESÁŘ_VAŠEHO_DOKUMENTU/"
 out_dir = "VÁŠ_VÝSTUPNÍ_ADRESÁŘ/"
 
@@ -89,7 +89,7 @@ s prezentací slides.Presentation(data_dir + „welcome-to-powerpoint.pptx“):
 2. **Create an Auxiliary Presentation:**
    This is where you'll clone your slides.
 
-   ```python
+```python
 with slides.Presentation() as aux_presentation:
     ...
 ```
@@ -97,7 +97,7 @@ with slides.Presentation() as aux_presentation:
 3. **Nastavit velikost snímku:**
    Přizpůsobte velikost snímku pomocné prezentace velikosti snímku zdrojového textu.
    
-   ```python
+```python
 snímek = prezentace.snímky[0]
 aux_presentation.slide_size.set_size(
     prezentace.velikost_snímku.typ,
@@ -108,7 +108,7 @@ aux_presentation.slide_size.set_size(
 4. **Clone and Modify Slides:**
    Clone a specific slide to the new presentation.
 
-   ```python
+```python
 # Clone the first slide from original to auxiliary presentation
 aux_presentation.slides.insert_clone(0, slide)
 

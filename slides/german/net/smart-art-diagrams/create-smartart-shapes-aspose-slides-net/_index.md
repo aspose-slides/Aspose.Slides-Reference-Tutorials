@@ -97,6 +97,7 @@ Wir beginnen mit dem Einrichten eines Verzeichnisses, erstellen ein Präsentatio
    Speichern Sie Ihre Präsentation abschließend im gewünschten Verzeichnis:
    ```csharp
    pres.Save(dataDir + "SimpleSmartArt_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

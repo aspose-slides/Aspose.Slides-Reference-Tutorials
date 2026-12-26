@@ -97,6 +97,7 @@ Vi börjar med att skapa en katalog, skapa ett presentationsobjekt och sedan lä
    Slutligen, spara din presentation i önskad katalog:
    ```csharp
    pres.Save(dataDir + "SimpleSmartArt_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

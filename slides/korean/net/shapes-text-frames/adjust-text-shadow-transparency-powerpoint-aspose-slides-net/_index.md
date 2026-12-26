@@ -82,6 +82,7 @@ Aspose.Slides의 모든 기능에 액세스하려면 다음을 고려하세요.
 Aspose.Slides for .NET을 사용하여 PowerPoint 파일을 로드합니다.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

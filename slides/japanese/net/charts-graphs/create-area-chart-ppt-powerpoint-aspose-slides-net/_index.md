@@ -89,13 +89,13 @@ chart.ValidateChartLayout();
 軸の値を理解することは、データ表現において非常に重要です。軸の値を取得する方法は次のとおりです。
 1. **垂直軸の値を取得します。**
    垂直軸から最大値と最小値を取得します。
-   ```csharp
+```csharp
 ダブル最大値 = chart.Axes.VerticalAxis.ActualMaxValue;
 ダブル最小値 = chart.Axes.VerticalAxis.ActualMinValue;
 ```
 2. **Get Horizontal Axis Scales:**
    Obtain major and minor unit scales for horizontal axis adjustment.
-   ```csharp
+```csharp
 double majorUnit = chart.Axes.HorizontalAxis.ActualMajorUnit;
 double minorUnit = chart.Axes.HorizontalAxis.ActualMinorUnit;
 ```

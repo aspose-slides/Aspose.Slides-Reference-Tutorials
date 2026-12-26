@@ -125,6 +125,7 @@ dynamic shape = pres.Slides[0].Shapes[0];
 foreach (var adj in shape.Adjustments)
 {
     // ตัวอย่าง: Console.WriteLine("\ ประเภทสำหรับจุด {0} คือ \"{1}\"\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

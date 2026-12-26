@@ -109,6 +109,7 @@ Slutligen, spara din presentation till en angiven katalog:
 
 ```python
 # Spara presentationen med SmartArt\presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_organization_chart_layout_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

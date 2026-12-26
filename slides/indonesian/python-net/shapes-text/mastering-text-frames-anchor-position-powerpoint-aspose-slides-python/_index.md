@@ -147,6 +147,7 @@ Terakhir, simpan presentasi Anda ke lokasi yang diinginkan:
 
 ```python
 # Tentukan direktori keluaran dan simpan presentasi\presentation.save("YOUR_OUTPUT_DIRECTORY/text_set_anchor_text_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

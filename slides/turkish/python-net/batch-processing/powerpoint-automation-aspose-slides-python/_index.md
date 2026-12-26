@@ -68,7 +68,7 @@ Bir sunumdaki belirli bir slayttan içerik düzenlemeniz veya almanız gerektiğ
 #### Uygulama Adımları
 1. **Belge Yolunu Tanımla**
    
-   ```python
+```python
 document_path = "BELGE_DİZİNİNİZ/powerpoint'e-hoşgeldiniz.pptx"
 ```
 
@@ -76,7 +76,7 @@ document_path = "BELGE_DİZİNİNİZ/powerpoint'e-hoşgeldiniz.pptx"
    
    Use a context manager to ensure resources are managed efficiently:
 
-   ```python
+```python
 with slides.Presentation(document_path) as presentation:
     # Proceed to manipulate slides
 ```
@@ -85,7 +85,7 @@ with slides.Presentation(document_path) as presentation:
    
    İlk slayt için sıfırdan başlayarak dizinlerini kullanarak slaytlara erişin:
 
-   ```python
+```python
 slayt = sunum.slaytlar[0]
 return slide # Slayt nesnesi artık daha fazla işlem için kullanılabilir
 ```
@@ -98,7 +98,7 @@ Creating a new PowerPoint presentation allows you to start with a fresh file and
 #### Implementation Steps
 1. **Define Output Path**
    
-   ```python
+```python
 output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
 ```
 
@@ -106,7 +106,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
    
    Kullanın `Presentation` yeni bir sunum örneği oluşturmak için sınıf:
 
-   ```python
+```python
 slides.Presentation() ile sunum olarak:
     # Buraya slayt veya içerik ekleyin
 ```
@@ -115,7 +115,7 @@ slides.Presentation() ile sunum olarak:
    
    Utilize predefined layouts for adding blank slides:
 
-   ```python
+```python
 blank_slide_layout = presentation.layout_slides.get_by_type(slides.SlideLayoutType.BLANK)
 presentation.slides.add_empty_slide(blank_slide_layout)
 ```
@@ -124,7 +124,7 @@ presentation.slides.add_empty_slide(blank_slide_layout)
    
    Yeni sununuzu istediğiniz yere kaydedin:
 
-   ```python
+```python
 sunum.kaydet(çıktı_yolu, slaytlar.dışa_aktar.Biçimlendir.PPTX)
 ```
 
@@ -136,7 +136,7 @@ Adding text to a slide is crucial for delivering content effectively in presenta
 #### Implementation Steps
 1. **Define Input and Output Paths**
    
-   ```python
+```python
 input_path = "YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx"
 output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
 ```
@@ -145,7 +145,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
    
    Verimli kaynak kullanımı için bir bağlam yöneticisi kullanın:
 
-   ```python
+```python
 slides.Presentation(input_path) sunum olarak:
     slayt = sunum.slaytlar[0]
 ```
@@ -154,7 +154,7 @@ slides.Presentation(input_path) sunum olarak:
    
    Add and configure a text box shape:
 
-   ```python
+```python
 text_box = slide.shapes.add_auto_shape(slides.ShapeType.RECTANGLE, 100, 50, 300, 150)
 text_frame = text_box.text_frame
 text_frame.text = "Hello, Aspose.Slides!"
@@ -164,7 +164,7 @@ text_frame.text = "Hello, Aspose.Slides!"
    
    Değişiklikleri yeni bir dosyaya kaydet:
 
-   ```python
+```python
 sunum.kaydet(çıktı_yolu, slaytlar.dışa_aktar.Biçimlendir.PPTX)
 ```
 

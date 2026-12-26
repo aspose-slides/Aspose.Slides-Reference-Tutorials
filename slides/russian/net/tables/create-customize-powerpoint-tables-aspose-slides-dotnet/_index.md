@@ -126,6 +126,7 @@ cell.CellFormat.BorderRight.Width = 5;
 ```csharp
 // Сохраните презентацию с указанным именем файла и форматом.
 pres.Save("StandardTables_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

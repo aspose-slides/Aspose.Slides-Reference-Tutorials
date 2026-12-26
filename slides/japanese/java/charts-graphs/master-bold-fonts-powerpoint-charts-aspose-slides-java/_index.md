@@ -128,6 +128,7 @@ chart.getChartDataTable().getTextFormat().getPortionFormat().setFontHeight(20);
 #### ステップ5: プレゼンテーションを保存する
 ```java
 pres.save("YOUR_OUTPUT_DIRECTORY/output.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

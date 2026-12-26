@@ -134,6 +134,7 @@ Ez a szegmens feldolgozza az egyes adatpontokat, kiszámítja az összesített �
 def save_presentation(presentation, output_directory):
     # Mentse el a prezentációt módosításokkal
     presentation.save(f"{output_directory}/charts_display_percentage_as_labels_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

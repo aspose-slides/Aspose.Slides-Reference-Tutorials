@@ -82,6 +82,7 @@ Install-Package Aspose.Slides
 Φορτώστε το αρχείο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -86,6 +86,7 @@ Crea un oggetto autore utilizzando `CommentAuthors.AddAuthor` metodo. Questo con
 ```csharp
 // Aggiungi un autore per i commenti
 ICommentAuthor author1 = pres.CommentAuthors.AddAuthor("Author_1\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

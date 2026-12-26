@@ -89,13 +89,13 @@ chart.ValidateChartLayout();
 การทำความเข้าใจค่าแกนเป็นสิ่งสำคัญสำหรับการแสดงข้อมูล นี่คือวิธีที่คุณสามารถดึงข้อมูลได้:
 1. **รับค่าแกนแนวตั้ง:**
    ดึงค่าสูงสุดและต่ำสุดจากแกนตั้ง
-   ```csharp
+```csharp
 ค่า maxValue สองเท่า = แผนภูมิ.Axes.VerticalAxis.ActualMaxValue;
 ค่า minValue สองเท่า = แผนภูมิ.Axes.VerticalAxis.ActualMinValue;
 ```
 2. **Get Horizontal Axis Scales:**
    Obtain major and minor unit scales for horizontal axis adjustment.
-   ```csharp
+```csharp
 double majorUnit = chart.Axes.HorizontalAxis.ActualMajorUnit;
 double minorUnit = chart.Axes.HorizontalAxis.ActualMinorUnit;
 ```

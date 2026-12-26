@@ -53,7 +53,7 @@ setup_aspose()
 Untuk membuka fitur lengkap, ikuti langkah-langkah berikut:
 1. **Unduh Lisensi Sementara**Mengunjungi [Halaman lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/).
 2. **Terapkan Lisensi**:
-   ```python
+```python
 dari aspose.slides impor Lisensi
 
 def terapkan_lisensi():

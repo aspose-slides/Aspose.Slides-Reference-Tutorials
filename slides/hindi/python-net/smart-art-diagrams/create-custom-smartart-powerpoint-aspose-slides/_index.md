@@ -109,6 +109,7 @@ smart.nodes[0].organization_chart_layout = slides.smartart.OrganizationChartLayo
 
 ```python
 # प्रस्तुति को SmartArt\presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_organization_chart_layout_out.pptx\ के साथ सहेजें
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

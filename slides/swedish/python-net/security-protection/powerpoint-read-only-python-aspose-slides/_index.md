@@ -80,6 +80,7 @@ class ReadWriteProtection:
         with slides.Presentation(presentation_path) as presentation:
             presentation.protection_manager.set_write_protection(self.password)
             presentation.save(f"{output_directory}/save_as_read_only_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

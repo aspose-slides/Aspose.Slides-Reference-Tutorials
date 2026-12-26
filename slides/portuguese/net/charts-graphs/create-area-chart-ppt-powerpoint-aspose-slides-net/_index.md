@@ -89,13 +89,13 @@ Esta etapa garante que todos os componentes estejam alinhados e exibidos correta
 Entender os valores dos eixos é crucial para a representação de dados. Veja como você pode recuperá-los:
 1. **Obter valores do eixo vertical:**
    Recuperar valores máximos e mínimos do eixo vertical.
-   ```csharp
+```csharp
 double maxValue = gráfico.Eixos.EixoVertical.ValorMáximoAtual;
 duplo minValue = gráfico.Eixos.EixoVertical.ValorMinReal;
 ```
 2. **Get Horizontal Axis Scales:**
    Obtain major and minor unit scales for horizontal axis adjustment.
-   ```csharp
+```csharp
 double majorUnit = chart.Axes.HorizontalAxis.ActualMajorUnit;
 double minorUnit = chart.Axes.HorizontalAxis.ActualMinorUnit;
 ```

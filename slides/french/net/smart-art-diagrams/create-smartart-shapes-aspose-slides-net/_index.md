@@ -97,6 +97,7 @@ Nous commencerons par configurer un répertoire, créer un objet de présentatio
    Enfin, enregistrez votre présentation dans le répertoire souhaité :
    ```csharp
    pres.Save(dataDir + "SimpleSmartArt_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

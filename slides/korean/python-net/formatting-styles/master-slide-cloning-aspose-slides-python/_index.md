@@ -77,7 +77,7 @@ Python용 Aspose.Slides를 사용하여 슬라이드 크기를 설정하고 슬�
 1. **소스 프레젠테이션 로드:**
    원본 프레젠테이션 파일을 로드하여 속성과 내용에 액세스하세요.
    
-   ```python
+```python
 data_dir = "문서 디렉토리/"
 출력 디렉토리 = "당신의 출력 디렉토리/"
 
@@ -89,7 +89,7 @@ slides.Presentation(data_dir + "welcome-to-powerpoint.pptx")를 프레젠테이�
 2. **Create an Auxiliary Presentation:**
    This is where you'll clone your slides.
 
-   ```python
+```python
 with slides.Presentation() as aux_presentation:
     ...
 ```
@@ -97,7 +97,7 @@ with slides.Presentation() as aux_presentation:
 3. **슬라이드 크기 설정:**
    보조 프레젠테이션의 슬라이드 크기를 원본 프레젠테이션의 슬라이드 크기에 맞추세요.
    
-   ```python
+```python
 슬라이드 = 프레젠테이션.슬라이드[0]
 aux_presentation.slide_size.set_size(
     프레젠테이션.슬라이드_크기.유형,
@@ -108,7 +108,7 @@ aux_presentation.slide_size.set_size(
 4. **Clone and Modify Slides:**
    Clone a specific slide to the new presentation.
 
-   ```python
+```python
 # Clone the first slide from original to auxiliary presentation
 aux_presentation.slides.insert_clone(0, slide)
 

@@ -115,6 +115,7 @@ Aspose.Slides for .NET을 사용하여 수정된 프레젠테이션을 원하는
 ```csharp
 string outputDir = \@"YOUR_OUTPUT_DIRECTORY";
 pres.Save(outputDir + "SetFileTypeForAnEmbeddingObject.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

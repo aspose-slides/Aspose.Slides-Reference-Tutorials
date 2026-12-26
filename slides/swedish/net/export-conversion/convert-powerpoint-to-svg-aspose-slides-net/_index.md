@@ -98,6 +98,7 @@ Skapa en filström för att skriva bildinnehållet till en SVG-fil:
 
 ```csharp
 using (FileStream svgStream = new FileStream(dataDir + "/pptxFileName.svg\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

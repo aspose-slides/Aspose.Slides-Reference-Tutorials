@@ -131,6 +131,7 @@ port.PortionFormat.FillFormat.SolidFillColor.Color = Color.Blue;
 ##### الخطوة 4: حفظ العرض التقديمي
 ```csharp
 pres.Save(dataDir + "/pptxFont_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

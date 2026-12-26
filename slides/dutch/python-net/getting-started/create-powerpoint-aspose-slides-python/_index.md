@@ -91,6 +91,7 @@ slide.shapes.add_auto_shape(slides.ShapeType.LINE, 50, 150, 300, 0)
 
     # Sla de presentatie op in PPTX-formaat
 presentation.save("YOUR_OUTPUT_DIRECTORY/create_new_presentation_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

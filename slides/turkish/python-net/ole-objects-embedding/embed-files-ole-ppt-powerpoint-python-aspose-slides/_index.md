@@ -83,6 +83,7 @@ Gömmek istediğiniz dosyanın ikili içeriğini okuyun. Bu, dosyayı açmayı v
 
 ```python
 test_zip_path = os.path.join("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

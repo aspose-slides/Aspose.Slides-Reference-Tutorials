@@ -139,6 +139,7 @@ Cuối cùng, lưu bản trình bày với hình dạng đã tô màu:
 
 ```python
 pres.save(out_dir + "shapes_filltype_picture_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

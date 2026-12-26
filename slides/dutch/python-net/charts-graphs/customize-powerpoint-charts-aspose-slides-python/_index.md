@@ -68,7 +68,7 @@ Met deze functie verbetert u de leesbaarheid doordat u de lettergrootte van de l
    
    Voeg een grafiek toe aan uw presentatieslide op een opgegeven positie en met een opgegeven afmeting.
    
-   ```python
+```python
 klasse PresentatieVoorbeeld(PresentatieVoorbeeld):
     def add_chart(zelf):
         met slides.Presentation() als pres:
@@ -81,7 +81,7 @@ klasse PresentatieVoorbeeld(PresentatieVoorbeeld):
    
    Adjust the font size of the legend to improve legibility.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def customize_legend(self):
         with slides.Presentation() as pres:
@@ -97,7 +97,7 @@ class PresentationExample(PresentationExample):
    
    Sla de wijzigingen op om er zeker van te zijn dat uw wijzigingen worden toegepast.
    
-   ```python
+```python
 klasse PresentatieVoorbeeld(PresentatieVoorbeeld):
     def save_presentation(zelf, bestandspad):
         met slides.Presentation() als pres:
@@ -120,7 +120,7 @@ Customizing the vertical axis range allows you to better control how data is dis
    
    Similar to setting up for legend customization, start by adding your chart.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def add_chart(self):
         with slides.Presentation() as pres:
@@ -133,7 +133,7 @@ class PresentationExample(PresentationExample):
    
    Stel aangepaste minimum- en maximumwaarden in voor de verticale as.
    
-   ```python
+```python
 klasse PresentatieVoorbeeld(PresentatieVoorbeeld):
     def customize_axis(zelf):
         met slides.Presentation() als pres:
@@ -153,7 +153,7 @@ klasse PresentatieVoorbeeld(PresentatieVoorbeeld):
    
    Ensure your changes are stored.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def save_presentation(self, file_path):
         with slides.Presentation() as pres:

@@ -96,6 +96,7 @@ Po wprowadzeniu zmian zapisz prezentację z powrotem na dysku:
 ```java
 // Zapisz prezentację na dysku
 pres.save(outputDir + "/Result.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

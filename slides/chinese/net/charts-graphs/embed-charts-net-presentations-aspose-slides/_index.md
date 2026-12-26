@@ -98,6 +98,7 @@ using Aspose.Slides;
 1. **概述**：添加图表后，将演示文稿保存到文件中。
    ```csharp
    pres.Save("YOUR_DOCUMENT_DIRECTORY\\Chart_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

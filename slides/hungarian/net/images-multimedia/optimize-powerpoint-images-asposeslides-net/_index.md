@@ -82,6 +82,7 @@ Ez a funkció lehetővé teszi a képek tömörítését egy PowerPoint-bemutat�
 - Kezd azzal, hogy betöltöd a PowerPoint fájlodat egy Aspose.Slides-be. `Presentation` objektum.
 ```csharp
 string presentationName = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -125,6 +125,7 @@ Przeanalizuj każdy punkt regulacji, pokazując, jak odzyskać i potencjalnie zm
 foreach (var adj in shape.Adjustments)
 {
     // Przykład: Console.WriteLine("\ Typ dla punktu {0} to \"{1}\"\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

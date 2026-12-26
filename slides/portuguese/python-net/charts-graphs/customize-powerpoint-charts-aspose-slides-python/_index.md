@@ -68,7 +68,7 @@ Esse recurso melhora a legibilidade, permitindo que você ajuste o tamanho da fo
    
    Adicione um gráfico ao slide da sua apresentação em uma posição e dimensão especificadas.
    
-   ```python
+```python
 classe PresentationExample(ExemploDeApresentação):
     def add_chart(self):
         com slides.Presentation() como pres:
@@ -81,7 +81,7 @@ classe PresentationExample(ExemploDeApresentação):
    
    Adjust the font size of the legend to improve legibility.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def customize_legend(self):
         with slides.Presentation() as pres:
@@ -97,7 +97,7 @@ class PresentationExample(PresentationExample):
    
    Salve as alterações para garantir que suas modificações sejam aplicadas.
    
-   ```python
+```python
 classe PresentationExample(ExemploDeApresentação):
     def save_presentation(self, caminho_do_arquivo):
         com slides.Presentation() como pres:
@@ -120,7 +120,7 @@ Customizing the vertical axis range allows you to better control how data is dis
    
    Similar to setting up for legend customization, start by adding your chart.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def add_chart(self):
         with slides.Presentation() as pres:
@@ -133,7 +133,7 @@ class PresentationExample(PresentationExample):
    
    Defina valores mínimos e máximos personalizados para o eixo vertical.
    
-   ```python
+```python
 classe PresentationExample(ExemploDeApresentação):
     def customize_axis(self):
         com slides.Presentation() como pres:
@@ -153,7 +153,7 @@ classe PresentationExample(ExemploDeApresentação):
    
    Ensure your changes are stored.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def save_presentation(self, file_path):
         with slides.Presentation() as pres:

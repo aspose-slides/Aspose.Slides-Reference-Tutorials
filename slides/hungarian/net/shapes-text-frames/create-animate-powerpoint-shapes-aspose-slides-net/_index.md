@@ -140,6 +140,7 @@ using (Presentation presentation = new Presentation())
 {
     // Mentse a prezentációt a megadott elérési útra PPTX formátumban
     presentation.Save(dataDir + "presentation-out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -56,7 +56,7 @@ pip install aspose.slides
 - 방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/).
 - 요청 양식을 작성하여 라이센스 파일을 받으세요.
 - 스크립트에 라이센스를 다음과 같이 적용하세요.
-  ```python
+```python
 aspose.slides를 슬라이드로 가져오기
 
 # 라이센스를 로드하세요

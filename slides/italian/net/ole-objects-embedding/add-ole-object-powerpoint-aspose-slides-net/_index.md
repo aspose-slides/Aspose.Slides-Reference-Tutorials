@@ -115,6 +115,7 @@ Scopri come salvare la presentazione modificata nel formato desiderato utilizzan
 ```csharp
 string outputDir = \@"YOUR_OUTPUT_DIRECTORY";
 pres.Save(outputDir + "SetFileTypeForAnEmbeddingObject.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

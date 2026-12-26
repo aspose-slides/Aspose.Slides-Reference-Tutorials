@@ -110,6 +110,7 @@ Végül mentse el a módosított diagrammal ellátott bemutatót egy új fájlba
 ```csharp
     // Mentse el a frissített prezentációt
     presentation.Save(dataDir + "/ChangeChartCategoryAxis_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

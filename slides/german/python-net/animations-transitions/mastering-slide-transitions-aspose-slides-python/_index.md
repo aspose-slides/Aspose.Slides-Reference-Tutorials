@@ -85,6 +85,7 @@ def apply_circle_transition():
 
         # Speichern der Präsentation
         pres.save("YOUR_OUTPUT_DIRECTORY/transition_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

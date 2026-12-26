@@ -56,7 +56,7 @@ pip install aspose.slides
 - Посещать [Страница временной лицензии Aspose](https://purchase.aspose.com/temporary-license/).
 - Заполните форму запроса и получите файл лицензии.
 - Примените лицензию в своем скрипте следующим образом:
-  ```python
+```python
 импортировать aspose.slides как слайды
 
 # Загрузить лицензию

@@ -99,7 +99,7 @@ Tính năng này cho phép bạn sao chép một slide từ một tệp PowerPoi
    
    Sử dụng `insert_clone` phương pháp sao chép một slide cụ thể từ bản trình bày nguồn vào vị trí mong muốn trong bản trình bày đích:
    
-   ```python
+```python
 def insert_cloned_slide(đích, nguồn, chỉ mục):
     slide_collection = đích đến.slides
     # Chèn slide thứ hai từ nguồn vào chỉ mục 1 của đích

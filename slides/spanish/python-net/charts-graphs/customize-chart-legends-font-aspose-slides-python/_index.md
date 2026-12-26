@@ -135,6 +135,7 @@ Por último, guarda tu presentación con estas personalizaciones:
 
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/charts_font_properties_for_individual_legend_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

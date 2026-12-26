@@ -84,7 +84,7 @@ class PresentationWithSlides:
 
 2. **形状検索関数を定義する**
    特定の代替テキストを持つ図形を検索する関数を作成します。
-   ```python
+```python
 def find_shape(スライド, alt_text):
     「」
     指定された代替テキストを持つ図形を検索します。
@@ -104,7 +104,7 @@ def find_shape(スライド, alt_text):
 
 3. **Locate a Shape within a Slide**
    Implement a function to locate and print details of the shape:
-   ```python
+```python
 def find_shape_in_slide(presentation_path, slide_index=0):
     """
     Locate a shape within a specified slide of a presentation.

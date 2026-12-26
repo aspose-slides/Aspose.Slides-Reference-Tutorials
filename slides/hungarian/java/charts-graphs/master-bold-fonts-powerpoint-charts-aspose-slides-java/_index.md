@@ -128,6 +128,7 @@ Végül mentse el a prezentációt az alkalmazott módosításokkal.
 #### 5. lépés: Prezentáció mentése
 ```java
 pres.save("YOUR_OUTPUT_DIRECTORY/output.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

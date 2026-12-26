@@ -82,6 +82,7 @@ Met deze functie kunt u de dekking van een schaduweffect op tekst in een dia aan
 Laad uw PowerPoint-bestand met Aspose.Slides voor .NET.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

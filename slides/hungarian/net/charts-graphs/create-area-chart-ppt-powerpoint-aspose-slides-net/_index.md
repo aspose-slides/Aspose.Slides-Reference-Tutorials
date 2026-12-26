@@ -89,13 +89,13 @@ Ez a lépés biztosítja, hogy minden alkatrész megfelelően legyen illesztve �
 A tengelyértékek megértése kulcsfontosságú az adatábrázolás szempontjából. Így kérheti le őket:
 1. **Függőleges tengelyértékek lekérése:**
    A függőleges tengely maximális és minimális értékeinek lekérése.
-   ```csharp
+```csharp
 double maxValue = chart.Axes.VerticalAxis.ActualMaxValue;
 double minÉrték = chart.Axes.VerticalAxis.ActualMinÉrték;
 ```
 2. **Get Horizontal Axis Scales:**
    Obtain major and minor unit scales for horizontal axis adjustment.
-   ```csharp
+```csharp
 double majorUnit = chart.Axes.HorizontalAxis.ActualMajorUnit;
 double minorUnit = chart.Axes.HorizontalAxis.ActualMinorUnit;
 ```

@@ -92,6 +92,7 @@ pdfOptions.EmbedFullFonts = true; // Asegura que las fuentes estén incrustadas 
 ```csharp
 // Guarde la presentación como PDF con datos OLE.
 presentation.Save(outFilePath + "ExportedPresentation.pdf\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

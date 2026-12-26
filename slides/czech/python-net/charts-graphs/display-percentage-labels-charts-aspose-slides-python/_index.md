@@ -134,6 +134,7 @@ Tento segment zpracovává každý datový bod, vypočítává jeho procento z c
 def save_presentation(presentation, output_directory):
     # Uložte prezentaci s úpravami
     presentation.save(f"{output_directory}/charts_display_percentage_as_labels_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

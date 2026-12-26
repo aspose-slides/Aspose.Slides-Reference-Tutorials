@@ -140,7 +140,7 @@ Aspose.Slides for Java 是一套功能完整的 API，讓您在沒有 Microsoft 
 ### 步驟實作
 
 1. **載入簡報** – 建立指向來源檔案的 `Presentation` 實例。  
-   ```xml
+```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -150,12 +150,12 @@ Aspose.Slides for Java 是一套功能完整的 API，讓您在沒有 Microsoft 
 ```
 
 2. **存取投影片與圖表** – 取得投影片（通常是索引 0），並將第一個形狀轉型為 `IChart`。  
-   ```gradle
+```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
 3. **遍歷目標系列** – 選取要清除的系列（例如 `chart.getChartData().getSeries().get_Item(0)`），並對其資料點迴圈，將 X 與 Y 儲存格值設為 `null`。  
-   ```java
+```java
 import com.aspose.slides.*;
 
 public class ChartManipulation {

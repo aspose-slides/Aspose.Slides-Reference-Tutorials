@@ -98,6 +98,7 @@ def save(presentation, path, format, options):
 
 # चित्रण प्रयोजनों के लिए वास्तविक Aspose.Slides फ़ंक्शनों का अनुकरण करने के लिए नकली विधियों का उपयोग करना।
 save(presentation, output_dir + "secure_pptx.pdf\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -89,13 +89,13 @@ Bước này đảm bảo rằng tất cả các thành phần được căn ch�
 Hiểu các giá trị trục là rất quan trọng đối với việc biểu diễn dữ liệu. Sau đây là cách bạn có thể lấy chúng:
 1. **Lấy giá trị trục dọc:**
    Lấy giá trị lớn nhất và nhỏ nhất theo trục dọc.
-   ```csharp
+```csharp
 double maxValue = biểu đồ.Trục.Trục dọc.Giá trị tối đa thực tế;
 double minValue = biểu đồ.Trục.Trục dọc.Giá trị thực tế tối thiểu;
 ```
 2. **Get Horizontal Axis Scales:**
    Obtain major and minor unit scales for horizontal axis adjustment.
-   ```csharp
+```csharp
 double majorUnit = chart.Axes.HorizontalAxis.ActualMajorUnit;
 double minorUnit = chart.Axes.HorizontalAxis.ActualMinorUnit;
 ```

@@ -86,6 +86,7 @@ Vytvořte objekt autora pomocí `CommentAuthors.AddAuthor` metoda. To vám umož
 ```csharp
 // Přidat autora pro komentáře
 ICommentAuthor author1 = pres.CommentAuthors.AddAuthor("Author_1\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -92,6 +92,7 @@ pdfOptions.EmbedFullFonts = true; // รับประกันว่าแบ�
 ```csharp
 // บันทึกการนำเสนอเป็น PDF ที่มีข้อมูล OLE
 presentation.Save(outFilePath + "ExportedPresentation.pdf\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

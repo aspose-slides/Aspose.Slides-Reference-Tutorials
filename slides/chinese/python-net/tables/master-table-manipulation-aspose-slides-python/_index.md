@@ -139,6 +139,7 @@ table.columns.insert_clone(3, table.columns[1], False)
 ```python
 # 保存演示文稿
 presentation.save("YOUR_OUTPUT_DIRECTORY/tables_clone_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

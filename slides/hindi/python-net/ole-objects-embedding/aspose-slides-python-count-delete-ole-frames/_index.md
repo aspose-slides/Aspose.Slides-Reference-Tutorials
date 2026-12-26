@@ -60,7 +60,7 @@ OLE फ़्रेम की संख्या को समझने से �
 ##### कार्यान्वयन चरण
 1. **Aspose.Slides आयात करें**: सुनिश्चित करें कि लाइब्रेरी आयातित है.
 2. **फ़ंक्शन को परिभाषित करें**:
-   ```python
+```python
 def get_ole_object_frame_count(स्लाइड्स_संग्रह):
     ole_frames_count, खाली_ole_frames_count = 0, 0
     
@@ -92,7 +92,7 @@ Streamline your presentation by deleting all embedded binaries upon loading the 
 ##### Implementation Steps
 1. **Set Load Options**:
    Configure load options to delete binaries automatically.
-   ```python
+```python
 def delete_embedded_binary_objects():
     load_options = slides.LoadOptions()
     load_options.delete_embedded_binary_objects = True

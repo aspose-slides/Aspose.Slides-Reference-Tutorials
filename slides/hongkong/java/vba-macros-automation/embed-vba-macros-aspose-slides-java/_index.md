@@ -107,6 +107,7 @@ import com.aspose.slides.*;
 // 定義並新增標準 OLE 類型庫引用
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -110,7 +110,7 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 
 2. **Τροποποίηση ιδιοτήτων Boolean**
    - Αλλαγή ρυθμίσεων εγγράφου όπως `setLinksUpToDate`.
-   ```java
+```java
 documentProperties.setLinksUpToDate(true);
 ``` 
 

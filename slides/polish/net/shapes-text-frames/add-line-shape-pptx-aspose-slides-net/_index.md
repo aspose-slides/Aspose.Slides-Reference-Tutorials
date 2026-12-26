@@ -115,6 +115,7 @@ Na koniec zapisz prezentację z nowo dodanym kształtem.
 
 ```csharp
 pres.Save(dataDir + "/LineShape1_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

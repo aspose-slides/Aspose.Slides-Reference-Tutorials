@@ -132,7 +132,7 @@ Khuyến nghị sử dụng Java Development Kit (JDK) 16 hoặc mới hơn vì 
 1. **Install the library** – sử dụng Maven hoặc Gradle, hoặc tải trực tiếp từ [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/).  
 2. **License acquisition** – bắt đầu với bản dùng thử miễn phí từ [Temporary License](https://purchase.aspose.com/temporary-license/) và nâng cấp lên giấy phép đầy đủ tại [Purchase Aspose.Slides](https://purchase.aspose.com/buy) cho các tải công việc sản xuất.  
 3. **Basic initialization** – tạo một đối tượng `Presentation` mới và tải hoặc tạo slide theo nhu cầu.  
-   ```java
+```java
 import com.aspose.slides.*;
 
 Presentation pres = new Presentation();

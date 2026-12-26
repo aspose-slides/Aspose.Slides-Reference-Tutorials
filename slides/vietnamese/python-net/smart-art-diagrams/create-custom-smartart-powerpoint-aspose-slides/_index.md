@@ -109,6 +109,7 @@ Cuối cùng, lưu bài thuyết trình của bạn vào một thư mục đư�
 
 ```python
 # Lưu bản trình bày bằng SmartArt\presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_organization_chart_layout_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

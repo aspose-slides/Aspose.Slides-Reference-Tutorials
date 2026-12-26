@@ -140,6 +140,7 @@ using (Presentation presentation = new Presentation())
 {
     // Uložit prezentaci do zadané cesty ve formátu PPTX
     presentation.Save(dataDir + "presentation-out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

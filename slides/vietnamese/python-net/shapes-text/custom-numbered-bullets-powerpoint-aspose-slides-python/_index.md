@@ -110,6 +110,7 @@ Cuối cùng, hãy lưu bản trình bày đã cấu hình của bạn:
 
 ```python
 # Lưu bản trình bày\presentation.save("YOUR_OUTPUT_DIRECTORY/text_set_custom_bullets_number_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

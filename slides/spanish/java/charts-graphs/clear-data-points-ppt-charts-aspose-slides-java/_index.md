@@ -146,7 +146,7 @@ Para borrar los puntos de datos del gráfico, abre el PPTX con `new Presentation
 ### Implementación paso a paso
 
 1. **Cargar la presentación** – crea una instancia de `Presentation` que apunte a tu archivo de origen.  
-   ```xml
+```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -156,12 +156,12 @@ Para borrar los puntos de datos del gráfico, abre el PPTX con `new Presentation
 ```
 
 2. **Acceder a la diapositiva y al gráfico** – recupera la diapositiva (normalmente el índice 0) y convierte la primera forma a `IChart`.  
-   ```gradle
+```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
 3. **Iterar a través de la serie objetivo** – selecciona la serie que deseas borrar (p.ej., `chart.getChartData().getSeries().get_Item(0)`) y recorre sus puntos de datos, estableciendo ambos valores de celda X e Y a `null`.  
-   ```java
+```java
 import com.aspose.slides.*;
 
 public class ChartManipulation {

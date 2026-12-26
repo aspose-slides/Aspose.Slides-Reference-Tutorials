@@ -84,7 +84,7 @@ Alternatif metin özniteliklerine göre bir slaytta belirli şekilleri bulmayı 
 
 2. **Şekil Arama Fonksiyonunu Tanımlayın**
    Belirli alternatif metinlerle şekilleri aramak için bir fonksiyon oluşturun:
-   ```python
+```python
 def find_shape(slayt, alt_metin):
     """
     Verilen alternatif metinle bir şekil arayın.
@@ -104,7 +104,7 @@ def find_shape(slayt, alt_metin):
 
 3. **Locate a Shape within a Slide**
    Implement a function to locate and print details of the shape:
-   ```python
+```python
 def find_shape_in_slide(presentation_path, slide_index=0):
     """
     Locate a shape within a specified slide of a presentation.

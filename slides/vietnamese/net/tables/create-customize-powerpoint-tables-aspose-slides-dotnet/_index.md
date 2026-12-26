@@ -126,6 +126,7 @@ Cuối cùng, lưu bài thuyết trình của bạn vào một tệp trên đĩa
 ```csharp
 // Lưu bản trình bày với tên tệp và định dạng đã chỉ định.
 pres.Save("StandardTables_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

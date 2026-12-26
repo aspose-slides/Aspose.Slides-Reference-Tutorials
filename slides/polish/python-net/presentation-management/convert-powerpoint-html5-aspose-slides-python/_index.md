@@ -53,7 +53,7 @@ setup_aspose()
 Aby odblokować pełną funkcjonalność, wykonaj następujące kroki:
 1. **Pobierz licencję tymczasową**Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/).
 2. **Zastosuj licencję**:
-   ```python
+```python
 z aspose.slides importuj licencję
 
 def apply_license():

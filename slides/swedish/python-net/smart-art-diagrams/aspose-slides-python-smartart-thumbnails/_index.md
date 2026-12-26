@@ -102,6 +102,7 @@ Spara slutligen denna miniatyrbild på önskad plats i JPEG-format:
 
 ```python
 image.save("YOUR_OUTPUT_DIRECTORY/shapes_create_smartart_thumbnail_out.jpeg\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

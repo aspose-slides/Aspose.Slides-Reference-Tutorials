@@ -85,7 +85,7 @@ slaytlarla.Sunum(belge_dizini + "charts_with_external_workbook.pptx") şu şekil
 2. **Slayt ve Tabloya Erişim**
    Belirli grafiği belirlemek için sunumunuzun yapısında gezinin.
 
-    ```python
+```python
 slayt = pres.slides[0]
 chart = slide.shapes[0] # İlk şeklin bir grafik olduğunu varsayarak
 ```
@@ -93,7 +93,7 @@ chart = slide.shapes[0] # İlk şeklin bir grafik olduğunu varsayarak
 3. **Retrieve Data Source Type**
    Check if the chart uses an external workbook as its data source and retrieve relevant details.
 
-    ```python
+```python
 source_type = chart.chart_data.data_source_type
 
 if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
@@ -104,7 +104,7 @@ if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
 4. **Değişikliklerinizi Kaydedin**
    Gerekli verileri aldıktan sonra sunumunuzu kaydedin.
 
-    ```python
+```python
 çıktı_dizini = "ÇIKTI_DİZİNİNİZ/"
 pres.save(çıktı_dizini + "charts_data_source_type_property_added_out.pptx", slaytlar.dışa_aktar.Biçimlendir.PPTX)
 ```

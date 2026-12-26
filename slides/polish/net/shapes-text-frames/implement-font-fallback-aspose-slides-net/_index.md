@@ -114,6 +114,7 @@ Definiuje zakres Unicode dla emoji.
 ##### Krok 2: Utwórz regułę zapasową
 ```csharp
 string[] fontNamesEmoji = { "Segoe UI Emoji, Segoe UI Symbol\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

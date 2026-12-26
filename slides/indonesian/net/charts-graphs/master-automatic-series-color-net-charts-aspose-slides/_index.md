@@ -107,6 +107,7 @@ for (int i = 0; i < chart.ChartData.Series.Count; i++) {
 Simpan presentasi dengan konfigurasi bagan baru:
 ```csharp
 // Simpan dalam format PPTX\presentasi.Save(dataDir + "AutoFillSeries_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

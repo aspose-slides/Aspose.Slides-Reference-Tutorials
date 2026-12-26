@@ -98,6 +98,7 @@ def save(presentation, path, format, options):
 
 # การใช้วิธีการล้อเลียนเพื่อจำลองฟังก์ชัน Aspose.Slides จริงเพื่อวัตถุประสงค์ในการสาธิต
 save(presentation, output_dir + "secure_pptx.pdf\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

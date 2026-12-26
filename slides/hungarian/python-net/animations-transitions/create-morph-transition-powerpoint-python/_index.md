@@ -81,6 +81,7 @@ Mentsd el a munkádat:
 ```python
     # Mentse el a prezentációt a megadott kimeneti könyvtárba.
 presentation.save("YOUR_OUTPUT_DIRECTORY/transition_SupportOfMorphTransition_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

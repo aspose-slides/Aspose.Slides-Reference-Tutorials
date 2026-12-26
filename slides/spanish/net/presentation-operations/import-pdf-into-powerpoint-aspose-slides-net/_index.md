@@ -126,6 +126,7 @@ Por último, guarde la presentación modificada como un archivo PPTX:
 ```
 
 **Por qué esto es importante:** Ahorro en `SaveFormat.Pptx` garantiza que su salida sea compatible con las aplicaciones de PowerPoint.
+```
 
 ### Consejos para la solución de problemas
 

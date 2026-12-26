@@ -97,6 +97,7 @@ We beginnen met het instellen van een map, het maken van een presentatieobject e
    Sla ten slotte uw presentatie op in de gewenste map:
    ```csharp
    pres.Save(dataDir + "SimpleSmartArt_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

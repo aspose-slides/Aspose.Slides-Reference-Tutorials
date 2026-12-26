@@ -85,7 +85,7 @@ med slides.Presentation(document_directory + "charts_with_external_workbook.pptx
 2. **Åtkomst till bild och diagram**
    Navigera genom presentationens struktur för att identifiera det specifika diagrammet.
 
-    ```python
+```python
 slide = pres.slides[0]
 chart = slide.shapes[0] # Anta att den första formen är ett diagram
 ```
@@ -93,7 +93,7 @@ chart = slide.shapes[0] # Anta att den första formen är ett diagram
 3. **Retrieve Data Source Type**
    Check if the chart uses an external workbook as its data source and retrieve relevant details.
 
-    ```python
+```python
 source_type = chart.chart_data.data_source_type
 
 if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
@@ -104,7 +104,7 @@ if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
 4. **Spara dina ändringar**
    Spara din presentation efter att du har hämtat nödvändig data.
 
-    ```python
+```python
 utdatakatalog = "DIN_UTTAGSKATALOG/"
 pres.save(output_directory + "charts_data_source_type_property_add_out.pptx", slides.export.SaveFormat.PPTX)
 ```

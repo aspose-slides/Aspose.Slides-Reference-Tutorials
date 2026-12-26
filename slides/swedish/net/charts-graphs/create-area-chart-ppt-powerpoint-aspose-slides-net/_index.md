@@ -89,13 +89,13 @@ Detta steg säkerställer att alla komponenter är korrekt justerade och visas.
 Att förstå axelvärden är avgörande för datarepresentation. Så här kan du hämta dem:
 1. **Hämta vertikala axelvärden:**
    Hämta maximi- och minimivärden från den vertikala axeln.
-   ```csharp
+```csharp
 double maxValue = diagram.Axes.VerticalAxis.ActualMaxValue;
 double minValue = diagram.Axes.VerticalAxis.ActualMinValue;
 ```
 2. **Get Horizontal Axis Scales:**
    Obtain major and minor unit scales for horizontal axis adjustment.
-   ```csharp
+```csharp
 double majorUnit = chart.Axes.HorizontalAxis.ActualMajorUnit;
 double minorUnit = chart.Axes.HorizontalAxis.ActualMinorUnit;
 ```

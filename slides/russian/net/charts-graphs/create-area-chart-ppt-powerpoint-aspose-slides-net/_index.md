@@ -89,13 +89,13 @@ chart.ValidateChartLayout();
 Понимание значений осей имеет решающее значение для представления данных. Вот как их можно получить:
 1. **Получить значения вертикальной оси:**
    Извлеките максимальные и минимальные значения из вертикальной оси.
-   ```csharp
+```csharp
 double maxValue = диаграмма.Оси.ВертикальнаяОсь.ФактическоеМаксимальноеЗначение;
 double minValue = chart.Axes.VerticalAxis.ActualMinValue;
 ```
 2. **Get Horizontal Axis Scales:**
    Obtain major and minor unit scales for horizontal axis adjustment.
-   ```csharp
+```csharp
 double majorUnit = chart.Axes.HorizontalAxis.ActualMajorUnit;
 double minorUnit = chart.Axes.HorizontalAxis.ActualMinorUnit;
 ```

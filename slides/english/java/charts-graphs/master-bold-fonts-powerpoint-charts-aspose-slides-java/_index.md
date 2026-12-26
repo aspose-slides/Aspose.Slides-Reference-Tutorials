@@ -133,6 +133,7 @@ Finally, save your presentation with the applied changes.
 #### Step 5: Save Presentation
 ```java
 pres.save("YOUR_OUTPUT_DIRECTORY/output.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

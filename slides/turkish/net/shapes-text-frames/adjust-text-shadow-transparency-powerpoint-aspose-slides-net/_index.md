@@ -82,6 +82,7 @@ Bu özellik, bir slayt içindeki metne uygulanan gölge efektinin opaklığını
 PowerPoint dosyanızı Aspose.Slides for .NET kullanarak yükleyin.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

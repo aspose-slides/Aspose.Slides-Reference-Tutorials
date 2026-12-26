@@ -82,6 +82,7 @@ Install-Package Aspose.Slides
 โหลดไฟล์ PowerPoint ของคุณโดยใช้ Aspose.Slides สำหรับ .NET
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

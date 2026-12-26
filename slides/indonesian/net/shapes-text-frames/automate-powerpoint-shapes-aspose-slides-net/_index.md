@@ -125,6 +125,7 @@ Ulangi setiap titik penyesuaian, perlihatkan cara mengambil dan kemungkinan memo
 foreach (var adj in shape.Adjustments)
 {
     // Contoh: Console.WriteLine("\ Tipe untuk titik {0} adalah \"{1}\"\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

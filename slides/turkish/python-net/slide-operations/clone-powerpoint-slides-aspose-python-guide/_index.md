@@ -99,7 +99,7 @@ Bu özellik, bir PowerPoint dosyasından bir slaydı kopyalamanıza ve belirtile
    
    Kullanın `insert_clone` Kaynak sunumdaki belirli bir slaydı hedef sunumda istenilen konuma kopyalama yöntemi:
    
-   ```python
+```python
 def insert_cloned_slide(hedef, kaynak, dizin):
     slayt_koleksiyon = hedef.slaytlar
     # Kaynaktaki ikinci slaydı hedef dizinin 1. dizinine ekle

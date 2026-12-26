@@ -114,6 +114,7 @@ uint endUnicodeIndexEmoji = 0x1F64F;   // نهاية نطاق الرموز ال�
 ##### الخطوة 2: إنشاء قاعدة احتياطية
 ```csharp
 string[] fontNamesEmoji = { "Segoe UI Emoji, Segoe UI Symbol\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

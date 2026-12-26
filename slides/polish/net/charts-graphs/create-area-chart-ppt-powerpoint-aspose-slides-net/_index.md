@@ -89,13 +89,13 @@ Ten krok zapewnia, że wszystkie komponenty będą prawidłowo wyrównane i wyś
 Zrozumienie wartości osi jest kluczowe dla reprezentacji danych. Oto, jak możesz je odzyskać:
 1. **Pobierz wartości osi pionowej:**
    Pobierz wartości maksymalne i minimalne z osi pionowej.
-   ```csharp
+```csharp
 podwójna maksymalna wartość = chart.Axes.VerticalAxis.ActualMaxValue;
 podwójna wartość minimalna = chart.Axes.VerticalAxis.ActualMinValue;
 ```
 2. **Get Horizontal Axis Scales:**
    Obtain major and minor unit scales for horizontal axis adjustment.
-   ```csharp
+```csharp
 double majorUnit = chart.Axes.HorizontalAxis.ActualMajorUnit;
 double minorUnit = chart.Axes.HorizontalAxis.ActualMinorUnit;
 ```

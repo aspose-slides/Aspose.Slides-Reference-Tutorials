@@ -110,7 +110,7 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 
 2. **ปรับเปลี่ยนคุณสมบัติบูลีน**
    - การเปลี่ยนแปลงการตั้งค่าเอกสารเช่น `setLinksUpToDate`-
-   ```java
+```java
 documentProperties.setLinksUpToDate(จริง);
 ``` 
 

@@ -99,7 +99,7 @@ def load_presentation(file_path):
    
    使用 `insert_clone` 方法將來源簡報中的特定投影片複製到目標中的所需位置：
    
-   ```python
+```python
 def insert_cloned_slide（目標，來源，索引）：
     slide_collection = 目標投影片
     將來源中的第二張投影片插入目標中的索引 1

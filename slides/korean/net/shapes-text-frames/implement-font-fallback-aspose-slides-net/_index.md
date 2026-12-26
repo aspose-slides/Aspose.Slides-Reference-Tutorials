@@ -114,6 +114,7 @@ uint endUnicodeIndexEmoji = 0x1F64F;   // 이모티콘 범위의 끝
 ##### 2단계: 대체 규칙 만들기
 ```csharp
 string[] fontNamesEmoji = { "Segoe UI Emoji, Segoe UI Symbol\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -98,6 +98,7 @@ Maak een bestandstroom om de dia-inhoud naar een SVG-bestand te schrijven:
 
 ```csharp
 using (FileStream svgStream = new FileStream(dataDir + "/pptxFileName.svg\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

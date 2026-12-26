@@ -103,6 +103,7 @@ public class SlideInitialization {
    ```java
    // Άνοιγμα του αρχείου παρουσίασης με καθορισμένες επιλογές φόρτωσης
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -134,7 +134,7 @@ Cílový Java Development Kit (JDK) 16 nebo novější se doporučuje, protože 
 1. **Instalace knihovny** – použijte Maven nebo Gradle, nebo ji stáhněte přímo z [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/).  
 2. **Získání licence** – začněte s bezplatnou zkušební verzí z [Temporary License](https://purchase.aspose.com/temporary-license/) a upgradujte na plnou licenci na [Purchase Aspose.Slides](https://purchase.aspose.com/buy) pro produkční nasazení.  
 3. **Základní inicializace** – vytvořte nový objekt `Presentation` a načtěte nebo vytvořte snímky podle potřeby.  
-   ```java
+```java
 import com.aspose.slides.*;
 
 Presentation pres = new Presentation();

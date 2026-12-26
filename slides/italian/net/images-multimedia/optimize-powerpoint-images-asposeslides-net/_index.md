@@ -82,6 +82,7 @@ Questa funzionalità consente di comprimere le immagini all'interno di una prese
 - Inizia caricando il tuo file PowerPoint in Aspose.Slides `Presentation` oggetto.
 ```csharp
 string presentationName = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

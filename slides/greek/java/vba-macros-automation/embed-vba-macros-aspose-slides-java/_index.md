@@ -107,6 +107,7 @@ import com.aspose.slides.*;
 // Ορισμός και προσθήκη τυπικής αναφοράς βιβλιοθήκης τύπου OLE
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

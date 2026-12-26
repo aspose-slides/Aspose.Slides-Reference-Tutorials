@@ -92,6 +92,7 @@ def access_and_modify_slide_by_id():
         # Récupérer et imprimer l'ID de la diapositive pour la démonstration
         slide_id = first_slide.slide_id
         print("Slide ID:\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

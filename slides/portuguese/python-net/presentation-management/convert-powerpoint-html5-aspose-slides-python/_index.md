@@ -53,7 +53,7 @@ setup_aspose()
 Para desbloquear todos os recursos, siga estas etapas:
 1. **Baixe uma licença temporária**Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/).
 2. **Aplicar a Licença**:
-   ```python
+```python
 de aspose.slides importar Licença
 
 def apply_license():

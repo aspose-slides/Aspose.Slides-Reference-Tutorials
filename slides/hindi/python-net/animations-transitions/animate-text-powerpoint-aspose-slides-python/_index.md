@@ -136,6 +136,7 @@ effect.delay_between_text_parts = -1.5  # सेकंड में विलं
 ```python
     # एनिमेशन के साथ प्रस्तुति सहेजें
 presentation.save("YOUR_OUTPUT_DIRECTORY/AnimateTextEffect_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

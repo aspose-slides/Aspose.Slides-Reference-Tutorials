@@ -115,6 +115,7 @@ Finally, save your configured presentation:
 
 ```python
 # Save the presentation\presentation.save("YOUR_OUTPUT_DIRECTORY/text_set_custom_bullets_number_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

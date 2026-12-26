@@ -107,6 +107,7 @@ for (int i = 0; i < chart.ChartData.Series.Count; i++) {
 Lưu bản trình bày với cấu hình biểu đồ mới:
 ```csharp
 // Lưu ở định dạng PPTX\presentation.Save(dataDir + "AutoFillSeries_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

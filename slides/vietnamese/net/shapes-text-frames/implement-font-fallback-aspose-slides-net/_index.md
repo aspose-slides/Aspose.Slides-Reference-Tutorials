@@ -114,6 +114,7 @@ Phần này xác định phạm vi Unicode cho biểu tượng cảm xúc.
 ##### Bước 2: Tạo quy tắc dự phòng
 ```csharp
 string[] fontNamesEmoji = { "Segoe UI Emoji, Segoe UI Symbol\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

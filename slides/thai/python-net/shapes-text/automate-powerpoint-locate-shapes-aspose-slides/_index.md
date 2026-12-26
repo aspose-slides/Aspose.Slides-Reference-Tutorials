@@ -84,7 +84,7 @@ class PresentationWithSlides:
 
 2. **กำหนดฟังก์ชั่นการค้นหารูปทรง**
    สร้างฟังก์ชั่นเพื่อค้นหารูปทรงด้วยข้อความทางเลือกที่เฉพาะเจาะจง:
-   ```python
+```python
 def find_shape(สไลด์, ข้อความอื่น):
     -
     ค้นหารูปร่างด้วยข้อความทางเลือกที่กำหนดให้
@@ -104,7 +104,7 @@ def find_shape(สไลด์, ข้อความอื่น):
 
 3. **Locate a Shape within a Slide**
    Implement a function to locate and print details of the shape:
-   ```python
+```python
 def find_shape_in_slide(presentation_path, slide_index=0):
     """
     Locate a shape within a specified slide of a presentation.

@@ -137,6 +137,7 @@ Nakonec zapište matematický odstavec do souboru MathML:
 ```python
 # Zapište výstup do souboru MathML
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

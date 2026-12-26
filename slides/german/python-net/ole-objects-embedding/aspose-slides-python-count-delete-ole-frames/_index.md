@@ -60,7 +60,7 @@ Zählen Sie OLE-Frames, um die Inhaltszusammensetzung zu beurteilen und Änderun
 ##### Implementierungsschritte
 1. **Aspose.Slides importieren**: Stellen Sie sicher, dass die Bibliothek importiert wird.
 2. **Definieren Sie die Funktion**:
-   ```python
+```python
 def get_ole_object_frame_count(Foliensammlung):
     Anzahl der ole_frames, Anzahl der leeren ole_frames = 0, 0
     
@@ -92,7 +92,7 @@ Streamline your presentation by deleting all embedded binaries upon loading the 
 ##### Implementation Steps
 1. **Set Load Options**:
    Configure load options to delete binaries automatically.
-   ```python
+```python
 def delete_embedded_binary_objects():
     load_options = slides.LoadOptions()
     load_options.delete_embedded_binary_objects = True

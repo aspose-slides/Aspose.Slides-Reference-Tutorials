@@ -71,7 +71,7 @@ För att säkerställa att ditt innehåll passar inom specifika dimensioner utan
 2. **Ladda din presentation**:
    Ange sökvägen till ditt dokument och dina utdatafiler.
    
-   ```python
+```python
 dokument_sökväg = 'DIN_DOKUMENT_KATALOG/välkommen-till-powerpoint.pptx'
 output_path = 'DIN_UTGÅNGSKATALOG/layout_slide_size_scale_out.pptx'
 ```

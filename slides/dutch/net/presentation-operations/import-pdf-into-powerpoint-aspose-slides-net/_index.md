@@ -126,6 +126,7 @@ Sla ten slotte de gewijzigde presentatie op als een PPTX-bestand:
 ```
 
 **Waarom dit belangrijk is:** Besparen in `SaveFormat.Pptx` zorgt ervoor dat uw uitvoer compatibel is met PowerPoint-toepassingen.
+```
 
 ### Tips voor probleemoplossing
 

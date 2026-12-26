@@ -84,7 +84,7 @@ Buscamos formas específicas dentro de una diapositiva según su atributo de tex
 
 2. **Definir la función de búsqueda de forma**
    Crea una función para buscar formas con texto alternativo específico:
-   ```python
+```python
 def find_shape(diapositiva, texto_alt):
     """
     Busque una forma con el texto alternativo dado.
@@ -104,7 +104,7 @@ def find_shape(diapositiva, texto_alt):
 
 3. **Locate a Shape within a Slide**
    Implement a function to locate and print details of the shape:
-   ```python
+```python
 def find_shape_in_slide(presentation_path, slide_index=0):
     """
     Locate a shape within a specified slide of a presentation.

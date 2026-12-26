@@ -98,6 +98,7 @@ Chúng ta hãy cùng tìm hiểu các bước để tạo và thêm biểu đồ
 1. **Tổng quan**: Lưu bản trình bày vào một tệp sau khi thêm biểu đồ.
    ```csharp
    pres.Save("YOUR_DOCUMENT_DIRECTORY\\Chart_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

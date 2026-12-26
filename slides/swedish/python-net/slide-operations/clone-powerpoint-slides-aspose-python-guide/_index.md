@@ -99,7 +99,7 @@ Den här funktionen låter dig duplicera en bild från en PowerPoint-fil och inf
    
    Använd `insert_clone` metod för att duplicera en specifik bild från källpresentationen till önskad position i destinationen:
    
-   ```python
+```python
 def insert_cloned_slide(destination, källa, index):
     bildsamling = destination.bilder
     # Infoga den andra bilden från källan vid index 1 på destinationen

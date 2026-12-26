@@ -56,7 +56,7 @@ pip install aspose.slides
 - मिलने जाना [Aspose का अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
 - अनुरोध फ़ॉर्म भरें और अपनी लाइसेंस फ़ाइल प्राप्त करें।
 - अपनी स्क्रिप्ट में लाइसेंस इस प्रकार लागू करें:
-  ```python
+```python
 aspose.slides को स्लाइड के रूप में आयात करें
 
 # लाइसेंस लोड करें

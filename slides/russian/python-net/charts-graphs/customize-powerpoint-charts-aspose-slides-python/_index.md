@@ -68,7 +68,7 @@ class PresentationExample:
    
    Добавьте диаграмму на слайд презентации в указанном месте и размере.
    
-   ```python
+```python
 класс PresentationExample(ПримерПрезентации):
     определение add_chart(self):
         со slides.Presentation() в качестве представления:
@@ -81,7 +81,7 @@ class PresentationExample:
    
    Adjust the font size of the legend to improve legibility.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def customize_legend(self):
         with slides.Presentation() as pres:
@@ -97,7 +97,7 @@ class PresentationExample(PresentationExample):
    
    Сохраните изменения, чтобы они были применены.
    
-   ```python
+```python
 класс PresentationExample(ПримерПрезентации):
     def save_presentation(self, file_path):
         со slides.Presentation() в качестве представления:
@@ -120,7 +120,7 @@ Customizing the vertical axis range allows you to better control how data is dis
    
    Similar to setting up for legend customization, start by adding your chart.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def add_chart(self):
         with slides.Presentation() as pres:
@@ -133,7 +133,7 @@ class PresentationExample(PresentationExample):
    
    Установите пользовательские минимальные и максимальные значения для вертикальной оси.
    
-   ```python
+```python
 класс PresentationExample(ПримерПрезентации):
     def настроить_ось(self):
         со slides.Presentation() в качестве представления:
@@ -153,7 +153,7 @@ class PresentationExample(PresentationExample):
    
    Ensure your changes are stored.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def save_presentation(self, file_path):
         with slides.Presentation() as pres:

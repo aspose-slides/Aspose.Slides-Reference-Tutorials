@@ -137,6 +137,7 @@ Slutligen, skriv det matematiska stycket till en MathML-fil:
 ```python
 # Skriv utdata till en MathML-fil
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

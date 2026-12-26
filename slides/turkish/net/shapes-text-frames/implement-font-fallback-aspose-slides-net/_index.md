@@ -114,6 +114,7 @@ Bu, emojiler için Unicode aralığını tanımlar.
 ##### Adım 2: Yedek Kural Oluşturun
 ```csharp
 string[] fontNamesEmoji = { "Segoe UI Emoji, Segoe UI Symbol\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

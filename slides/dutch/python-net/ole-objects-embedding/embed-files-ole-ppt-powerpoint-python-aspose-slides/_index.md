@@ -83,6 +83,7 @@ Lees de binaire inhoud van het bestand dat u wilt insluiten. Dit houdt in dat u 
 
 ```python
 test_zip_path = os.path.join("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

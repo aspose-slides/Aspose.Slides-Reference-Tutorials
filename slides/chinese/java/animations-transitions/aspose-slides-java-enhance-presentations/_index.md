@@ -130,7 +130,7 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 1. **安装库** —— 使用 Maven 或 Gradle，或直接从 [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/) 下载。  
 2. **获取许可证** —— 首先从 [Temporary License](https://purchase.aspose.com/temporary-license/) 获取免费试用，然后在生产环境中通过 [Purchase Aspose.Slides](https://purchase.aspose.com/buy) 升级为正式许可证。  
 3. **基本初始化** —— 创建一个新的 `Presentation` 对象，并根据需要加载或创建幻灯片。  
-   ```java
+```java
 import com.aspose.slides.*;
 
 Presentation pres = new Presentation();

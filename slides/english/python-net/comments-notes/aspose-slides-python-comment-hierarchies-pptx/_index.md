@@ -61,7 +61,7 @@ After installing the library, you can obtain a temporary license to use all feat
 - Visit [Aspose's Temporary License page](https://purchase.aspose.com/temporary-license/).
 - Fill out the request form and receive your license file.
 - Apply the license in your script as follows:
-  ```python
+```python
 import aspose.slides as slides
 
 # Load the license

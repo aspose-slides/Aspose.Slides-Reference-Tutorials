@@ -104,6 +104,7 @@ Nakonec uložte prezentaci jako soubor TIFF:
 ```python
         # Zadejte výstupní adresář a název souboru
         pres.save("YOUR_OUTPUT_DIRECTORY/convert_to_tiff_custom_size_out.tiff\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

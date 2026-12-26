@@ -110,7 +110,7 @@ Přístup k vlastnostem dokumentu je klíčový pro úkoly, jako je extrakce met
 
 2. **Upravit booleovské vlastnosti**
    - Změnit nastavení dokumentu, například `setLinksUpToDate`.
-   ```java
+```java
 documentProperties.setLinksUpToDate(true);
 ``` 
 

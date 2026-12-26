@@ -110,7 +110,7 @@ La regolazione delle proprietà booleane è fondamentale per mantenere l'integri
 
 2. **Modifica proprietà booleane**
    - Modifica le impostazioni del documento come `setLinksUpToDate`.
-   ```java
+```java
 documentProperties.setLinksUpToDate(true);
 ``` 
 

@@ -92,6 +92,7 @@ pdfOptions.EmbedFullFonts = true; // Zajišťuje vložení fontů do PDF
 ```csharp
 // Uložte prezentaci jako PDF s daty OLE.
 presentation.Save(outFilePath + "ExportedPresentation.pdf\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

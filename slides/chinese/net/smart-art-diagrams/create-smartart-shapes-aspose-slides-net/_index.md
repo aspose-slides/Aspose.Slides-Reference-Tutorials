@@ -97,6 +97,7 @@ license.SetLicense("Aspose.Slides.lic");
    最后，将您的演示文稿保存到所需的目录：
    ```csharp
    pres.Save(dataDir + "SimpleSmartArt_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

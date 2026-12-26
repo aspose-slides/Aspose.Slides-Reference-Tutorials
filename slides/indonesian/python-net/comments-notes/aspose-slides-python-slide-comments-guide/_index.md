@@ -79,6 +79,7 @@ Tentukan siapa yang menambahkan komentar dan di mana komentar akan muncul di sli
 ```python
 # Tambahkan penulis komentar
 author = presentation.comment_authors.add_author("Jawad\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

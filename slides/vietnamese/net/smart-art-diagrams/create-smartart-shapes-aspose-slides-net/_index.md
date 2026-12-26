@@ -97,6 +97,7 @@ Chúng ta sẽ bắt đầu bằng cách thiết lập thư mục, tạo đối 
    Cuối cùng, lưu bài thuyết trình của bạn vào thư mục mong muốn:
    ```csharp
    pres.Save(dataDir + "SimpleSmartArt_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -110,6 +110,7 @@ Nakonec uložte nakonfigurovanou prezentaci:
 
 ```python
 # Uložit prezentaci\presentation.save("VÁŠ_VÝSTUPNÍ_ADRESÁŘ/text_set_custom_bullets_number_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

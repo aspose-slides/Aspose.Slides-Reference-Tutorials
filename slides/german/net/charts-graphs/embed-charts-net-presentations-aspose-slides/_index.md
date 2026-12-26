@@ -98,6 +98,7 @@ Lassen Sie uns die Schritte zum Erstellen und Hinzufügen eines Diagramms zu Ihr
 1. **Überblick**: Speichern Sie die Präsentation nach dem Hinzufügen des Diagramms in einer Datei.
    ```csharp
    pres.Save("YOUR_DOCUMENT_DIRECTORY\\Chart_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

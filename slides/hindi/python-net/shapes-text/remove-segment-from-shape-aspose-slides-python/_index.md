@@ -95,6 +95,7 @@ shape.set_geometry_path(path)
 ```python
 # अद्यतन प्रस्तुति को आउटपुट निर्देशिका में सहेजें
 pres.save("YOUR_OUTPUT_DIRECTORY/shapes_geometry_path_remove_at_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

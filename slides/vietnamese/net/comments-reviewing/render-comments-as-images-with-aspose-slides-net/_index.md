@@ -101,6 +101,7 @@ Bây giờ, hãy hiển thị slide có chú thích dưới dạng hình ảnh.
 
 ```csharp
 string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

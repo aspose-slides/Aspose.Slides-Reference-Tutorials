@@ -114,6 +114,7 @@ Finally, save your presentation to a specified directory:
 
 ```python
 # Save the presentation with SmartArt\presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_organization_chart_layout_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

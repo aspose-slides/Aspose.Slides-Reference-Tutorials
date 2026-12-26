@@ -107,6 +107,7 @@ import com.aspose.slides.*;
 // Standart OLE türü kitaplık referansını tanımlayın ve ekleyin
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

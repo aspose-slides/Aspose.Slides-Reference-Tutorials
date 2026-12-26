@@ -82,6 +82,7 @@ Med den här funktionen kan du justera opaciteten för en skuggeffekt som applic
 Ladda din PowerPoint-fil med Aspose.Slides för .NET.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -108,6 +108,7 @@ shadow.shadow_color.preset_color = slides.PresetColor.BLACK
 Lưu bài thuyết trình của bạn vào một tệp trong thư mục đầu ra được chỉ định:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/text_ShadowEffects_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

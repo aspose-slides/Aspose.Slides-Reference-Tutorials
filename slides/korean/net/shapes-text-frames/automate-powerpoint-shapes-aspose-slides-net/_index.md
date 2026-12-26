@@ -125,6 +125,7 @@ dynamic shape = pres.Slides[0].Shapes[0];
 foreach (var adj in shape.Adjustments)
 {
     // 예: Console.WriteLine("\ 지점 {0}의 유형은 \"{1}\"\입니다.
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -136,6 +136,7 @@ effect.delay_between_text_parts = -1.5  # 延迟时间（以秒为单位）（�
 ```python
     # 保存带有动画的演示文稿
 presentation.save("YOUR_OUTPUT_DIRECTORY/AnimateTextEffect_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

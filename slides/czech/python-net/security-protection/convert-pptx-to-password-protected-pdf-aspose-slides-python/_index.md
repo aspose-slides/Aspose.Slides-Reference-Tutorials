@@ -98,6 +98,7 @@ def save(presentation, path, format, options):
 
 # Použití falešných metod k simulaci skutečných funkcí Aspose.Slides pro ilustrační účely.
 save(presentation, output_dir + "secure_pptx.pdf\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

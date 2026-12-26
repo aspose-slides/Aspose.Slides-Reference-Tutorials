@@ -89,6 +89,7 @@ Por fim, salve sua apresentação no local desejado:
 # Salve a apresentação em um diretório de saída especificado.
 pres.save(
     "YOUR_OUTPUT_DIRECTORY/charts_font_properties_for_chart_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

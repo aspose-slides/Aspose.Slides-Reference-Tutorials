@@ -85,7 +85,7 @@ mit Folien.Präsentation(Dokumentenverzeichnis + "Charts_mit_externer_Arbeitsmap
 2. **Zugriff auf Folie und Diagramm**
    Navigieren Sie durch die Struktur Ihrer Präsentation, um das jeweilige Diagramm zu identifizieren.
 
-    ```python
+```python
 Folie = pres.slides[0]
 chart = slide.shapes[0] # Angenommen, die erste Form ist ein Diagramm
 ```
@@ -93,7 +93,7 @@ chart = slide.shapes[0] # Angenommen, die erste Form ist ein Diagramm
 3. **Retrieve Data Source Type**
    Check if the chart uses an external workbook as its data source and retrieve relevant details.
 
-    ```python
+```python
 source_type = chart.chart_data.data_source_type
 
 if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
@@ -104,7 +104,7 @@ if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
 4. **Speichern Sie Ihre Änderungen**
    Nachdem Sie die erforderlichen Daten abgerufen haben, speichern Sie Ihre Präsentation.
 
-    ```python
+```python
 output_directory = "IHR_AUSGABEVERZEICHNIS/"
 pres.save(Ausgabeverzeichnis + "Charts_Datenquellentyp_Eigenschaft_hinzugefügt_out.pptx", Folien.export.SaveFormat.PPTX)
 ```

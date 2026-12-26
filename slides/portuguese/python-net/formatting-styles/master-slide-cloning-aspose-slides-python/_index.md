@@ -77,7 +77,7 @@ Este recurso permite que você combine as dimensões dos slides de uma apresenta
 1. **Carregar a apresentação de origem:**
    Carregue seu arquivo de apresentação original para acessar suas propriedades e conteúdo.
    
-   ```python
+```python
 data_dir = "SEU_DIRETÓRIO_DE_DOCUMENTOS/"
 out_dir = "SEU_DIRETÓRIO_DE_SAÍDA/"
 
@@ -89,7 +89,7 @@ com slides.Presentation(data_dir + "welcome-to-powerpoint.pptx") como apresenta�
 2. **Create an Auxiliary Presentation:**
    This is where you'll clone your slides.
 
-   ```python
+```python
 with slides.Presentation() as aux_presentation:
     ...
 ```
@@ -97,7 +97,7 @@ with slides.Presentation() as aux_presentation:
 3. **Definir tamanho do slide:**
    Ajuste o tamanho do slide da apresentação auxiliar ao da fonte.
    
-   ```python
+```python
 slide = apresentação.slides[0]
 apresentação_aux.tamanho_do_slide.definir_tamanho(
     apresentação.tamanho_do_slide.tipo,
@@ -108,7 +108,7 @@ apresentação_aux.tamanho_do_slide.definir_tamanho(
 4. **Clone and Modify Slides:**
    Clone a specific slide to the new presentation.
 
-   ```python
+```python
 # Clone the first slide from original to auxiliary presentation
 aux_presentation.slides.insert_clone(0, slide)
 

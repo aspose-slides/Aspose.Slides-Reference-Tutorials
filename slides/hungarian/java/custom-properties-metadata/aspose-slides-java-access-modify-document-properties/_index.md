@@ -110,7 +110,7 @@ A logikai tulajdonságok módosítása kulcsfontosságú a prezentáció integri
 
 2. **Logikai tulajdonságok módosítása**
    - Módosítsa a dokumentum beállításait, például `setLinksUpToDate`.
-   ```java
+```java
 documentProperties.setLinksUpToDate(true);
 ``` 
 

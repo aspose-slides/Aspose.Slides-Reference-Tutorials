@@ -115,6 +115,7 @@ Finally, save your presentation with the modified chart to a new file.
 ```csharp
     // Save the updated presentation
     presentation.Save(dataDir + "/ChangeChartCategoryAxis_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

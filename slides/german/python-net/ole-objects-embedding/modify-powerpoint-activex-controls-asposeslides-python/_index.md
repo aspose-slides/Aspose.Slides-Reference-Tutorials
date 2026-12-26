@@ -59,7 +59,7 @@ Mit dieser Funktion können Sie den Text in einem TextBox-ActiveX-Steuerelement 
 1. **Laden Sie die Präsentation**:
    Beginnen Sie mit dem Laden Ihrer PowerPoint-Präsentation mit den ActiveX-Steuerelementen.
 
-   ```python
+```python
 def change_textbox_and_image():
     mit slides.Presentation("IHR_DOKUMENTENVERZEICHNIS/activex_master.pptm") als Präsentation:
         Folie = Präsentation.Folien[0]
@@ -67,7 +67,7 @@ def change_textbox_and_image():
 2. **Access the TextBox Control**:
    Access the specific control you intend to modify.
 
-   ```python
+```python
         control = slide.controls[0]
         if control.name == "TextBox1" and control.properties is not None:
             new_text = "Changed text"
@@ -79,7 +79,7 @@ def change_textbox_and_image():
 3. **Ersatzbild erstellen**:
    Generieren Sie ein Bild, um den ursprünglichen Inhalt während der ActiveX-Aktivierung zu ersetzen.
 
-   ```python
+```python
             import aspose.pydrawing as drawing
 
             # Erstellen Sie ein Bild mit angegebenen Abmessungen
@@ -103,7 +103,7 @@ def change_textbox_and_image():
 4. **Add the Image to Presentation**:
    Finally, add this image as a substitute for the ActiveX control.
 
-   ```python
+```python
                 # Add the created image to presentation images
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
@@ -115,7 +115,7 @@ Aktualisieren Sie die Schaltflächenbeschriftungen in den ActiveX-Steuerelemente
 1. **Laden Sie die Präsentation**:
    Beginnen Sie wie zuvor mit dem Laden der PowerPoint-Datei.
 
-   ```python
+```python
 def change_button_caption_and_image():
     mit slides.Presentation("IHR_DOKUMENTENVERZEICHNIS/activex_master.pptm") als Präsentation:
         Folie = Präsentation.Folien[0]
@@ -123,7 +123,7 @@ def change_button_caption_and_image():
 2. **Access the Button Control**:
    Identify and modify the button control's caption.
 
-   ```python
+```python
         control = slide.controls[1]
         if control.name == "CommandButton1" and control.properties is not None:
             new_caption = "MessageBox"
@@ -133,7 +133,7 @@ def change_button_caption_and_image():
 3. **Ersatzbild erstellen**:
    Generieren Sie ein Bild zum visuellen Ersetzen.
 
-   ```python
+```python
             # Erstellen Sie eine Bitmap für die Abmessungen der Schaltfläche
             image = drawing.Bitmap(int(control.frame.width), int(control.frame.height))
             with drawing.Graphics.from_image(image) as graphics:
@@ -156,7 +156,7 @@ def change_button_caption_and_image():
 4. **Add the Image to Presentation**:
    Save the newly created image in your presentation.
 
-   ```python
+```python
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
 ### Funktion: ActiveX-Steuerelemente nach unten verschieben und Präsentation speichern
@@ -167,7 +167,7 @@ Erfahren Sie, wie Sie ActiveX-Steuerelemente innerhalb einer Folie neu positioni
 1. **Laden Sie die Präsentation**:
    Öffnen Sie Ihr PowerPoint-Dokument zur Bearbeitung.
 
-   ```python
+```python
 def move_active_x_controls_and_save():
     mit slides.Presentation("IHR_DOKUMENTENVERZEICHNIS/activex_master.pptm") als Präsentation:
         Folie = Präsentation.Folien[0]
@@ -175,7 +175,7 @@ def move_active_x_controls_and_save():
 2. **Reposition Controls**:
    Iterate through controls to adjust their positions.
 
-   ```python
+```python
         for ctl in slide.controls:
             frame = ctl.frame
             # Move each control down by 100 points on the y-axis

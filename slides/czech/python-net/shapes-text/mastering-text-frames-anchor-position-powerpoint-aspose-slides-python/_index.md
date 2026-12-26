@@ -147,6 +147,7 @@ Nakonec uložte prezentaci na požadované místo:
 
 ```python
 # Definujte výstupní adresář a uložte prezentaci\presentation.save("VÁŠ_VÝSTUPNÍ_ADRESÁŘ/text_set_anchor_text_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

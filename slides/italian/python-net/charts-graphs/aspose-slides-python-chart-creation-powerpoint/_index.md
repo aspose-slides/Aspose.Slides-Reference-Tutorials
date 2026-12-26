@@ -111,6 +111,7 @@ Dopo aver apportato modifiche al grafico, salva la presentazione:
 
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/charts_switching_rows_and_columns_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

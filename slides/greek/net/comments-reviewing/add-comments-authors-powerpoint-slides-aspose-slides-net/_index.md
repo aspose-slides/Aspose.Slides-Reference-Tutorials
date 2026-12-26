@@ -86,6 +86,7 @@ using (Presentation pres = new Presentation())
 ```csharp
 // Προσθήκη συγγραφέα για τα σχόλια
 ICommentAuthor author1 = pres.CommentAuthors.AddAuthor("Author_1\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

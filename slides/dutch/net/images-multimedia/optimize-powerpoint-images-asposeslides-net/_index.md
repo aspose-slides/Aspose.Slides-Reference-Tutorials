@@ -82,6 +82,7 @@ Met deze functie kunt u afbeeldingen in een PowerPoint-presentatie comprimeren d
 - Begin met het laden van uw PowerPoint-bestand in een Aspose.Slides `Presentation` voorwerp.
 ```csharp
 string presentationName = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

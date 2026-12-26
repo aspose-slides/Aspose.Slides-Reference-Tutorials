@@ -98,6 +98,7 @@ def save(presentation, path, format, options):
 
 # Verwenden von Mock-Methoden zum Simulieren tatsächlicher Aspose.Slides-Funktionen zu Illustrationszwecken.
 save(presentation, output_dir + "secure_pptx.pdf\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

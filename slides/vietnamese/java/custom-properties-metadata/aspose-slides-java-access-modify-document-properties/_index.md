@@ -110,7 +110,7 @@ Việc điều chỉnh các thuộc tính boolean rất quan trọng để duy t
 
 2. **Sửa đổi Thuộc tính Boolean**
    - Thay đổi cài đặt tài liệu như `setLinksUpToDate`.
-   ```java
+```java
 documentProperties.setLinksUpToDate(đúng);
 ``` 
 

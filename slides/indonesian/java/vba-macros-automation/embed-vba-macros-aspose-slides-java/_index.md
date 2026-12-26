@@ -107,6 +107,7 @@ import com.aspose.slides.*;
 // Tentukan dan tambahkan referensi pustaka tipe OLE standar
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

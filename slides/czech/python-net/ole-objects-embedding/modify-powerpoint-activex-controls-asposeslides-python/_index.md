@@ -59,7 +59,7 @@ Tato funkce umožňuje aktualizovat text v ovládacím prvku ActiveX TextBox a n
 1. **Načíst prezentaci**:
    Začněte načtením prezentace v PowerPointu obsahující ovládací prvky ActiveX.
 
-   ```python
+```python
 def změnit_textové_pole_a_obrázek():
     s slides.Presentation("ADRESÁŘ_VAŠEHO_DOKUMENTU/activex_master.pptm") jako prezentací:
         snímek = prezentace.snímky[0]
@@ -67,7 +67,7 @@ def změnit_textové_pole_a_obrázek():
 2. **Access the TextBox Control**:
    Access the specific control you intend to modify.
 
-   ```python
+```python
         control = slide.controls[0]
         if control.name == "TextBox1" and control.properties is not None:
             new_text = "Changed text"
@@ -79,7 +79,7 @@ def změnit_textové_pole_a_obrázek():
 3. **Vytvořit náhradní obrázek**:
    Vygeneruje obraz, který nahradí původní obsah během aktivace ActiveX.
 
-   ```python
+```python
             import aspose.pydrawing as drawing
 
             # Vytvořte obrázek se zadanými rozměry
@@ -103,7 +103,7 @@ def změnit_textové_pole_a_obrázek():
 4. **Add the Image to Presentation**:
    Finally, add this image as a substitute for the ActiveX control.
 
-   ```python
+```python
                 # Add the created image to presentation images
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
@@ -115,7 +115,7 @@ Aktualizujte popisky tlačítek v ovládacích prvcích ActiveX vaší prezentac
 1. **Načíst prezentaci**:
    Stejně jako předtím začněte načtením souboru PowerPoint.
 
-   ```python
+```python
 def změnit_popis_tlačítka_a_obrázek():
     s slides.Presentation("ADRESÁŘ_VAŠEHO_DOKUMENTU/activex_master.pptm") jako prezentací:
         snímek = prezentace.snímky[0]
@@ -123,7 +123,7 @@ def změnit_popis_tlačítka_a_obrázek():
 2. **Access the Button Control**:
    Identify and modify the button control's caption.
 
-   ```python
+```python
         control = slide.controls[1]
         if control.name == "CommandButton1" and control.properties is not None:
             new_caption = "MessageBox"
@@ -133,7 +133,7 @@ def změnit_popis_tlačítka_a_obrázek():
 3. **Vytvořit náhradní obrázek**:
    Vygenerujte obrázek pro vizuální náhradu.
 
-   ```python
+```python
             # Vytvořte bitmapu pro rozměry tlačítka
             image = drawing.Bitmap(int(control.frame.width), int(control.frame.height))
             with drawing.Graphics.from_image(image) as graphics:
@@ -156,7 +156,7 @@ def změnit_popis_tlačítka_a_obrázek():
 4. **Add the Image to Presentation**:
    Save the newly created image in your presentation.
 
-   ```python
+```python
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
 ### Funkce: Přesunout ovládací prvky ActiveX dolů a uložit prezentaci
@@ -167,7 +167,7 @@ Naučte se, jak změnit umístění ovládacích prvků ActiveX v rámci snímku
 1. **Načíst prezentaci**:
    Otevřete dokument PowerPointu pro úpravy.
 
-   ```python
+```python
 def přesunout_aktivní_x_kontroly_a_uložit():
     s slides.Presentation("ADRESÁŘ_VAŠEHO_DOKUMENTU/activex_master.pptm") jako prezentací:
         snímek = prezentace.snímky[0]
@@ -175,7 +175,7 @@ def přesunout_aktivní_x_kontroly_a_uložit():
 2. **Reposition Controls**:
    Iterate through controls to adjust their positions.
 
-   ```python
+```python
         for ctl in slide.controls:
             frame = ctl.frame
             # Move each control down by 100 points on the y-axis

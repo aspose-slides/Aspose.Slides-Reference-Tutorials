@@ -89,6 +89,7 @@ Dále použijeme formátování na náš obdélníkový tvar, včetně barvy vý
    Nakonec prezentaci uložte do souboru.
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -104,6 +104,7 @@ tiff_options = slides.export.TiffOptions()
 ```python
         # 指定輸出目錄和檔案名
         pres.save("YOUR_OUTPUT_DIRECTORY/convert_to_tiff_custom_size_out.tiff\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

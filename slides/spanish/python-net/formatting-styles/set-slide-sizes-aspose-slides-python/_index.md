@@ -71,7 +71,7 @@ Para garantizar que su contenido se ajuste a dimensiones específicas sin altera
 2. **Cargue su presentación**:
    Especifique la ruta a su documento y a los archivos de salida.
    
-   ```python
+```python
 document_path = 'SU_DIRECTORIO_DE_DOCUMENTOS/bienvenido-a-powerpoint.pptx'
 ruta_de_salida = 'SU_DIRECTORIO_DE_SALIDA/tamaño_de_diapositiva_de_diseño_escalar_hacia_afuera.pptx'
 ```

@@ -107,6 +107,7 @@ for (int i = 0; i < chart.ChartData.Series.Count; i++) {
 Enregistrez la présentation avec la nouvelle configuration du graphique :
 ```csharp
 // Enregistrer au format PPTX\presentation.Save(dataDir + "AutoFillSeries_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

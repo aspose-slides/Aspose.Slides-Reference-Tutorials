@@ -96,6 +96,7 @@ Po úpravách uložte prezentaci zpět na disk:
 ```java
 // Uložit prezentaci na disk
 pres.save(outputDir + "/Result.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

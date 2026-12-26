@@ -109,6 +109,7 @@ Nakonec uložte prezentaci do určeného adresáře:
 
 ```python
 # Uložte prezentaci pomocí SmartArt\presentation.save("VÁŠ_VÝSTUPNÍ_ADRESÁŘ/rozvržení_grafu_organizace_smart_art.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -68,7 +68,7 @@ with slides.Presentation() as presentation:
 #### Βήματα Υλοποίησης
 1. **Ορισμός διαδρομής εγγράφου**
    
-   ```python
+```python
 document_path = "ΚΑΤΑΛΟΓΟΣ_ΕΓΓΡΑΦΩΝ_ΣΑΣ/Καλώς ορίσατε-στο-powerpoint.pptx"
 ```
 
@@ -76,7 +76,7 @@ document_path = "ΚΑΤΑΛΟΓΟΣ_ΕΓΓΡΑΦΩΝ_ΣΑΣ/Καλώς ορίσ�
    
    Use a context manager to ensure resources are managed efficiently:
 
-   ```python
+```python
 with slides.Presentation(document_path) as presentation:
     # Proceed to manipulate slides
 ```
@@ -85,7 +85,7 @@ with slides.Presentation(document_path) as presentation:
    
    Αποκτήστε πρόσβαση στις διαφάνειες χρησιμοποιώντας το ευρετήριό τους, ξεκινώντας από το μηδέν για την πρώτη διαφάνεια:
 
-   ```python
+```python
 διαφάνεια = παρουσίαση.slides[0]
 επιστροφή διαφάνειας # Το αντικείμενο διαφάνειας μπορεί πλέον να χρησιμοποιηθεί για περαιτέρω λειτουργίες
 ```
@@ -98,7 +98,7 @@ Creating a new PowerPoint presentation allows you to start with a fresh file and
 #### Implementation Steps
 1. **Define Output Path**
    
-   ```python
+```python
 output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
 ```
 
@@ -106,7 +106,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
    
    Χρησιμοποιήστε το `Presentation` κλάση για να δημιουργήσετε μια νέα παρουσία παρουσίασης:
 
-   ```python
+```python
 με slides.Presentation() ως παρουσίαση:
     # Προσθήκη διαφανειών ή περιεχομένου εδώ
 ```
@@ -115,7 +115,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
    
    Utilize predefined layouts for adding blank slides:
 
-   ```python
+```python
 blank_slide_layout = presentation.layout_slides.get_by_type(slides.SlideLayoutType.BLANK)
 presentation.slides.add_empty_slide(blank_slide_layout)
 ```
@@ -124,7 +124,7 @@ presentation.slides.add_empty_slide(blank_slide_layout)
    
    Αποθηκεύστε τη νέα σας παρουσίαση στην επιθυμητή θέση:
 
-   ```python
+```python
 παρουσίαση.αποθήκευση(διαδρομή_εξόδου, διαφάνειες.εξαγωγή.Μορφή_Αποθήκευσης.PPTX)
 ```
 
@@ -136,7 +136,7 @@ Adding text to a slide is crucial for delivering content effectively in presenta
 #### Implementation Steps
 1. **Define Input and Output Paths**
    
-   ```python
+```python
 input_path = "YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx"
 output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
 ```
@@ -145,7 +145,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
    
    Χρησιμοποιήστε έναν διαχειριστή περιβάλλοντος για αποτελεσματικό χειρισμό πόρων:
 
-   ```python
+```python
 με slides.Presentation(input_path) ως παρουσίαση:
     διαφάνεια = παρουσίαση.slides[0]
 ```
@@ -154,7 +154,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
    
    Add and configure a text box shape:
 
-   ```python
+```python
 text_box = slide.shapes.add_auto_shape(slides.ShapeType.RECTANGLE, 100, 50, 300, 150)
 text_frame = text_box.text_frame
 text_frame.text = "Hello, Aspose.Slides!"
@@ -164,7 +164,7 @@ text_frame.text = "Hello, Aspose.Slides!"
    
    Αποθήκευση αλλαγών σε νέο αρχείο:
 
-   ```python
+```python
 παρουσίαση.αποθήκευση(διαδρομή_εξόδου, διαφάνειες.εξαγωγή.Μορφή_Αποθήκευσης.PPTX)
 ```
 

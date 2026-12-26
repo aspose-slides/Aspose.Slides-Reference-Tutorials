@@ -108,6 +108,7 @@ Enfin, enregistrez votre présentation avec toutes les modifications appliquées
 ```python\presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
 ```
 Remplacer `YOUR_OUTPUT_DIRECTORY` avec le chemin réel où vous souhaitez enregistrer le fichier.
+```
 
 ## Applications pratiques
 L'ajout d'hyperliens peut améliorer les présentations de différentes manières :

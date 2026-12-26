@@ -107,6 +107,7 @@ for (int i = 0; i < chart.ChartData.Series.Count; i++) {
 Sla de presentatie op met de nieuwe grafiekconfiguratie:
 ```csharp
 // Opslaan in PPTX-formaat\presentatie.Save(dataDir + "AutoFillSeries_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

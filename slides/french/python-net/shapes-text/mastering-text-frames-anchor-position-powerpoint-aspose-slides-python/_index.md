@@ -147,6 +147,7 @@ Enfin, enregistrez votre présentation à l’emplacement souhaité :
 
 ```python
 # Définissez le répertoire de sortie et enregistrez la présentation\presentation.save("YOUR_OUTPUT_DIRECTORY/text_set_anchor_text_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

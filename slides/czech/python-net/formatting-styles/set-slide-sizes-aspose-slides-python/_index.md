@@ -71,7 +71,7 @@ Aby se váš obsah vešel do určitých rozměrů bez změny poměru stran, pou�
 2. **Načtěte si prezentaci**:
    Zadejte cestu k dokumentu a výstupním souborům.
    
-   ```python
+```python
 cesta_k_dokumentu = 'ADRESÁŘ_S_VAŠÍM_DOKUMENTEM/vítejte-v-powerpointu.pptx'
 výstupní_cesta = 'VÁŠ_VÝSTUPNÍ_ADRESÁŘ/rozvržení_snímku_zvětšit_měřítko.pptx'
 ```

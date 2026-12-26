@@ -60,7 +60,7 @@ import aspose.slides as slides
 ##### 實施步驟
 1. **導入 Aspose.Slides**：確保庫已導入。
 2. **定義函數**：
-   ```python
+```python
 def get_ole_object_frame_count（投影片集合）：
     ole_frames_count，empty_ole_frames_count = 0，0
     
@@ -92,7 +92,7 @@ Streamline your presentation by deleting all embedded binaries upon loading the 
 ##### Implementation Steps
 1. **Set Load Options**:
    Configure load options to delete binaries automatically.
-   ```python
+```python
 def delete_embedded_binary_objects():
     load_options = slides.LoadOptions()
     load_options.delete_embedded_binary_objects = True

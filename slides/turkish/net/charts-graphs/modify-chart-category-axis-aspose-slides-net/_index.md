@@ -110,6 +110,7 @@ Son olarak sununuzu değiştirilmiş grafikle birlikte yeni bir dosyaya kaydedin
 ```csharp
     // Güncellenen sunumu kaydedin
     presentation.Save(dataDir + "/ChangeChartCategoryAxis_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

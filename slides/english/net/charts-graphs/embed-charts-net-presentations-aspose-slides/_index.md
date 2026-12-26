@@ -103,6 +103,7 @@ Let's walk through the steps to create and add a chart to your presentation.
 1. **Overview**: Save the presentation to a file after adding the chart.
    ```csharp
    pres.Save("YOUR_DOCUMENT_DIRECTORY\\Chart_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -101,6 +101,7 @@ Nyní vykreslete snímek s komentáři do obrazového formátu.
 
 ```csharp
 string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

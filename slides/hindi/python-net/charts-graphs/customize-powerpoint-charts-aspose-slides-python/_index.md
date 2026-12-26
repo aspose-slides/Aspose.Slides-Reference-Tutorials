@@ -68,7 +68,7 @@ class PresentationExample:
    
    अपनी प्रस्तुति स्लाइड में निर्दिष्ट स्थान और आयाम पर चार्ट जोड़ें।
    
-   ```python
+```python
 क्लास प्रेजेंटेशनएक्साम्पल(प्रेजेंटेशनएक्साम्पल):
     def add_chart(स्वयं):
         स्लाइड्स.प्रेजेंटेशन() के साथ वर्तमान:
@@ -81,7 +81,7 @@ class PresentationExample:
    
    Adjust the font size of the legend to improve legibility.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def customize_legend(self):
         with slides.Presentation() as pres:
@@ -97,7 +97,7 @@ class PresentationExample(PresentationExample):
    
    यह सुनिश्चित करने के लिए कि आपके संशोधन लागू हो गए हैं, परिवर्तन सहेजें.
    
-   ```python
+```python
 क्लास प्रेजेंटेशनएक्साम्पल(प्रेजेंटेशनएक्साम्पल):
     def save_presentation(स्वयं, फ़ाइल_पथ):
         स्लाइड्स.प्रेजेंटेशन() के साथ वर्तमान:
@@ -120,7 +120,7 @@ Customizing the vertical axis range allows you to better control how data is dis
    
    Similar to setting up for legend customization, start by adding your chart.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def add_chart(self):
         with slides.Presentation() as pres:
@@ -133,7 +133,7 @@ class PresentationExample(PresentationExample):
    
    ऊर्ध्वाधर अक्ष के लिए कस्टम न्यूनतम और अधिकतम मान सेट करें.
    
-   ```python
+```python
 क्लास प्रेजेंटेशनएक्साम्पल(प्रेजेंटेशनएक्साम्पल):
     def कस्टमाइज़_एक्सिस(स्वयं):
         स्लाइड्स.प्रेजेंटेशन() के साथ वर्तमान:
@@ -153,7 +153,7 @@ class PresentationExample(PresentationExample):
    
    Ensure your changes are stored.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def save_presentation(self, file_path):
         with slides.Presentation() as pres:

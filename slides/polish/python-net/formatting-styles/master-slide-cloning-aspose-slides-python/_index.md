@@ -77,7 +77,7 @@ Funkcja ta umożliwia dopasowanie wymiarów slajdów klonowanej prezentacji do w
 1. **Załaduj prezentację źródłową:**
    Załaduj oryginalny plik prezentacji, aby uzyskać dostęp do jego właściwości i zawartości.
    
-   ```python
+```python
 data_dir = "TWÓJ_KATALOG_DOKUMENTÓW/"
 out_dir = "TWÓJ_KATALOG_WYJŚCIOWY/"
 
@@ -89,7 +89,7 @@ ze slajdami.Presentation(data_dir + "welcome-to-powerpoint.pptx") jako prezentac
 2. **Create an Auxiliary Presentation:**
    This is where you'll clone your slides.
 
-   ```python
+```python
 with slides.Presentation() as aux_presentation:
     ...
 ```
@@ -97,7 +97,7 @@ with slides.Presentation() as aux_presentation:
 3. **Ustaw rozmiar slajdu:**
    Dopasuj rozmiar slajdu prezentacji pomocniczej do rozmiaru slajdu źródła.
    
-   ```python
+```python
 slajd = prezentacja.slajdy[0]
 aux_presentation.slide_size.set_size(
     prezentacja.rozmiar_slajdu.typ,
@@ -108,7 +108,7 @@ aux_presentation.slide_size.set_size(
 4. **Clone and Modify Slides:**
    Clone a specific slide to the new presentation.
 
-   ```python
+```python
 # Clone the first slide from original to auxiliary presentation
 aux_presentation.slides.insert_clone(0, slide)
 

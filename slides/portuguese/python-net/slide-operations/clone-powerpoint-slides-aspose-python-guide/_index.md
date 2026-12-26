@@ -99,7 +99,7 @@ Este recurso permite duplicar um slide de um arquivo do PowerPoint e inseri-lo e
    
    Use o `insert_clone` método para duplicar um slide específico da apresentação de origem na posição desejada no destino:
    
-   ```python
+```python
 def insert_cloned_slide(destino, origem, índice):
     slide_collection = destino.slides
     # Insira o segundo slide da origem no índice 1 do destino

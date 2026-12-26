@@ -136,6 +136,7 @@ Terakhir, simpan presentasi Anda ke direktori yang ditentukan:
 ```python
     # Simpan presentasi dengan animasi
 presentation.save("YOUR_OUTPUT_DIRECTORY/AnimateTextEffect_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

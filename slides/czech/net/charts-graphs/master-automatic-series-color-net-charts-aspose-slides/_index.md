@@ -107,6 +107,7 @@ for (int i = 0; i < chart.ChartData.Series.Count; i++) {
 Uložte prezentaci s novou konfigurací grafu:
 ```csharp
 // Uložit ve formátu PPTX\presentation.Save(dataDir + "AutoFillSeries_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

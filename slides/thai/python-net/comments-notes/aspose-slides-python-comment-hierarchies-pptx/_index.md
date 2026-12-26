@@ -56,7 +56,7 @@ pip install aspose.slides
 - เยี่ยม [หน้าใบอนุญาตชั่วคราวของ Aspose](https://purchase-aspose.com/temporary-license/).
 - กรอกแบบฟอร์มคำร้องขอและรับไฟล์ใบอนุญาตของคุณ
 - ใช้ใบอนุญาตในสคริปต์ของคุณดังนี้:
-  ```python
+```python
 นำเข้า aspose.slides เป็นสไลด์
 
 # โหลดใบอนุญาต

@@ -126,6 +126,7 @@ Na koniec zapisz zmodyfikowaną prezentację jako plik PPTX:
 ```
 
 **Dlaczego to jest ważne:** Oszczędzanie w `SaveFormat.Pptx` zapewnia zgodność wyników z aplikacjami PowerPoint.
+```
 
 ### Porady dotyczące rozwiązywania problemów
 

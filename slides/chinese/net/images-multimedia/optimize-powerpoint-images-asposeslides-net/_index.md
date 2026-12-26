@@ -82,6 +82,7 @@ license.SetLicense("Aspose.Slides.lic");
 - 首先将 PowerPoint 文件加载到 Aspose.Slides `Presentation` 目的。
 ```csharp
 string presentationName = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

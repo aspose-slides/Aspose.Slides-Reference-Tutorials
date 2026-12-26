@@ -81,6 +81,7 @@ Enregistrez votre travail :
 ```python
     # Enregistrez la présentation dans le répertoire de sortie spécifié.
 presentation.save("YOUR_OUTPUT_DIRECTORY/transition_SupportOfMorphTransition_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

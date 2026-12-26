@@ -99,7 +99,7 @@ Met deze functie kunt u een dia uit een PowerPoint-bestand dupliceren en op een 
    
    Gebruik de `insert_clone` Methode om een specifieke dia uit de bronpresentatie te dupliceren naar de gewenste positie in de bestemming:
    
-   ```python
+```python
 def insert_cloned_slide(bestemming, bron, index):
     slide_collection = bestemming.slides
     # Voeg de tweede dia van de bron in op index 1 van de bestemming

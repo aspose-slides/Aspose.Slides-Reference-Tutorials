@@ -114,6 +114,7 @@ uint endUnicodeIndexEmoji = 0x1F64F;   // इमोजी रेंज का �
 ##### चरण 2: फ़ॉलबैक नियम बनाएँ
 ```csharp
 string[] fontNamesEmoji = { "Segoe UI Emoji, Segoe UI Symbol\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

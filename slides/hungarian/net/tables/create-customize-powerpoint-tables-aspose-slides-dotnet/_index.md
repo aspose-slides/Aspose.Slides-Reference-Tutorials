@@ -126,6 +126,7 @@ Végül mentse el a prezentációt egy lemezen lévő fájlba. Ez a lépés bizt
 ```csharp
 // Mentse el a prezentációt a megadott fájlnévvel és formátumban.
 pres.Save("StandardTables_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

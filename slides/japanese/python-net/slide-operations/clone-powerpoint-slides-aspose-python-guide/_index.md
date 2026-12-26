@@ -99,7 +99,7 @@ def load_presentation(file_path):
    
    使用 `insert_clone` ソース プレゼンテーションの特定のスライドをコピー先の目的の位置に複製する方法:
    
-   ```python
+```python
 def insert_cloned_slide(コピー先, ソース, インデックス):
     slide_collection = destination.slides
     # ソースから2番目のスライドを宛先のインデックス1に挿入します

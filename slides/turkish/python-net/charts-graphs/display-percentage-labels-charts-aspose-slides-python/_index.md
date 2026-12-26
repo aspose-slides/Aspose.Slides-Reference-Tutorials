@@ -134,6 +134,7 @@ Bu segment, her veri noktasını işleyerek toplam içindeki yüzdesini hesaplar
 def save_presentation(presentation, output_directory):
     # Sununuzu değişikliklerle kaydedin
     presentation.save(f"{output_directory}/charts_display_percentage_as_labels_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

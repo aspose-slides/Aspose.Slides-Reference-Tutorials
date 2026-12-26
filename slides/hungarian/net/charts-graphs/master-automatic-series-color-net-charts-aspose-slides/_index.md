@@ -107,6 +107,7 @@ for (int i = 0; i < chart.ChartData.Series.Count; i++) {
 Mentse el a prezentációt az új diagrambeállítással:
 ```csharp
 // Mentés PPTX formátumban\presentation.Save(dataDir + "AutoFillSeries_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

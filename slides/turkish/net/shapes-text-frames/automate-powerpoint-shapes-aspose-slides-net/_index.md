@@ -125,6 +125,7 @@ Her bir ayarlama noktasını dolaşarak bu özelliklerin nasıl alınacağını 
 foreach (var adj in shape.Adjustments)
 {
     // Örnek: Console.WriteLine("\ {0} noktası için tür \"{1}\"\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

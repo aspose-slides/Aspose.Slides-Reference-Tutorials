@@ -87,6 +87,7 @@ This feature allows you to compress images within a PowerPoint presentation by a
 - Begin by loading your PowerPoint file into an Aspose.Slides `Presentation` object.
 ```csharp
 string presentationName = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

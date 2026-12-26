@@ -89,6 +89,7 @@ Tiếp theo, chúng ta sẽ áp dụng định dạng cho hình chữ nhật, ba
    Cuối cùng, lưu bài thuyết trình vào một tập tin.
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

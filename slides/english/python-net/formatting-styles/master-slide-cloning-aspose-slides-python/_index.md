@@ -82,7 +82,7 @@ This feature allows you to match the slide dimensions of a cloned presentation w
 1. **Load the Source Presentation:**
    Load your original presentation file to access its properties and content.
    
-   ```python
+```python
 data_dir = "YOUR_DOCUMENT_DIRECTORY/"
 out_dir = "YOUR_OUTPUT_DIRECTORY/"
 
@@ -94,7 +94,7 @@ with slides.Presentation(data_dir + "welcome-to-powerpoint.pptx") as presentatio
 2. **Create an Auxiliary Presentation:**
    This is where you'll clone your slides.
 
-   ```python
+```python
 with slides.Presentation() as aux_presentation:
     ...
 ```
@@ -102,7 +102,7 @@ with slides.Presentation() as aux_presentation:
 3. **Set Slide Size:**
    Match the slide size of the auxiliary presentation to that of the source.
    
-   ```python
+```python
 slide = presentation.slides[0]
 aux_presentation.slide_size.set_size(
     presentation.slide_size.type,
@@ -113,7 +113,7 @@ aux_presentation.slide_size.set_size(
 4. **Clone and Modify Slides:**
    Clone a specific slide to the new presentation.
 
-   ```python
+```python
 # Clone the first slide from original to auxiliary presentation
 aux_presentation.slides.insert_clone(0, slide)
 

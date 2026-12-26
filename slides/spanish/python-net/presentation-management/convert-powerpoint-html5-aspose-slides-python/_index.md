@@ -53,7 +53,7 @@ setup_aspose()
 Para desbloquear todas las funciones, siga estos pasos:
 1. **Descargar una Licencia Temporal**Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/).
 2. **Aplicar la Licencia**:
-   ```python
+```python
 de aspose.slides Licencia de importación
 
 def aplicar_licencia():

@@ -78,13 +78,13 @@ portion_format.font_height = 25  # Set desired font height in points
 
 # Apply the text formatting to the table
 table.set_text_format(portion_format)
-```
 
 #### 3단계: 프레젠테이션 저장
 변경 사항을 적용한 후 새 파일 이름으로 프레젠테이션을 저장합니다.
 
 ```python
 presentation.save("YOUR_OUTPUT_DIRECTORY/tables_set_font_height_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -98,6 +98,7 @@ Tạo luồng tệp để ghi nội dung trang chiếu vào tệp SVG:
 
 ```csharp
 using (FileStream svgStream = new FileStream(dataDir + "/pptxFileName.svg\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

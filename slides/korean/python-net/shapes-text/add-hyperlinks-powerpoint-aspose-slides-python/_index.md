@@ -108,6 +108,7 @@ shape1.text_frame.paragraphs[0].portions[0].portion_format.font_height = 32
 ```python\presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
 ```
 바꾸다 `YOUR_OUTPUT_DIRECTORY` 파일을 저장하려는 실제 경로를 입력합니다.
+```
 
 ## 실제 응용 프로그램
 하이퍼링크를 추가하면 다양한 방법으로 프레젠테이션을 향상시킬 수 있습니다.

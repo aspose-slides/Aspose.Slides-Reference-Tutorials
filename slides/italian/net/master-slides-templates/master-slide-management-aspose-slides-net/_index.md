@@ -128,6 +128,7 @@ Questa funzionalità ti guida nella creazione di una diapositiva vuota e nella s
    Assicurati che le modifiche vengano salvate:
    ```csharp
    pres.Save(dataDir + "/ModifiedPresentation.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

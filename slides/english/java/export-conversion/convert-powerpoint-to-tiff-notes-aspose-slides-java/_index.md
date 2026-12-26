@@ -116,6 +116,7 @@ Finally, save your presentation using specified options:
 try {
     // Save the presentation in TIFF format with customized options
     pres.save(dir + "TestNotes_out.tiff\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

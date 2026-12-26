@@ -96,6 +96,7 @@ ISlide slide = pres.getSlides().get_Item(1);
 ```java
 // 將簡報儲存到磁碟
 pres.save(outputDir + "/Result.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

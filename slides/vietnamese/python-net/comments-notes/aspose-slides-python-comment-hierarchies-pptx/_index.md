@@ -56,7 +56,7 @@ Sau khi cài đặt thư viện, bạn có thể nhận được giấy phép t�
 - Thăm nom [Trang Giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/).
 - Điền vào mẫu yêu cầu và nhận hồ sơ giấy phép của bạn.
 - Áp dụng giấy phép vào tập lệnh của bạn như sau:
-  ```python
+```python
 nhập aspose.slides dưới dạng slide
 
 # Tải giấy phép

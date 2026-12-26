@@ -101,6 +101,7 @@ Sekarang, render slide dengan komentar ke dalam format gambar.
 
 ```csharp
 string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

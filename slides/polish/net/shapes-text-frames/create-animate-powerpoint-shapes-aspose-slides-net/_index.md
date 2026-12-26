@@ -140,6 +140,7 @@ using (Presentation presentation = new Presentation())
 {
     // Zapisz prezentację w określonej ścieżce w formacie PPTX
     presentation.Save(dataDir + "presentation-out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

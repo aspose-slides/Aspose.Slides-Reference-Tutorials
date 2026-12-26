@@ -85,6 +85,7 @@ def apply_circle_transition():
 
         # 프레젠테이션을 저장하세요
         pres.save("YOUR_OUTPUT_DIRECTORY/transition_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

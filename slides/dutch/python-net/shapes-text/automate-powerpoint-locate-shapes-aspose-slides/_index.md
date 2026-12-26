@@ -84,7 +84,7 @@ We streven ernaar specifieke vormen in een dia te vinden op basis van hun altern
 
 2. **Definieer de vormzoekfunctie**
    Maak een functie om te zoeken naar vormen met specifieke alternatieve tekst:
-   ```python
+```python
 def find_shape(dia, alt_tekst):
     """
     Zoek naar een vorm met de gegeven alternatieve tekst.
@@ -104,7 +104,7 @@ def find_shape(dia, alt_tekst):
 
 3. **Locate a Shape within a Slide**
    Implement a function to locate and print details of the shape:
-   ```python
+```python
 def find_shape_in_slide(presentation_path, slide_index=0):
     """
     Locate a shape within a specified slide of a presentation.

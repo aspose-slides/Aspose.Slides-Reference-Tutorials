@@ -68,7 +68,7 @@ with slides.Presentation() as presentation:
 #### कार्यान्वयन चरण
 1. **दस्तावेज़ पथ परिभाषित करें**
    
-   ```python
+```python
 document_path = "YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx"
 ```
 
@@ -76,7 +76,7 @@ document_path = "YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx"
    
    Use a context manager to ensure resources are managed efficiently:
 
-   ```python
+```python
 with slides.Presentation(document_path) as presentation:
     # Proceed to manipulate slides
 ```
@@ -85,7 +85,7 @@ with slides.Presentation(document_path) as presentation:
    
    पहली स्लाइड के लिए शून्य से शुरू करते हुए, उनकी अनुक्रमणिका का उपयोग करके स्लाइड तक पहुंचें:
 
-   ```python
+```python
 स्लाइड = प्रस्तुति.स्लाइड्स[0]
 return slide # स्लाइड ऑब्जेक्ट का उपयोग अब आगे के कार्यों के लिए किया जा सकता है
 ```
@@ -98,7 +98,7 @@ Creating a new PowerPoint presentation allows you to start with a fresh file and
 #### Implementation Steps
 1. **Define Output Path**
    
-   ```python
+```python
 output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
 ```
 
@@ -106,7 +106,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
    
    उपयोग `Presentation` नया प्रेजेंटेशन इंस्टैंस बनाने के लिए क्लास का उपयोग करें:
 
-   ```python
+```python
 प्रस्तुति के रूप में slides.Presentation() के साथ:
     # यहां स्लाइड या सामग्री जोड़ें
 ```
@@ -115,7 +115,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
    
    Utilize predefined layouts for adding blank slides:
 
-   ```python
+```python
 blank_slide_layout = presentation.layout_slides.get_by_type(slides.SlideLayoutType.BLANK)
 presentation.slides.add_empty_slide(blank_slide_layout)
 ```
@@ -124,7 +124,7 @@ presentation.slides.add_empty_slide(blank_slide_layout)
    
    अपनी नई प्रस्तुति को इच्छित स्थान पर सहेजें:
 
-   ```python
+```python
 प्रस्तुति.सेव(आउटपुट_पथ, स्लाइड.एक्सपोर्ट.सेवफॉर्मेट.पीपीटीएक्स)
 ```
 
@@ -136,7 +136,7 @@ Adding text to a slide is crucial for delivering content effectively in presenta
 #### Implementation Steps
 1. **Define Input and Output Paths**
    
-   ```python
+```python
 input_path = "YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx"
 output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
 ```
@@ -145,7 +145,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
    
    कुशल संसाधन प्रबंधन के लिए संदर्भ प्रबंधक का उपयोग करें:
 
-   ```python
+```python
 प्रस्तुति के रूप में स्लाइड्स.प्रेजेंटेशन(इनपुट_पथ) के साथ:
     स्लाइड = प्रस्तुति.स्लाइड्स[0]
 ```
@@ -154,7 +154,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
    
    Add and configure a text box shape:
 
-   ```python
+```python
 text_box = slide.shapes.add_auto_shape(slides.ShapeType.RECTANGLE, 100, 50, 300, 150)
 text_frame = text_box.text_frame
 text_frame.text = "Hello, Aspose.Slides!"
@@ -164,7 +164,7 @@ text_frame.text = "Hello, Aspose.Slides!"
    
    परिवर्तनों को नई फ़ाइल में सहेजें:
 
-   ```python
+```python
 प्रस्तुति.सेव(आउटपुट_पथ, स्लाइड.एक्सपोर्ट.सेवफॉर्मेट.पीपीटीएक्स)
 ```
 

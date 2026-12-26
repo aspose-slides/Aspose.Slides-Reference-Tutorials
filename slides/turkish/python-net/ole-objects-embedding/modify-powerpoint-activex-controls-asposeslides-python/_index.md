@@ -59,7 +59,7 @@ Bu özellik, bir TextBox ActiveX denetimindeki metni güncellemenize ve ilişkil
 1. **Sunumu Yükle**:
    Öncelikle ActiveX denetimlerini içeren PowerPoint sununuzu yükleyin.
 
-   ```python
+```python
 def textbox ve image'ı değiştir():
     slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") sunum olarak:
         slayt = sunum.slaytlar[0]
@@ -67,7 +67,7 @@ def textbox ve image'ı değiştir():
 2. **Access the TextBox Control**:
    Access the specific control you intend to modify.
 
-   ```python
+```python
         control = slide.controls[0]
         if control.name == "TextBox1" and control.properties is not None:
             new_text = "Changed text"
@@ -79,7 +79,7 @@ def textbox ve image'ı değiştir():
 3. **Yedek Resim Oluştur**:
    ActiveX aktivasyonu sırasında orijinal içeriğin yerini alacak bir görüntü oluşturun.
 
-   ```python
+```python
             import aspose.pydrawing as drawing
 
             # Belirtilen boyutlarda bir görüntü oluşturun
@@ -103,7 +103,7 @@ def textbox ve image'ı değiştir():
 4. **Add the Image to Presentation**:
    Finally, add this image as a substitute for the ActiveX control.
 
-   ```python
+```python
                 # Add the created image to presentation images
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
@@ -115,7 +115,7 @@ Sunumunuzun ActiveX denetimlerindeki düğme başlıklarını güncelleyerek din
 1. **Sunumu Yükle**:
    Daha önce olduğu gibi, PowerPoint dosyasını yükleyerek başlayın.
 
-   ```python
+```python
 def change_button_caption_and_image():
     slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") sunum olarak:
         slayt = sunum.slaytlar[0]
@@ -123,7 +123,7 @@ def change_button_caption_and_image():
 2. **Access the Button Control**:
    Identify and modify the button control's caption.
 
-   ```python
+```python
         control = slide.controls[1]
         if control.name == "CommandButton1" and control.properties is not None:
             new_caption = "MessageBox"
@@ -133,7 +133,7 @@ def change_button_caption_and_image():
 3. **Yedek Resim Oluştur**:
    Görsel değiştirme için bir resim oluşturun.
 
-   ```python
+```python
             # Düğmenin boyutları için bir bit eşlemi oluşturun
             image = drawing.Bitmap(int(control.frame.width), int(control.frame.height))
             with drawing.Graphics.from_image(image) as graphics:
@@ -156,7 +156,7 @@ def change_button_caption_and_image():
 4. **Add the Image to Presentation**:
    Save the newly created image in your presentation.
 
-   ```python
+```python
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
 ### Özellik: ActiveX Denetimlerini Aşağı Taşı ve Sunumu Kaydet
@@ -167,7 +167,7 @@ Bir slayt içindeki ActiveX denetimlerini yeniden konumlandırmayı ve düzen es
 1. **Sunumu Yükle**:
    Düzenlemek için PowerPoint belgenizi açın.
 
-   ```python
+```python
 def move_active_x_controls_and_save():
     slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") sunum olarak:
         slayt = sunum.slaytlar[0]
@@ -175,7 +175,7 @@ def move_active_x_controls_and_save():
 2. **Reposition Controls**:
    Iterate through controls to adjust their positions.
 
-   ```python
+```python
         for ctl in slide.controls:
             frame = ctl.frame
             # Move each control down by 100 points on the y-axis

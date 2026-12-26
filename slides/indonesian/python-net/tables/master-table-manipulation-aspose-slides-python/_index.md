@@ -139,6 +139,7 @@ Terakhir, simpan presentasi Anda yang dimodifikasi ke direktori yang ditentukan.
 ```python
 # Simpan presentasi
 presentation.save("YOUR_OUTPUT_DIRECTORY/tables_clone_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -147,6 +147,7 @@ Cuối cùng, lưu bài thuyết trình của bạn vào vị trí mong muốn:
 
 ```python
 # Xác định thư mục đầu ra và lưu bản trình bày\presentation.save("YOUR_OUTPUT_DIRECTORY/text_set_anchor_text_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

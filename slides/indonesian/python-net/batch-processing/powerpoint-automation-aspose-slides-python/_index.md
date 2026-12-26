@@ -68,7 +68,7 @@ Mengakses slide berdasarkan indeks sangat penting ketika Anda perlu memanipulasi
 #### Langkah-langkah Implementasi
 1. **Tentukan Jalur Dokumen**
    
-   ```python
+```python
 document_path = "DIREKTORI_DOKUMEN_ANDA/selamat_datang-di-powerpoint.pptx"
 ```
 
@@ -76,7 +76,7 @@ document_path = "DIREKTORI_DOKUMEN_ANDA/selamat_datang-di-powerpoint.pptx"
    
    Use a context manager to ensure resources are managed efficiently:
 
-   ```python
+```python
 with slides.Presentation(document_path) as presentation:
     # Proceed to manipulate slides
 ```
@@ -85,7 +85,7 @@ with slides.Presentation(document_path) as presentation:
    
    Akses slide menggunakan indeksnya, mulai dari nol untuk slide pertama:
 
-   ```python
+```python
 slide = presentasi.slides[0]
 kembalikan slide # Objek slide sekarang dapat digunakan untuk operasi lebih lanjut
 ```
@@ -98,7 +98,7 @@ Creating a new PowerPoint presentation allows you to start with a fresh file and
 #### Implementation Steps
 1. **Define Output Path**
    
-   ```python
+```python
 output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
 ```
 
@@ -106,7 +106,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
    
    Gunakan `Presentation` kelas untuk membuat contoh presentasi baru:
 
-   ```python
+```python
 dengan slides.Presentation() sebagai presentasi:
     # Tambahkan slide atau konten di sini
 ```
@@ -115,7 +115,7 @@ dengan slides.Presentation() sebagai presentasi:
    
    Utilize predefined layouts for adding blank slides:
 
-   ```python
+```python
 blank_slide_layout = presentation.layout_slides.get_by_type(slides.SlideLayoutType.BLANK)
 presentation.slides.add_empty_slide(blank_slide_layout)
 ```
@@ -124,7 +124,7 @@ presentation.slides.add_empty_slide(blank_slide_layout)
    
    Simpan presentasi baru Anda ke lokasi yang diinginkan:
 
-   ```python
+```python
 presentasi.simpan(output_path, slide.ekspor.SaveFormat.PPTX)
 ```
 
@@ -136,7 +136,7 @@ Adding text to a slide is crucial for delivering content effectively in presenta
 #### Implementation Steps
 1. **Define Input and Output Paths**
    
-   ```python
+```python
 input_path = "YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx"
 output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
 ```
@@ -145,7 +145,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
    
    Gunakan manajer konteks untuk penanganan sumber daya yang efisien:
 
-   ```python
+```python
 dengan slides.Presentation(input_path) sebagai presentasi:
     slide = presentasi.slides[0]
 ```
@@ -154,7 +154,7 @@ dengan slides.Presentation(input_path) sebagai presentasi:
    
    Add and configure a text box shape:
 
-   ```python
+```python
 text_box = slide.shapes.add_auto_shape(slides.ShapeType.RECTANGLE, 100, 50, 300, 150)
 text_frame = text_box.text_frame
 text_frame.text = "Hello, Aspose.Slides!"
@@ -164,7 +164,7 @@ text_frame.text = "Hello, Aspose.Slides!"
    
    Simpan perubahan ke file baru:
 
-   ```python
+```python
 presentasi.simpan(output_path, slide.ekspor.SaveFormat.PPTX)
 ```
 

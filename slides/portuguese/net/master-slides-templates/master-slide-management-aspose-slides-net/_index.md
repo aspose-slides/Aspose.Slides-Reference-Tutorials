@@ -128,6 +128,7 @@ Este recurso orienta você na criação de um slide em branco e na sua anexaçã
    Certifique-se de que suas alterações sejam salvas:
    ```csharp
    pres.Save(dataDir + "/ModifiedPresentation.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

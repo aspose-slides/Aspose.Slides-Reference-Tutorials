@@ -81,6 +81,7 @@ presentation.slides[1].slide_show_transition.type = slides.slideshow.TransitionT
 ```python
     # Сохраните презентацию в указанном выходном каталоге.
 presentation.save("YOUR_OUTPUT_DIRECTORY/transition_SupportOfMorphTransition_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

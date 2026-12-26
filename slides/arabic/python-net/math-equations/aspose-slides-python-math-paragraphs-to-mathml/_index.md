@@ -137,6 +137,7 @@ math_paragraph.add(
 ```python
 # اكتب الناتج إلى ملف MathML
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

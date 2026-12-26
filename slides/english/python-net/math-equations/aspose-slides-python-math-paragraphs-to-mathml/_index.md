@@ -142,6 +142,7 @@ Finally, write the mathematical paragraph to a MathML file:
 ```python
 # Write the output to a MathML file
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

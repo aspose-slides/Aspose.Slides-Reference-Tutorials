@@ -128,6 +128,7 @@ Enfin, enregistrez votre présentation avec les modifications appliquées.
 #### Étape 5 : Enregistrer la présentation
 ```java
 pres.save("YOUR_OUTPUT_DIRECTORY/output.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

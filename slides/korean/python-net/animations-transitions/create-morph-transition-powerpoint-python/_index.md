@@ -81,6 +81,7 @@ presentation.slides[1].slide_show_transition.type = slides.slideshow.TransitionT
 ```python
     # 지정된 출력 디렉토리에 프레젠테이션을 저장합니다.
 presentation.save("YOUR_OUTPUT_DIRECTORY/transition_SupportOfMorphTransition_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

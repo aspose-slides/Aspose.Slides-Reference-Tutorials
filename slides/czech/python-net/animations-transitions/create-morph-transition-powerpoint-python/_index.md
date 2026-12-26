@@ -81,6 +81,7 @@ Uložte si práci:
 ```python
     # Uložte prezentaci do zadaného výstupního adresáře.
 presentation.save("YOUR_OUTPUT_DIRECTORY/transition_SupportOfMorphTransition_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

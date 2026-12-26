@@ -89,6 +89,7 @@ Végül mentse el a prezentációt a kívánt helyre:
 # Mentse el a prezentációt egy megadott kimeneti könyvtárba.
 pres.save(
     "YOUR_OUTPUT_DIRECTORY/charts_font_properties_for_chart_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

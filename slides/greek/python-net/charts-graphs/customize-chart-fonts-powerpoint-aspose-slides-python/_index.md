@@ -89,6 +89,7 @@ chart.chart_data.series[0].labels.default_data_label_format.show_value = True
 # Αποθηκεύστε την παρουσίαση σε έναν καθορισμένο κατάλογο εξόδου.
 pres.save(
     "YOUR_OUTPUT_DIRECTORY/charts_font_properties_for_chart_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -83,6 +83,7 @@ Leia o conteúdo binário do arquivo que você deseja incorporar. Isso envolve a
 
 ```python
 test_zip_path = os.path.join("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

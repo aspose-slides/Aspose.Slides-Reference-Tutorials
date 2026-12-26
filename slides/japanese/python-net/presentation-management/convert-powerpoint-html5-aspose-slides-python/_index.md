@@ -53,7 +53,7 @@ setup_aspose()
 すべての機能のロックを解除するには、次の手順に従ってください。
 1. **一時ライセンスをダウンロードする**： 訪問 [Aspose の一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
 2. **ライセンスを適用する**：
-   ```python
+```python
 aspose.slidesからライセンスをインポート
 
 def apply_license():

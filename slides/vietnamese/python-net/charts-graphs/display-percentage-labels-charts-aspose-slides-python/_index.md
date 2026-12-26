@@ -134,6 +134,7 @@ Phân đoạn này xử lý từng điểm dữ liệu để tính toán phần 
 def save_presentation(presentation, output_directory):
     # Lưu bài thuyết trình của bạn với các sửa đổi
     presentation.save(f"{output_directory}/charts_display_percentage_as_labels_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

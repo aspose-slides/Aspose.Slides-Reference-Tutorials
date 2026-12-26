@@ -146,7 +146,7 @@ Aby wyczyścić punkty danych wykresu, otwórz plik PPTX za pomocą `new Present
 ### Implementacja krok po kroku
 
 1. **Załaduj prezentację** – utwórz instancję `Presentation` wskazującą na plik źródłowy.  
-   ```xml
+```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -156,12 +156,12 @@ Aby wyczyścić punkty danych wykresu, otwórz plik PPTX za pomocą `new Present
 ```
 
 2. **Uzyskaj dostęp do slajdu i wykresu** – pobierz slajd (zwykle indeks 0) i rzutuj pierwszy kształt na `IChart`.  
-   ```gradle
+```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
 3. **Iteruj przez docelową serię** – wybierz serię, którą chcesz wyczyścić (np. `chart.getChartData().getSeries().get_Item(0)`) i przeiteruj jej punkty danych, ustawiając zarówno wartości komórek X, jak i Y na `null`.  
-   ```java
+```java
 import com.aspose.slides.*;
 
 public class ChartManipulation {

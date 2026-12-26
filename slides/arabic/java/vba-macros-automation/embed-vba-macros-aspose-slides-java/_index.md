@@ -107,6 +107,7 @@ import com.aspose.slides.*;
 // تعريف وإضافة مرجع مكتبة نوع OLE القياسي
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -82,6 +82,7 @@ Mit dieser Funktion können Sie die Deckkraft eines Schatteneffekts anpassen, de
 Laden Sie Ihre PowerPoint-Datei mit Aspose.Slides für .NET.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

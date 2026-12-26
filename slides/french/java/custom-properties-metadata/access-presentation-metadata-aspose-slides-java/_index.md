@@ -103,6 +103,7 @@ Cette fonctionnalité vous permet de récupérer les métadonnées des présenta
    ```java
    // Ouverture du fichier de présentation avec les options de chargement spécifiées
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

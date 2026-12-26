@@ -114,6 +114,7 @@ uint endUnicodeIndexEmoji = 0x1F64F;   // 絵文字の範囲の終了
 ##### ステップ2: フォールバックルールを作成する
 ```csharp
 string[] fontNamesEmoji = { "Segoe UI Emoji, Segoe UI Symbol\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

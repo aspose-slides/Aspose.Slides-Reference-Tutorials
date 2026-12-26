@@ -101,6 +101,7 @@ Agora, renderize o slide com comentários em um formato de imagem.
 
 ```csharp
 string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

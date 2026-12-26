@@ -120,6 +120,7 @@ public static class PresentationCreator
     public static void CreateAndSavePresentation()
     {
         string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

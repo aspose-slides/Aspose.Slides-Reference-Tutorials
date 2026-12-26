@@ -98,6 +98,7 @@ def save(presentation, path, format, options):
 
 # 説明のために、モック メソッドを使用して実際の Aspose.Slides 関数をシミュレートします。
 save(presentation, output_dir + "secure_pptx.pdf\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

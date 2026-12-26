@@ -79,6 +79,7 @@ Definieer wie de opmerking toevoegt en waar deze op de dia wordt weergegeven:
 ```python
 # Voeg een commentaarauteur toe
 author = presentation.comment_authors.add_author("Jawad\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -343,7 +343,7 @@ Schakel gegevenslabels in met `chart.getChartData().getSeries().get(0).getDataPo
     for (IChartSeries ser : chart.getChartData().getSeries()) {
         ser.getLabels().getDefaultDataLabelFormat().setShowValue(true);
     }
-    ```
+```
 
 ### Stel de vulkleur van up/down bars in
 #### Overzicht
@@ -364,7 +364,7 @@ Pas `chart.getUpDownBars().getUpBar().getFillFormat().setFillType(FillType.Solid
             ser.getFormat().getFill().getSolidFillColor().setColor(Color.DARKSEAGREEN); // Down bars in dark sea green
         }
     }
-    ```
+```
 
 ### Sla het PowerPoint‑bestand op
 #### Overzicht
@@ -377,7 +377,7 @@ Roep `presentation.save("DynamicStockChart.pptx", SaveFormat.Pptx)` aan – dit 
 
 ```java
     pres.save("Add_Stock_Chart.pptx", com.aspose.slides.SaveFormat.Pptx);
-    ```
+```
 
 ## Veelvoorkomende problemen en foutopsporing
 

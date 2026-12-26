@@ -103,6 +103,7 @@ Fitur ini memungkinkan Anda mengambil metadata dari presentasi tanpa memerlukan 
    ```java
    // Membuka file presentasi dengan opsi muat yang ditentukan
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

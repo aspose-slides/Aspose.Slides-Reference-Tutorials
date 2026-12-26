@@ -191,6 +191,7 @@ categoryIndex++;
 마지막으로, 프레젠테이션을 지정된 디렉토리에 저장합니다.
 ```csharp
 pres.Save(dataDir + "chart.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

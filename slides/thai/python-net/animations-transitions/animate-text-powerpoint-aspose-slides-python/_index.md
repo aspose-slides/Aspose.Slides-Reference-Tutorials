@@ -136,6 +136,7 @@ effect.delay_between_text_parts = -1.5  # ความล่าช้าเป�
 ```python
     # บันทึกการนำเสนอพร้อมภาพเคลื่อนไหว
 presentation.save("YOUR_OUTPUT_DIRECTORY/AnimateTextEffect_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

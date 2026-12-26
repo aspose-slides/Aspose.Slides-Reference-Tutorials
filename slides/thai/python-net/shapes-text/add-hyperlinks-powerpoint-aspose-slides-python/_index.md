@@ -108,6 +108,7 @@ shape1.text_frame.paragraphs[0].portions[0].portion_format.font_height = 32
 ```python\presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
 ```
 แทนที่ `YOUR_OUTPUT_DIRECTORY` ด้วยเส้นทางจริงที่คุณต้องการบันทึกไฟล์
+```
 
 ## การประยุกต์ใช้งานจริง
 การเพิ่มไฮเปอร์ลิงก์สามารถเพิ่มประสิทธิภาพการนำเสนอได้หลายวิธี:

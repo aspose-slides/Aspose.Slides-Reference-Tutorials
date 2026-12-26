@@ -110,7 +110,7 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 
 2. **부울 속성 수정**
    - 문서 설정 변경 `setLinksUpToDate`.
-   ```java
+```java
 문서 속성.링크 최신 날짜 설정(true);
 ``` 
 

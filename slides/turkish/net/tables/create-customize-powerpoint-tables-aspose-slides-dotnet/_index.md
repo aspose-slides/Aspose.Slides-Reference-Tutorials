@@ -126,6 +126,7 @@ Son olarak, sunumunuzu diskteki bir dosyaya kaydedin. Bu adım tüm değişiklik
 ```csharp
 // Sunuyu belirtilen dosya adı ve formatıyla kaydedin.
 pres.Save("StandardTables_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

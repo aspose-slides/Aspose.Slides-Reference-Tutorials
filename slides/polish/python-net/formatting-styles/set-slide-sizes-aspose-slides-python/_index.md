@@ -71,7 +71,7 @@ Aby mieć pewność, że treść mieści się w określonych wymiarach bez zmian
 2. **Załaduj swoją prezentację**:
    Określ ścieżkę do dokumentu i plików wyjściowych.
    
-   ```python
+```python
 document_path = 'TWOJE_KATALOG_DOKUMENTÓW/welcome-to-powerpoint.pptx'
 output_path = 'TWÓJ_KATALOG_WYJŚCIOWY/layout_slide_size_scale_out.pptx'
 ```

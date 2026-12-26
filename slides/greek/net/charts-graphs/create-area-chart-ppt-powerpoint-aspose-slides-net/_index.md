@@ -89,13 +89,13 @@ chart.ValidateChartLayout();
 Η κατανόηση των τιμών των αξόνων είναι ζωτικής σημασίας για την αναπαράσταση δεδομένων. Δείτε πώς μπορείτε να τις ανακτήσετε:
 1. **Λήψη τιμών κατακόρυφου άξονα:**
    Ανάκτηση μέγιστων και ελάχιστων τιμών από τον κατακόρυφο άξονα.
-   ```csharp
+```csharp
 διπλή μέγιστη τιμή = chart.Axes.VerticalAxis.ActualMaxValue;
 διπλή ελάχιστη τιμή = chart.Axes.VerticalAxis.ActualMinValue;
 ```
 2. **Get Horizontal Axis Scales:**
    Obtain major and minor unit scales for horizontal axis adjustment.
-   ```csharp
+```csharp
 double majorUnit = chart.Axes.HorizontalAxis.ActualMajorUnit;
 double minorUnit = chart.Axes.HorizontalAxis.ActualMinorUnit;
 ```

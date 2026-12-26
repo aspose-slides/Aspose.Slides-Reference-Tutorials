@@ -68,7 +68,7 @@ Acceder a una diapositiva por índice es esencial cuando necesitas manipular o r
 #### Pasos de implementación
 1. **Definir la ruta del documento**
    
-   ```python
+```python
 ruta_del_documento = "SU_DIRECTORIO_DE_DOCUMENTOS/bienvenido-a-powerpoint.pptx"
 ```
 
@@ -76,7 +76,7 @@ ruta_del_documento = "SU_DIRECTORIO_DE_DOCUMENTOS/bienvenido-a-powerpoint.pptx"
    
    Use a context manager to ensure resources are managed efficiently:
 
-   ```python
+```python
 with slides.Presentation(document_path) as presentation:
     # Proceed to manipulate slides
 ```
@@ -85,7 +85,7 @@ with slides.Presentation(document_path) as presentation:
    
    Acceda a las diapositivas utilizando su índice, comenzando desde cero para la primera diapositiva:
 
-   ```python
+```python
 diapositiva = presentación.diapositivas[0]
 regresar diapositiva # El objeto Diapositiva ahora se puede usar para operaciones posteriores
 ```
@@ -98,7 +98,7 @@ Creating a new PowerPoint presentation allows you to start with a fresh file and
 #### Implementation Steps
 1. **Define Output Path**
    
-   ```python
+```python
 output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
 ```
 
@@ -106,7 +106,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
    
    Utilice el `Presentation` clase para crear una nueva instancia de presentación:
 
-   ```python
+```python
 con slides.Presentation() como presentación:
     #Agrega diapositivas o contenido aquí
 ```
@@ -115,7 +115,7 @@ con slides.Presentation() como presentación:
    
    Utilize predefined layouts for adding blank slides:
 
-   ```python
+```python
 blank_slide_layout = presentation.layout_slides.get_by_type(slides.SlideLayoutType.BLANK)
 presentation.slides.add_empty_slide(blank_slide_layout)
 ```
@@ -124,7 +124,7 @@ presentation.slides.add_empty_slide(blank_slide_layout)
    
    Guarde su nueva presentación en la ubicación deseada:
 
-   ```python
+```python
 presentación.guardar(ruta_de_salida, diapositivas.exportar.GuardarFormato.PPTX)
 ```
 
@@ -136,7 +136,7 @@ Adding text to a slide is crucial for delivering content effectively in presenta
 #### Implementation Steps
 1. **Define Input and Output Paths**
    
-   ```python
+```python
 input_path = "YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx"
 output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
 ```
@@ -145,7 +145,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
    
    Utilice un administrador de contexto para un manejo eficiente de recursos:
 
-   ```python
+```python
 con diapositivas.Presentation(input_path) como presentación:
     diapositiva = presentación.diapositivas[0]
 ```
@@ -154,7 +154,7 @@ con diapositivas.Presentation(input_path) como presentación:
    
    Add and configure a text box shape:
 
-   ```python
+```python
 text_box = slide.shapes.add_auto_shape(slides.ShapeType.RECTANGLE, 100, 50, 300, 150)
 text_frame = text_box.text_frame
 text_frame.text = "Hello, Aspose.Slides!"
@@ -164,7 +164,7 @@ text_frame.text = "Hello, Aspose.Slides!"
    
    Guardar los cambios en un nuevo archivo:
 
-   ```python
+```python
 presentación.guardar(ruta_de_salida, diapositivas.exportar.GuardarFormato.PPTX)
 ```
 

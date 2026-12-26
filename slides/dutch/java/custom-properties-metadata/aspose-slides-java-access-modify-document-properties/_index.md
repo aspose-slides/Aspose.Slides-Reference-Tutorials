@@ -110,7 +110,7 @@ Het aanpassen van Booleaanse eigenschappen is essentieel om de integriteit van d
 
 2. **Booleaanse eigenschappen wijzigen**
    - Wijzig documentinstellingen zoals `setLinksUpToDate`.
-   ```java
+```java
 documentEigenschappen.setLinksUpToDate(true);
 ``` 
 

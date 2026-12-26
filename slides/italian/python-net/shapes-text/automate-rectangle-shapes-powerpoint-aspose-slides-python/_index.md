@@ -89,6 +89,7 @@ Ora applicheremo la formattazione alla nostra forma rettangolare, incluso il col
    Infine, salva la presentazione in un file.
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

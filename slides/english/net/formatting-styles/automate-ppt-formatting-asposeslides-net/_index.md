@@ -136,6 +136,7 @@ port.PortionFormat.FillFormat.SolidFillColor.Color = Color.Blue;
 ##### Step 4: Save the Presentation
 ```csharp
 pres.Save(dataDir + "/pptxFont_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

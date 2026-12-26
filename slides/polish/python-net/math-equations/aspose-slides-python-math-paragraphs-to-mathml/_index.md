@@ -137,6 +137,7 @@ Na koniec zapisz akapit matematyczny do pliku MathML:
 ```python
 # Zapisz dane wyjściowe do pliku MathML
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

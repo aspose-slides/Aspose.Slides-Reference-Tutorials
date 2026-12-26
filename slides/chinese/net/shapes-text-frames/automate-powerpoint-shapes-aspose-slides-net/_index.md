@@ -125,6 +125,7 @@ dynamic shape = pres.Slides[0].Shapes[0];
 foreach (var adj in shape.Adjustments)
 {
     // 例如：Console.WriteLine("\ 点 {0} 的类型为 \"{1}\"\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -101,6 +101,7 @@ Adesso, convertiamo la diapositiva con i commenti in un formato immagine.
 
 ```csharp
 string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

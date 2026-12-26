@@ -136,6 +136,7 @@ Slutligen, spara din presentation till en angiven katalog:
 ```python
     # Spara presentationen med animationer
 presentation.save("YOUR_OUTPUT_DIRECTORY/AnimateTextEffect_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

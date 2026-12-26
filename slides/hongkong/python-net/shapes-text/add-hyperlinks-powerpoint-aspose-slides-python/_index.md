@@ -108,6 +108,7 @@ shape1.text_frame.paragraphs[0].portions[0].portion_format.font_height = 32
 ```python\presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
 ```
 代替 `YOUR_OUTPUT_DIRECTORY` 替換為您想要儲存檔案的實際路徑。
+```
 
 ## 實際應用
 新增超連結可以透過多種方式增強簡報：

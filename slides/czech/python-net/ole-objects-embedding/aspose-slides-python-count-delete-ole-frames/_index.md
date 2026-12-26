@@ -60,7 +60,7 @@ Spočítejte OLE rámce pro posouzení složení obsahu a přípravu na úpravy.
 ##### Kroky implementace
 1. **Importovat Aspose.Slides**Ujistěte se, že je knihovna importována.
 2. **Definujte funkci**:
-   ```python
+```python
 def get_ole_object_frame_count(kolekce_snímků):
     počet_ole_frames_count, počet_empty_ole_frames_count = 0, 0
     
@@ -92,7 +92,7 @@ Streamline your presentation by deleting all embedded binaries upon loading the 
 ##### Implementation Steps
 1. **Set Load Options**:
    Configure load options to delete binaries automatically.
-   ```python
+```python
 def delete_embedded_binary_objects():
     load_options = slides.LoadOptions()
     load_options.delete_embedded_binary_objects = True

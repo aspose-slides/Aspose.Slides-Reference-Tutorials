@@ -341,7 +341,7 @@ For detailed API reference, see the [Aspose.Slides ドキュメント](https://d
     for (IChartSeries ser : chart.getChartData().getSeries()) {
         ser.getLabels().getDefaultDataLabelFormat().setShowValue(true);
     }
-    ```
+```
 
 ### アップ/ダウンバーの塗りつぶし色を設定
 #### 概要
@@ -362,7 +362,7 @@ For detailed API reference, see the [Aspose.Slides ドキュメント](https://d
             ser.getFormat().getFill().getSolidFillColor().setColor(Color.DARKSEAGREEN); // Down bars in dark sea green
         }
     }
-    ```
+```
 
 ### PowerPoint ファイルを保存
 #### 概要
@@ -375,7 +375,7 @@ For detailed API reference, see the [Aspose.Slides ドキュメント](https://d
 
 ```java
     pres.save("Add_Stock_Chart.pptx", com.aspose.slides.SaveFormat.Pptx);
-    ```
+```
 
 ## よくある問題とトラブルシューティング
 

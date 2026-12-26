@@ -82,6 +82,7 @@ Este recurso permite compactar imagens em uma apresentação do PowerPoint ajust
 - Comece carregando seu arquivo PowerPoint em um Aspose.Slides `Presentation` objeto.
 ```csharp
 string presentationName = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

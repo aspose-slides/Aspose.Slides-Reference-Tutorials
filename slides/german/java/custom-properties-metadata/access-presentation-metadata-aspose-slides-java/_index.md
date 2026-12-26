@@ -103,6 +103,7 @@ Mit dieser Funktion können Sie Metadaten aus Präsentationen ohne Kennwort abru
    ```java
    // Öffnen der Präsentationsdatei mit angegebenen Ladeoptionen
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

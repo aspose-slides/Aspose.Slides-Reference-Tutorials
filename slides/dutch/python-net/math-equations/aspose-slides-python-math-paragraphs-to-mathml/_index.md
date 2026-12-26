@@ -137,6 +137,7 @@ Schrijf ten slotte de wiskundige paragraaf naar een MathML-bestand:
 ```python
 # Schrijf de uitvoer naar een MathML-bestand
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

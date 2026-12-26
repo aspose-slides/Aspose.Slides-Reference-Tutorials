@@ -77,7 +77,7 @@ Mit dieser Funktion können Sie die Folienabmessungen einer geklonten Präsentat
 1. **Laden Sie die Quellpräsentation:**
    Laden Sie Ihre Originalpräsentationsdatei, um auf ihre Eigenschaften und Inhalte zuzugreifen.
    
-   ```python
+```python
 data_dir = "IHR_DOKUMENTENVERZEICHNIS/"
 out_dir = "IHR_AUSGABEVERZEICHNIS/"
 
@@ -89,7 +89,7 @@ mit slides.Presentation(data_dir + "welcome-to-powerpoint.pptx") als Präsentati
 2. **Create an Auxiliary Presentation:**
    This is where you'll clone your slides.
 
-   ```python
+```python
 with slides.Presentation() as aux_presentation:
     ...
 ```
@@ -97,7 +97,7 @@ with slides.Presentation() as aux_presentation:
 3. **Foliengröße festlegen:**
    Passen Sie die Foliengröße der Zusatzpräsentation an die der Quelle an.
    
-   ```python
+```python
 Folie = Präsentation.Folien[0]
 aux_presentation.slide_size.set_size(
     Präsentation.Foliengröße.Typ,
@@ -108,7 +108,7 @@ aux_presentation.slide_size.set_size(
 4. **Clone and Modify Slides:**
    Clone a specific slide to the new presentation.
 
-   ```python
+```python
 # Clone the first slide from original to auxiliary presentation
 aux_presentation.slides.insert_clone(0, slide)
 

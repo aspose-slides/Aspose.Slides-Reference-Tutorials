@@ -95,6 +95,7 @@ shape.set_geometry_path(path)
 ```python
 # 將更新的簡報儲存到輸出目錄
 pres.save("YOUR_OUTPUT_DIRECTORY/shapes_geometry_path_remove_at_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

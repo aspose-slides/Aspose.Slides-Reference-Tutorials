@@ -86,6 +86,7 @@ Yazar nesnesini kullanarak bir yazar nesnesi oluşturun `CommentAuthors.AddAutho
 ```csharp
 // Yorumlar için bir yazar ekleyin
 ICommentAuthor author1 = pres.CommentAuthors.AddAuthor("Author_1\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

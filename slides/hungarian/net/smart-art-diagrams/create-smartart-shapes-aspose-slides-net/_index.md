@@ -97,6 +97,7 @@ Először hozzunk létre egy könyvtárat, hozzunk létre egy bemutató objektum
    Végül mentsd el a prezentációdat a kívánt könyvtárba:
    ```csharp
    pres.Save(dataDir + "SimpleSmartArt_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

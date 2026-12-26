@@ -145,7 +145,7 @@ Grafik veri noktalarını temizlemek için, PPTX'i `new Presentation("input.pptx
 ### Adım adım uygulama
 
 1. **Sunumu yükleyin** – kaynak dosyanıza işaret eden bir `Presentation` örneği oluşturun.  
-   ```xml
+```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -155,12 +155,12 @@ Grafik veri noktalarını temizlemek için, PPTX'i `new Presentation("input.pptx
 ```
 
 2. **Slaytı ve grafiği erişin** – slaytı alın (genellikle indeks 0) ve ilk şekli `IChart` tipine dönüştürün.  
-   ```gradle
+```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
 3. **Hedef seriyi döngüyle işleyin** – temizlemek istediğiniz seriyi seçin (ör. `chart.getChartData().getSeries().get_Item(0)`) ve veri noktaları üzerinde döngü yaparak X ve Y hücre değerlerini `null` olarak ayarlayın.  
-   ```java
+```java
 import com.aspose.slides.*;
 
 public class ChartManipulation {

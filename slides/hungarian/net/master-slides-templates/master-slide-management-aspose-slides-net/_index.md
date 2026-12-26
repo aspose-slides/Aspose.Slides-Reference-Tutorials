@@ -128,6 +128,7 @@ Ez a funkció végigvezet egy üres dia létrehozásán és a prezentációhoz v
    Győződjön meg arról, hogy a módosítások mentésre kerültek:
    ```csharp
    pres.Save(dataDir + "/ModifiedPresentation.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

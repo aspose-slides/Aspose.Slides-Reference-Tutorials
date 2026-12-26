@@ -56,7 +56,7 @@ Tras instalar la biblioteca, puede obtener una licencia temporal para usar todas
 - Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/).
 - Llene el formulario de solicitud y reciba su archivo de licencia.
 - Aplique la licencia en su script de la siguiente manera:
-  ```python
+```python
 importar aspose.slides como diapositivas
 
 # Cargar la licencia

@@ -82,6 +82,7 @@ Tính năng này cho phép bạn nén hình ảnh trong bản trình bày PowerP
 - Bắt đầu bằng cách tải tệp PowerPoint của bạn vào Aspose.Slides `Presentation` sự vật.
 ```csharp
 string presentationName = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

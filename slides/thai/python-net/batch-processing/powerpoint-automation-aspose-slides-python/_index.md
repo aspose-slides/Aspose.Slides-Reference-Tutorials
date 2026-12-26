@@ -68,7 +68,7 @@ with slides.Presentation() as presentation:
 #### ขั้นตอนการดำเนินการ
 1. **กำหนดเส้นทางเอกสาร**
    
-   ```python
+```python
 เส้นทางเอกสาร = "ไดเรกทอรีเอกสารของคุณ/ยินดีต้อนรับสู่ PowerPoint.pptx"
 ```
 
@@ -76,7 +76,7 @@ with slides.Presentation() as presentation:
    
    Use a context manager to ensure resources are managed efficiently:
 
-   ```python
+```python
 with slides.Presentation(document_path) as presentation:
     # Proceed to manipulate slides
 ```
@@ -85,7 +85,7 @@ with slides.Presentation(document_path) as presentation:
    
    เข้าถึงสไลด์โดยใช้ดัชนีโดยเริ่มจากศูนย์สำหรับสไลด์แรก:
 
-   ```python
+```python
 สไลด์ = การนำเสนอ.สไลด์[0]
 สไลด์กลับ # ตอนนี้สามารถใช้วัตถุสไลด์สำหรับการดำเนินการต่อไปได้แล้ว
 ```
@@ -98,7 +98,7 @@ Creating a new PowerPoint presentation allows you to start with a fresh file and
 #### Implementation Steps
 1. **Define Output Path**
    
-   ```python
+```python
 output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
 ```
 
@@ -106,7 +106,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
    
    ใช้ `Presentation` คลาสสำหรับสร้างอินสแตนซ์การนำเสนอใหม่:
 
-   ```python
+```python
 โดยใช้ slides.Presentation() เป็นการนำเสนอ:
     # เพิ่มสไลด์หรือเนื้อหาที่นี่
 ```
@@ -115,7 +115,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
    
    Utilize predefined layouts for adding blank slides:
 
-   ```python
+```python
 blank_slide_layout = presentation.layout_slides.get_by_type(slides.SlideLayoutType.BLANK)
 presentation.slides.add_empty_slide(blank_slide_layout)
 ```
@@ -124,7 +124,7 @@ presentation.slides.add_empty_slide(blank_slide_layout)
    
    บันทึกการนำเสนอใหม่ของคุณไปยังตำแหน่งที่ต้องการ:
 
-   ```python
+```python
 การนำเสนอ.บันทึก(เส้นทางการส่งออก, สไลด์.ส่งออก.บันทึกรูปแบบ.PPTX)
 ```
 
@@ -136,7 +136,7 @@ Adding text to a slide is crucial for delivering content effectively in presenta
 #### Implementation Steps
 1. **Define Input and Output Paths**
    
-   ```python
+```python
 input_path = "YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx"
 output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
 ```
@@ -145,7 +145,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
    
    ใช้ตัวจัดการบริบทเพื่อการจัดการทรัพยากรที่มีประสิทธิภาพ:
 
-   ```python
+```python
 พร้อมสไลด์ Presentation (input_path) เป็นการนำเสนอ:
     สไลด์ = การนำเสนอ.สไลด์[0]
 ```
@@ -154,7 +154,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
    
    Add and configure a text box shape:
 
-   ```python
+```python
 text_box = slide.shapes.add_auto_shape(slides.ShapeType.RECTANGLE, 100, 50, 300, 150)
 text_frame = text_box.text_frame
 text_frame.text = "Hello, Aspose.Slides!"
@@ -164,7 +164,7 @@ text_frame.text = "Hello, Aspose.Slides!"
    
    บันทึกการเปลี่ยนแปลงไปยังไฟล์ใหม่:
 
-   ```python
+```python
 การนำเสนอ.บันทึก(เส้นทางการส่งออก, สไลด์.ส่งออก.บันทึกรูปแบบ.PPTX)
 ```
 

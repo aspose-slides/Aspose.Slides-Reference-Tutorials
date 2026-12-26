@@ -99,7 +99,7 @@ Ta funkcja umożliwia duplikowanie slajdu z jednego pliku PowerPoint i wstawiani
    
    Użyj `insert_clone` metoda umożliwiająca zduplikowanie określonego slajdu z prezentacji źródłowej w żądanym miejscu w miejscu docelowym:
    
-   ```python
+```python
 def insert_cloned_slide(miejsce docelowe, źródło, indeks):
     kolekcja_slajdów = cel.slajdy
     # Wstaw drugi slajd ze źródła pod indeksem 1 miejsca docelowego

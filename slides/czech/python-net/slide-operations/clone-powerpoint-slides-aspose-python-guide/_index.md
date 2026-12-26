@@ -99,7 +99,7 @@ Tato funkce umožňuje duplikovat snímek z jednoho souboru PowerPointu a vloži
    
    Použijte `insert_clone` metoda pro duplikování konkrétního snímku ze zdrojové prezentace na požadovanou pozici v cílové prezentaci:
    
-   ```python
+```python
 def insert_cloned_slide(cíl, zdroj, index):
     kolekce_slidů = cíl.slides
     # Vložte druhý snímek ze zdroje na index 1 cíle

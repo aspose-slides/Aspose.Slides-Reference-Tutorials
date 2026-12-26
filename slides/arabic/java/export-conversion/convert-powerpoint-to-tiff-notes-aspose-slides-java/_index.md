@@ -111,6 +111,7 @@ opts.setSlidesLayoutOptions(notesOptions);
 try {
     // احفظ العرض التقديمي بتنسيق TIFF مع خيارات مخصصة
     pres.save(dir + "TestNotes_out.tiff\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

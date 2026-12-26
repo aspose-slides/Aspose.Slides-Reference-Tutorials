@@ -125,6 +125,7 @@ Lặp lại qua từng điểm điều chỉnh, chứng minh cách truy xuất v
 foreach (var adj in shape.Adjustments)
 {
     // Ví dụ: Console.WriteLine("\ Kiểu cho điểm {0} là \"{1}\"\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

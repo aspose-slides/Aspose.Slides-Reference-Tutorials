@@ -126,6 +126,7 @@ Speichern Sie die geänderte Präsentation abschließend als PPTX-Datei:
 ```
 
 **Warum das wichtig ist:** Speichern in `SaveFormat.Pptx` stellt sicher, dass Ihre Ausgabe mit PowerPoint-Anwendungen kompatibel ist.
+```
 
 ### Tipps zur Fehlerbehebung
 

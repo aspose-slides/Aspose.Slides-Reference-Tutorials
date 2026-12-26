@@ -82,6 +82,7 @@ Cette fonctionnalité vous permet d'ajuster l'opacité d'un effet d'ombre appliq
 Chargez votre fichier PowerPoint à l’aide d’Aspose.Slides pour .NET.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -125,6 +125,7 @@ dynamic shape = pres.Slides[0].Shapes[0];
 foreach (var adj in shape.Adjustments)
 {
     // مثال: Console.WriteLine("\ نوع النقطة {0} هو \"{1}\"\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

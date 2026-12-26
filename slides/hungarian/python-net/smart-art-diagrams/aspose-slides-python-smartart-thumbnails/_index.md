@@ -102,6 +102,7 @@ Végül mentse el ezt az előnézeti képet a kívánt helyre JPEG formátumban:
 
 ```python
 image.save("YOUR_OUTPUT_DIRECTORY/shapes_create_smartart_thumbnail_out.jpeg\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

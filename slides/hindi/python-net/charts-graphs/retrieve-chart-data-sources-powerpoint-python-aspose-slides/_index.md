@@ -85,7 +85,7 @@ presentation = slides.Presentation()
 2. **स्लाइड और चार्ट तक पहुंचें**
    विशिष्ट चार्ट की पहचान करने के लिए अपनी प्रस्तुति की संरचना में नेविगेट करें।
 
-    ```python
+```python
 स्लाइड = pres.slides[0]
 चार्ट = स्लाइड.आकृति[0] # मान लें कि पहली आकृति एक चार्ट है
 ```
@@ -93,7 +93,7 @@ presentation = slides.Presentation()
 3. **Retrieve Data Source Type**
    Check if the chart uses an external workbook as its data source and retrieve relevant details.
 
-    ```python
+```python
 source_type = chart.chart_data.data_source_type
 
 if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
@@ -104,7 +104,7 @@ if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
 4. **अपने परिवर्तन सहेजें**
    आवश्यक डेटा प्राप्त करने के बाद, अपनी प्रस्तुति को सेव करें।
 
-    ```python
+```python
 आउटपुट_डायरेक्टरी = "आपकी_आउटपुट_डायरेक्टरी/"
 pres.save(आउटपुट_डायरेक्टरी + "charts_data_source_type_property_added_out.pptx", स्लाइड.export.SaveFormat.PPTX)
 ```

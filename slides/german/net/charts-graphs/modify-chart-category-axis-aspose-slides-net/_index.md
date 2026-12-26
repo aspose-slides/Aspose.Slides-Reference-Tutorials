@@ -110,6 +110,7 @@ Speichern Sie abschließend Ihre Präsentation mit dem geänderten Diagramm in e
 ```csharp
     // Speichern der aktualisierten Präsentation
     presentation.Save(dataDir + "/ChangeChartCategoryAxis_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

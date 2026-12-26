@@ -98,6 +98,7 @@ Vediamo nel dettaglio i passaggi necessari per creare e aggiungere un grafico al
 1. **Panoramica**: Salva la presentazione in un file dopo aver aggiunto il grafico.
    ```csharp
    pres.Save("YOUR_DOCUMENT_DIRECTORY\\Chart_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

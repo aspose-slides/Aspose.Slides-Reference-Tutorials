@@ -89,6 +89,7 @@ Następnie zastosujemy formatowanie do kształtu prostokąta, łącznie z kolore
    Na koniec zapisz prezentację do pliku.
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

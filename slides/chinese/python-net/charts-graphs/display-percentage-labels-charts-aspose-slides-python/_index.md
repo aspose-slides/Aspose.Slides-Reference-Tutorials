@@ -134,6 +134,7 @@ def set_percentage_labels(chart, totals):
 def save_presentation(presentation, output_directory):
     # 保存您的演示文稿并进行修改
     presentation.save(f"{output_directory}/charts_display_percentage_as_labels_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

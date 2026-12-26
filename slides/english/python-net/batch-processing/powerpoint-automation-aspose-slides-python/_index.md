@@ -73,7 +73,7 @@ Accessing a slide by index is essential when you need to manipulate or retrieve 
 #### Implementation Steps
 1. **Define Document Path**
    
-   ```python
+```python
 document_path = "YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx"
 ```
 
@@ -81,7 +81,7 @@ document_path = "YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx"
    
    Use a context manager to ensure resources are managed efficiently:
 
-   ```python
+```python
 with slides.Presentation(document_path) as presentation:
     # Proceed to manipulate slides
 ```
@@ -90,7 +90,7 @@ with slides.Presentation(document_path) as presentation:
    
    Access slides using their index, starting from zero for the first slide:
 
-   ```python
+```python
 slide = presentation.slides[0]
 return slide  # Slide object can now be used for further operations
 ```
@@ -103,7 +103,7 @@ Creating a new PowerPoint presentation allows you to start with a fresh file and
 #### Implementation Steps
 1. **Define Output Path**
    
-   ```python
+```python
 output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
 ```
 
@@ -111,7 +111,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
    
    Use the `Presentation` class to create a new presentation instance:
 
-   ```python
+```python
 with slides.Presentation() as presentation:
     # Add slides or content here
 ```
@@ -120,7 +120,7 @@ with slides.Presentation() as presentation:
    
    Utilize predefined layouts for adding blank slides:
 
-   ```python
+```python
 blank_slide_layout = presentation.layout_slides.get_by_type(slides.SlideLayoutType.BLANK)
 presentation.slides.add_empty_slide(blank_slide_layout)
 ```
@@ -129,7 +129,7 @@ presentation.slides.add_empty_slide(blank_slide_layout)
    
    Save your new presentation to the desired location:
 
-   ```python
+```python
 presentation.save(output_path, slides.export.SaveFormat.PPTX)
 ```
 
@@ -141,7 +141,7 @@ Adding text to a slide is crucial for delivering content effectively in presenta
 #### Implementation Steps
 1. **Define Input and Output Paths**
    
-   ```python
+```python
 input_path = "YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx"
 output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
 ```
@@ -150,7 +150,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
    
    Use a context manager for efficient resource handling:
 
-   ```python
+```python
 with slides.Presentation(input_path) as presentation:
     slide = presentation.slides[0]
 ```
@@ -159,7 +159,7 @@ with slides.Presentation(input_path) as presentation:
    
    Add and configure a text box shape:
 
-   ```python
+```python
 text_box = slide.shapes.add_auto_shape(slides.ShapeType.RECTANGLE, 100, 50, 300, 150)
 text_frame = text_box.text_frame
 text_frame.text = "Hello, Aspose.Slides!"
@@ -169,7 +169,7 @@ text_frame.text = "Hello, Aspose.Slides!"
    
    Save changes to a new file:
 
-   ```python
+```python
 presentation.save(output_path, slides.export.SaveFormat.PPTX)
 ```
 

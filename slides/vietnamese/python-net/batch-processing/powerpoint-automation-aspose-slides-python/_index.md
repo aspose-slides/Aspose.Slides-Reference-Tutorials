@@ -68,7 +68,7 @@ Truy cập vào một slide theo chỉ mục là điều cần thiết khi bạn
 #### Các bước thực hiện
 1. **Xác định đường dẫn tài liệu**
    
-   ```python
+```python
 document_path = "THƯ MỤC TÀI LIỆU CỦA BẠN/welcome-to-powerpoint.pptx"
 ```
 
@@ -76,7 +76,7 @@ document_path = "THƯ MỤC TÀI LIỆU CỦA BẠN/welcome-to-powerpoint.pptx"
    
    Use a context manager to ensure resources are managed efficiently:
 
-   ```python
+```python
 with slides.Presentation(document_path) as presentation:
     # Proceed to manipulate slides
 ```
@@ -85,7 +85,7 @@ with slides.Presentation(document_path) as presentation:
    
    Truy cập các trang chiếu bằng cách sử dụng chỉ mục của chúng, bắt đầu từ số không cho trang chiếu đầu tiên:
 
-   ```python
+```python
 slide = bài thuyết trình.slides[0]
 trả về slide # Đối tượng slide hiện có thể được sử dụng cho các hoạt động tiếp theo
 ```
@@ -98,7 +98,7 @@ Creating a new PowerPoint presentation allows you to start with a fresh file and
 #### Implementation Steps
 1. **Define Output Path**
    
-   ```python
+```python
 output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
 ```
 
@@ -106,7 +106,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
    
    Sử dụng `Presentation` lớp để tạo một phiên bản trình bày mới:
 
-   ```python
+```python
 với slides.Presentation() làm bản trình bày:
     # Thêm slide hoặc nội dung ở đây
 ```
@@ -115,7 +115,7 @@ với slides.Presentation() làm bản trình bày:
    
    Utilize predefined layouts for adding blank slides:
 
-   ```python
+```python
 blank_slide_layout = presentation.layout_slides.get_by_type(slides.SlideLayoutType.BLANK)
 presentation.slides.add_empty_slide(blank_slide_layout)
 ```
@@ -124,7 +124,7 @@ presentation.slides.add_empty_slide(blank_slide_layout)
    
    Lưu bản trình bày mới của bạn vào vị trí mong muốn:
 
-   ```python
+```python
 bài thuyết trình.lưu(đường dẫn đầu ra, slides.xuất.LưuĐịnh dạng.PPTX)
 ```
 
@@ -136,7 +136,7 @@ Adding text to a slide is crucial for delivering content effectively in presenta
 #### Implementation Steps
 1. **Define Input and Output Paths**
    
-   ```python
+```python
 input_path = "YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx"
 output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
 ```
@@ -145,7 +145,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
    
    Sử dụng trình quản lý ngữ cảnh để xử lý tài nguyên hiệu quả:
 
-   ```python
+```python
 với slides.Presentation(input_path) làm bản trình bày:
     slide = bài thuyết trình.slides[0]
 ```
@@ -154,7 +154,7 @@ với slides.Presentation(input_path) làm bản trình bày:
    
    Add and configure a text box shape:
 
-   ```python
+```python
 text_box = slide.shapes.add_auto_shape(slides.ShapeType.RECTANGLE, 100, 50, 300, 150)
 text_frame = text_box.text_frame
 text_frame.text = "Hello, Aspose.Slides!"
@@ -164,7 +164,7 @@ text_frame.text = "Hello, Aspose.Slides!"
    
    Lưu thay đổi vào một tập tin mới:
 
-   ```python
+```python
 bài thuyết trình.lưu(đường dẫn đầu ra, slides.xuất.LưuĐịnh dạng.PPTX)
 ```
 

@@ -131,6 +131,7 @@ Finally, save your presentation to a file on disk. This step ensures all changes
 ```csharp
 // Save the presentation with specified file name and format.
 pres.Save("StandardTables_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

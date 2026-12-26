@@ -128,6 +128,7 @@ Presentation presentation = new Presentation();
    Убедитесь, что ваши изменения сохранены:
    ```csharp
    pres.Save(dataDir + "/ModifiedPresentation.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

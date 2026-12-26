@@ -59,7 +59,7 @@ Questa funzionalità consente di aggiornare il testo all'interno di un controllo
 1. **Carica la presentazione**:
    Per prima cosa carica la presentazione PowerPoint contenente i controlli ActiveX.
 
-   ```python
+```python
 def change_textbox_and_image():
     con slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") come presentazione:
         slide = presentazione.slides[0]
@@ -67,7 +67,7 @@ def change_textbox_and_image():
 2. **Access the TextBox Control**:
    Access the specific control you intend to modify.
 
-   ```python
+```python
         control = slide.controls[0]
         if control.name == "TextBox1" and control.properties is not None:
             new_text = "Changed text"
@@ -79,7 +79,7 @@ def change_textbox_and_image():
 3. **Crea immagine sostitutiva**:
    Genera un'immagine per sostituire il contenuto originale durante l'attivazione di ActiveX.
 
-   ```python
+```python
             import aspose.pydrawing as drawing
 
             # Crea un'immagine con dimensioni specificate
@@ -103,7 +103,7 @@ def change_textbox_and_image():
 4. **Add the Image to Presentation**:
    Finally, add this image as a substitute for the ActiveX control.
 
-   ```python
+```python
                 # Add the created image to presentation images
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
@@ -115,7 +115,7 @@ Aggiorna le didascalie dei pulsanti nei controlli ActiveX della presentazione, o
 1. **Carica la presentazione**:
    Come prima, iniziamo caricando il file PowerPoint.
 
-   ```python
+```python
 def change_button_caption_and_image():
     con slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") come presentazione:
         slide = presentazione.slides[0]
@@ -123,7 +123,7 @@ def change_button_caption_and_image():
 2. **Access the Button Control**:
    Identify and modify the button control's caption.
 
-   ```python
+```python
         control = slide.controls[1]
         if control.name == "CommandButton1" and control.properties is not None:
             new_caption = "MessageBox"
@@ -133,7 +133,7 @@ def change_button_caption_and_image():
 3. **Crea immagine sostitutiva**:
    Genera un'immagine per la sostituzione visiva.
 
-   ```python
+```python
             # Crea una bitmap per le dimensioni del pulsante
             image = drawing.Bitmap(int(control.frame.width), int(control.frame.height))
             with drawing.Graphics.from_image(image) as graphics:
@@ -156,7 +156,7 @@ def change_button_caption_and_image():
 4. **Add the Image to Presentation**:
    Save the newly created image in your presentation.
 
-   ```python
+```python
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
 ### Funzionalità: sposta i controlli ActiveX verso il basso e salva la presentazione
@@ -167,7 +167,7 @@ Scopri come riposizionare i controlli ActiveX all'interno di una diapositiva, mi
 1. **Carica la presentazione**:
    Apri il documento PowerPoint per modificarlo.
 
-   ```python
+```python
 definizione sposta_controlli_attivi_x_e_salva():
     con slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") come presentazione:
         slide = presentazione.slides[0]
@@ -175,7 +175,7 @@ definizione sposta_controlli_attivi_x_e_salva():
 2. **Reposition Controls**:
    Iterate through controls to adjust their positions.
 
-   ```python
+```python
         for ctl in slide.controls:
             frame = ctl.frame
             # Move each control down by 100 points on the y-axis

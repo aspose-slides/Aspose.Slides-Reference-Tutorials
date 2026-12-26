@@ -92,6 +92,7 @@ def access_and_modify_slide_by_id():
         # Diaazonosító lekérése és kinyomtatása demonstráció céljából
         slide_id = first_slide.slide_id
         print("Slide ID:\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

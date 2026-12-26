@@ -111,6 +111,7 @@ effect.timing.rewind = True
 Mentse a módosításokat egy új fájlba.
 ```python
 # Mentsd el a módosított presentation\presentation.save(YOUR_OUTPUT_DIRECTORY + "AnimationRewind-out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

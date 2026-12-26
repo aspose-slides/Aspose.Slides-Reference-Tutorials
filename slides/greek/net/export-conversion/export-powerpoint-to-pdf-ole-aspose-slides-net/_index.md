@@ -92,6 +92,7 @@ pdfOptions.EmbedFullFonts = true; // Διασφαλίζει ότι οι γραμ
 ```csharp
 // Αποθηκεύστε την παρουσίαση ως PDF με δεδομένα OLE.
 presentation.Save(outFilePath + "ExportedPresentation.pdf\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

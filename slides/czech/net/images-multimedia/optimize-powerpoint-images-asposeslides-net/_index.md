@@ -82,6 +82,7 @@ Tato funkce umožňuje komprimovat obrázky v prezentaci PowerPoint úpravou jej
 - Začněte načtením souboru PowerPoint do souboru Aspose.Slides. `Presentation` objekt.
 ```csharp
 string presentationName = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

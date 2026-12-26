@@ -82,6 +82,7 @@ Tato funkce umožňuje upravit neprůhlednost stínu aplikovaného na text v rá
 Načtěte soubor PowerPoint pomocí Aspose.Slides pro .NET.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

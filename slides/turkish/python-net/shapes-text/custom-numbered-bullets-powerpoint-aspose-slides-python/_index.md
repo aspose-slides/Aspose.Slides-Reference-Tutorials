@@ -110,6 +110,7 @@ Son olarak yapılandırdığınız sunumu kaydedin:
 
 ```python
 # Sunuyu kaydet\sunum.save("ÇIKTI_DİZİNİNİZ/metin_ayarla_özel_maddeler_sayısı_çıkış.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -137,6 +137,7 @@ Végül írd be a matematikai bekezdést egy MathML fájlba:
 ```python
 # Kimenet írása egy MathML fájlba
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

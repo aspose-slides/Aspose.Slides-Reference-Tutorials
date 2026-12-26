@@ -92,6 +92,7 @@ pdfOptions.EmbedFullFonts = true; // フォントがPDFに埋め込まれてい�
 ```csharp
 // プレゼンテーションを OLE データを含む PDF として保存します。
 presentation.Save(outFilePath + "ExportedPresentation.pdf\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

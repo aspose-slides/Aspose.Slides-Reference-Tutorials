@@ -77,7 +77,7 @@ Fitur ini memungkinkan Anda untuk mencocokkan dimensi slide dari presentasi klon
 1. **Muat Presentasi Sumber:**
    Muat file presentasi asli Anda untuk mengakses properti dan kontennya.
    
-   ```python
+```python
 data_dir = "DIREKTORI_DOKUMEN_ANDA/"
 out_dir = "DIREKTORI_OUTPUT_ANDA/"
 
@@ -89,7 +89,7 @@ dengan slides.Presentation(data_dir + "welcome-to-powerpoint.pptx") sebagai pres
 2. **Create an Auxiliary Presentation:**
    This is where you'll clone your slides.
 
-   ```python
+```python
 with slides.Presentation() as aux_presentation:
     ...
 ```
@@ -97,7 +97,7 @@ with slides.Presentation() as aux_presentation:
 3. **Atur Ukuran Slide:**
    Cocokkan ukuran slide presentasi tambahan dengan sumbernya.
    
-   ```python
+```python
 slide = presentasi.slides[0]
 aux_presentation.ukuran_slide.atur_ukuran(
     presentasi.ukuran_slide.jenis,
@@ -108,7 +108,7 @@ aux_presentation.ukuran_slide.atur_ukuran(
 4. **Clone and Modify Slides:**
    Clone a specific slide to the new presentation.
 
-   ```python
+```python
 # Clone the first slide from original to auxiliary presentation
 aux_presentation.slides.insert_clone(0, slide)
 

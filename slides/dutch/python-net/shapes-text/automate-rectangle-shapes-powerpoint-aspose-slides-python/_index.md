@@ -89,6 +89,7 @@ Vervolgens passen we opmaak toe op onze rechthoekige vorm, waaronder opvulkleur 
    Sla ten slotte de presentatie op in een bestand.
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

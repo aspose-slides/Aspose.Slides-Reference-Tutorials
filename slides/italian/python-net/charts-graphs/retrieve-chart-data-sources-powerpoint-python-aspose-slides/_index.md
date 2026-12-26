@@ -85,7 +85,7 @@ con slides.Presentation(document_directory + "charts_with_external_workbook.pptx
 2. **Accedi alla diapositiva e al grafico**
    Esplora la struttura della presentazione per identificare il grafico specifico.
 
-    ```python
+```python
 slide = pres.slides[0]
 grafico = slide.shapes[0] # Supponendo che la prima forma sia un grafico
 ```
@@ -93,7 +93,7 @@ grafico = slide.shapes[0] # Supponendo che la prima forma sia un grafico
 3. **Retrieve Data Source Type**
    Check if the chart uses an external workbook as its data source and retrieve relevant details.
 
-    ```python
+```python
 source_type = chart.chart_data.data_source_type
 
 if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
@@ -104,7 +104,7 @@ if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
 4. **Salva le tue modifiche**
    Dopo aver recuperato i dati necessari, salva la presentazione.
 
-    ```python
+```python
 output_directory = "LA_TUA_DIRECTORY_DI_OUTPUT/"
 pres.save(directory_output + "charts_data_source_type_property_added_out.pptx", slides.export.SaveFormat.PPTX)
 ```

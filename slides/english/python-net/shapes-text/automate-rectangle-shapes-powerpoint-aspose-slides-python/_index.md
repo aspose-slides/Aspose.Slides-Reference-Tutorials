@@ -94,6 +94,7 @@ Next, we'll apply formatting to our rectangle shape, including fill color and li
    Finally, save the presentation to a file.
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

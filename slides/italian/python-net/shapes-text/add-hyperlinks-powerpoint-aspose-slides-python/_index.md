@@ -108,6 +108,7 @@ Infine, salva la presentazione con tutte le modifiche applicate.
 ```python\presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
 ```
 Sostituire `YOUR_OUTPUT_DIRECTORY` con il percorso effettivo in cui vuoi salvare il file.
+```
 
 ## Applicazioni pratiche
 L'aggiunta di collegamenti ipertestuali può migliorare le presentazioni in vari modi:

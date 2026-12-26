@@ -91,6 +91,7 @@ slide.shapes.add_auto_shape(slides.ShapeType.LINE, 50, 150, 300, 0)
 
     # 將簡報儲存為 PPTX 格式
 presentation.save("YOUR_OUTPUT_DIRECTORY/create_new_presentation_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

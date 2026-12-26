@@ -59,7 +59,7 @@ Den här funktionen låter dig uppdatera texten i en ActiveX-kontroll i textboxe
 1. **Ladda presentationen**:
    Börja med att ladda din PowerPoint-presentation som innehåller ActiveX-kontrollerna.
 
-   ```python
+```python
 def ändra_textruta_och_bild():
     med slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") som presentation:
         slide = presentation.slides[0]
@@ -67,7 +67,7 @@ def ändra_textruta_och_bild():
 2. **Access the TextBox Control**:
    Access the specific control you intend to modify.
 
-   ```python
+```python
         control = slide.controls[0]
         if control.name == "TextBox1" and control.properties is not None:
             new_text = "Changed text"
@@ -79,7 +79,7 @@ def ändra_textruta_och_bild():
 3. **Skapa ersättningsbild**:
    Generera en bild för att ersätta det ursprungliga innehållet under ActiveX-aktivering.
 
-   ```python
+```python
             import aspose.pydrawing as drawing
 
             # Skapa en bild med angivna dimensioner
@@ -103,7 +103,7 @@ def ändra_textruta_och_bild():
 4. **Add the Image to Presentation**:
    Finally, add this image as a substitute for the ActiveX control.
 
-   ```python
+```python
                 # Add the created image to presentation images
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
@@ -115,7 +115,7 @@ Uppdatera knapptexter i presentationens ActiveX-kontroller, vilket ger dynamiska
 1. **Ladda presentationen**:
    Börja med att ladda PowerPoint-filen, precis som tidigare.
 
-   ```python
+```python
 def ändra_knapp_bildtext_och_bild():
     med slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") som presentation:
         slide = presentation.slides[0]
@@ -123,7 +123,7 @@ def ändra_knapp_bildtext_och_bild():
 2. **Access the Button Control**:
    Identify and modify the button control's caption.
 
-   ```python
+```python
         control = slide.controls[1]
         if control.name == "CommandButton1" and control.properties is not None:
             new_caption = "MessageBox"
@@ -133,7 +133,7 @@ def ändra_knapp_bildtext_och_bild():
 3. **Skapa ersättningsbild**:
    Generera en bild för visuell ersättning.
 
-   ```python
+```python
             # Skapa en bitmapp för knappens dimensioner
             image = drawing.Bitmap(int(control.frame.width), int(control.frame.height))
             with drawing.Graphics.from_image(image) as graphics:
@@ -156,7 +156,7 @@ def ändra_knapp_bildtext_och_bild():
 4. **Add the Image to Presentation**:
    Save the newly created image in your presentation.
 
-   ```python
+```python
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
 ### Funktion: Flytta ActiveX-kontroller nedåt och spara presentation
@@ -167,7 +167,7 @@ Lär dig hur du flyttar ActiveX-kontroller i en bild, vilket förbättrar layout
 1. **Ladda presentationen**:
    Öppna ditt PowerPoint-dokument för redigering.
 
-   ```python
+```python
 def move_active_x_controls_and_save():
     med slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") som presentation:
         slide = presentation.slides[0]
@@ -175,7 +175,7 @@ def move_active_x_controls_and_save():
 2. **Reposition Controls**:
    Iterate through controls to adjust their positions.
 
-   ```python
+```python
         for ctl in slide.controls:
             frame = ctl.frame
             # Move each control down by 100 points on the y-axis

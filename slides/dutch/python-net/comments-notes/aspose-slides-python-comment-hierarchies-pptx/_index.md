@@ -56,7 +56,7 @@ Na installatie van de bibliotheek kunt u een tijdelijke licentie verkrijgen om a
 - Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
 - Vul het aanvraagformulier in en ontvang uw licentiebestand.
 - Pas de licentie als volgt toe in uw script:
-  ```python
+```python
 importeer aspose.slides als dia's
 
 # Laad de licentie

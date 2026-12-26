@@ -89,13 +89,13 @@ Langkah ini memastikan bahwa semua komponen selaras dan ditampilkan dengan benar
 Memahami nilai sumbu sangat penting untuk representasi data. Berikut cara mengambilnya:
 1. **Dapatkan Nilai Sumbu Vertikal:**
    Ambil nilai maksimum dan minimum dari sumbu vertikal.
-   ```csharp
+```csharp
 nilaimaksimum ganda = grafik.Sumbu.SumbuVertikal.NilaiMaksAktual;
 ganda nilaiMinimum = grafik.Sumbu.SumbuVertikal.NilaiMinimumAktual;
 ```
 2. **Get Horizontal Axis Scales:**
    Obtain major and minor unit scales for horizontal axis adjustment.
-   ```csharp
+```csharp
 double majorUnit = chart.Axes.HorizontalAxis.ActualMajorUnit;
 double minorUnit = chart.Axes.HorizontalAxis.ActualMinorUnit;
 ```

@@ -136,6 +136,7 @@ Cuối cùng, lưu bài thuyết trình của bạn vào một thư mục đư�
 ```python
     # Lưu bài thuyết trình với hình ảnh động
 presentation.save("YOUR_OUTPUT_DIRECTORY/AnimateTextEffect_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

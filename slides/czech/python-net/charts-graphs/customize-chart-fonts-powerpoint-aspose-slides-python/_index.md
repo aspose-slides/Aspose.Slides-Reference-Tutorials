@@ -89,6 +89,7 @@ Nakonec uložte prezentaci na požadované místo:
 # Uložte prezentaci do zadaného výstupního adresáře.
 pres.save(
     "YOUR_OUTPUT_DIRECTORY/charts_font_properties_for_chart_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

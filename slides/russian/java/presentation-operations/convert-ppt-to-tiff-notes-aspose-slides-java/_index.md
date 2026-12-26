@@ -99,6 +99,7 @@ String outputDir = "YOUR_OUTPUT_DIRECTORY"; // Замените на путь к
 Presentation presentation = new Presentation(dataDir + "/NotesFile.pptx");
 try {
     presentation.save(outputDir + "/Notes_In_Tiff_out.tiff\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

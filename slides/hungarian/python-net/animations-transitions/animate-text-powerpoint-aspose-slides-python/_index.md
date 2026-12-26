@@ -136,6 +136,7 @@ Végül mentsd el a prezentációdat egy megadott könyvtárba:
 ```python
     # Mentse el a prezentációt animációkkal
 presentation.save("YOUR_OUTPUT_DIRECTORY/AnimateTextEffect_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

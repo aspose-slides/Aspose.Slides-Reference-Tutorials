@@ -84,7 +84,7 @@ Vi strävar efter att hitta specifika former i en bild baserat på deras alterna
 
 2. **Definiera formsökningsfunktionen**
    Skapa en funktion för att söka efter former med specifik alternativ text:
-   ```python
+```python
 def hitta_form(bild, alt_text):
     """
     Sök efter en form med den angivna alternativa texten.
@@ -104,7 +104,7 @@ def hitta_form(bild, alt_text):
 
 3. **Locate a Shape within a Slide**
    Implement a function to locate and print details of the shape:
-   ```python
+```python
 def find_shape_in_slide(presentation_path, slide_index=0):
     """
     Locate a shape within a specified slide of a presentation.

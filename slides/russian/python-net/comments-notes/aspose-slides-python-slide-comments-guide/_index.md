@@ -79,6 +79,7 @@ with slides.Presentation() as presentation:
 ```python
 # Добавить комментарий автора
 author = presentation.comment_authors.add_author("Jawad\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

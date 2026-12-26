@@ -125,6 +125,7 @@ Durchlaufen Sie jeden Anpassungspunkt und demonstrieren Sie, wie diese Eigenscha
 foreach (var adj in shape.Adjustments)
 {
     // Beispiel: Console.WriteLine("\ Typ für Punkt {0} ist \"{1}\"\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

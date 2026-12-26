@@ -84,7 +84,7 @@ class PresentationWithSlides:
 
 2. **आकृति खोज फ़ंक्शन को परिभाषित करें**
    विशिष्ट वैकल्पिक पाठ वाले आकृतियों की खोज करने के लिए एक फ़ंक्शन बनाएँ:
-   ```python
+```python
 def find_shape(स्लाइड, alt_text):
     """
     दिए गए वैकल्पिक पाठ के साथ आकृति खोजें.
@@ -104,7 +104,7 @@ def find_shape(स्लाइड, alt_text):
 
 3. **Locate a Shape within a Slide**
    Implement a function to locate and print details of the shape:
-   ```python
+```python
 def find_shape_in_slide(presentation_path, slide_index=0):
     """
     Locate a shape within a specified slide of a presentation.

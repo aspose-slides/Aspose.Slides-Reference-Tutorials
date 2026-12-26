@@ -137,6 +137,7 @@ Cuối cùng, viết đoạn văn toán học vào tệp MathML:
 ```python
 # Ghi đầu ra vào tệp MathML
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

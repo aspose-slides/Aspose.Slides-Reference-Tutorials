@@ -134,6 +134,7 @@ Segmen ini memproses setiap titik data untuk menghitung persentasenya terhadap t
 def save_presentation(presentation, output_directory):
     # Simpan presentasi Anda dengan modifikasi
     presentation.save(f"{output_directory}/charts_display_percentage_as_labels_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

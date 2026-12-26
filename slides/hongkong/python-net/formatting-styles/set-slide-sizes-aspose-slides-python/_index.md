@@ -71,7 +71,7 @@ license.set_license("path_to_your_license.lic")
 2. **載入您的簡報**：
    指定文檔和輸出文件的路徑。
    
-   ```python
+```python
 document_path = '您的文件目錄/welcome-to-powerpoint.pptx'
 output_path = '您的輸出目錄/layout_slide_size_scale_out.pptx'
 ```

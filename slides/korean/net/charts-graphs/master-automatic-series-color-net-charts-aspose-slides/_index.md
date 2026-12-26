@@ -107,6 +107,7 @@ for (int i = 0; i < chart.ChartData.Series.Count; i++) {
 새로운 차트 구성으로 프레젠테이션을 저장합니다.
 ```csharp
 // PPTX 형식으로 저장\presentation.Save(dataDir + "AutoFillSeries_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

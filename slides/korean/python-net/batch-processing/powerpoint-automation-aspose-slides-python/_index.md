@@ -68,7 +68,7 @@ Python에서 Aspose.Slides를 사용하여 특정 기능을 구현하는 방법�
 #### 구현 단계
 1. **문서 경로 정의**
    
-   ```python
+```python
 document_path = "문서 디렉토리/welcome-to-powerpoint.pptx"
 ```
 
@@ -76,7 +76,7 @@ document_path = "문서 디렉토리/welcome-to-powerpoint.pptx"
    
    Use a context manager to ensure resources are managed efficiently:
 
-   ```python
+```python
 with slides.Presentation(document_path) as presentation:
     # Proceed to manipulate slides
 ```
@@ -85,7 +85,7 @@ with slides.Presentation(document_path) as presentation:
    
    첫 번째 슬라이드의 인덱스를 0부터 시작하여 인덱스를 사용하여 슬라이드에 액세스합니다.
 
-   ```python
+```python
 슬라이드 = 프레젠테이션.슬라이드[0]
 슬라이드로 돌아가기 # 슬라이드 객체를 이제 추가 작업에 사용할 수 있습니다.
 ```
@@ -98,7 +98,7 @@ Creating a new PowerPoint presentation allows you to start with a fresh file and
 #### Implementation Steps
 1. **Define Output Path**
    
-   ```python
+```python
 output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
 ```
 
@@ -106,7 +106,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
    
    사용하세요 `Presentation` 새로운 프레젠테이션 인스턴스를 생성하는 클래스:
 
-   ```python
+```python
 slides.Presentation()을 프레젠테이션으로 사용:
     # 여기에 슬라이드나 콘텐츠를 추가하세요
 ```
@@ -115,7 +115,7 @@ slides.Presentation()을 프레젠테이션으로 사용:
    
    Utilize predefined layouts for adding blank slides:
 
-   ```python
+```python
 blank_slide_layout = presentation.layout_slides.get_by_type(slides.SlideLayoutType.BLANK)
 presentation.slides.add_empty_slide(blank_slide_layout)
 ```
@@ -124,7 +124,7 @@ presentation.slides.add_empty_slide(blank_slide_layout)
    
    원하는 위치에 새 프레젠테이션을 저장하세요.
 
-   ```python
+```python
 프레젠테이션.저장(출력_경로, 슬라이드.내보내기.저장형식.PPTX)
 ```
 
@@ -136,7 +136,7 @@ Adding text to a slide is crucial for delivering content effectively in presenta
 #### Implementation Steps
 1. **Define Input and Output Paths**
    
-   ```python
+```python
 input_path = "YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx"
 output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
 ```
@@ -145,7 +145,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
    
    효율적인 리소스 처리를 위해 컨텍스트 관리자를 사용하세요.
 
-   ```python
+```python
 slides.Presentation(input_path)를 프레젠테이션으로 사용:
     슬라이드 = 프레젠테이션.슬라이드[0]
 ```
@@ -154,7 +154,7 @@ slides.Presentation(input_path)를 프레젠테이션으로 사용:
    
    Add and configure a text box shape:
 
-   ```python
+```python
 text_box = slide.shapes.add_auto_shape(slides.ShapeType.RECTANGLE, 100, 50, 300, 150)
 text_frame = text_box.text_frame
 text_frame.text = "Hello, Aspose.Slides!"
@@ -164,7 +164,7 @@ text_frame.text = "Hello, Aspose.Slides!"
    
    새 파일에 변경 사항을 저장합니다.
 
-   ```python
+```python
 프레젠테이션.저장(출력_경로, 슬라이드.내보내기.저장형식.PPTX)
 ```
 

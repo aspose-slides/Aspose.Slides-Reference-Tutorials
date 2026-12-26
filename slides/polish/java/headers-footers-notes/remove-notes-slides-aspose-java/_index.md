@@ -95,6 +95,7 @@ for (int i = 0; i < presentation.getSlides().size(); i++) {
 // Określ, gdzie chcesz zapisać zaktualizowaną prezentację.
 String outputDir = "YOUR_OUTPUT_DIRECTORY";
 presentation.save(outputDir + "/RemoveNotesFromAllSlides_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

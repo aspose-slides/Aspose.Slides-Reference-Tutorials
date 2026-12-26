@@ -77,7 +77,7 @@ Ez a funkció lehetővé teszi, hogy a klónozott bemutató diáinak méreteit a
 1. **A forrás prezentáció betöltése:**
    Töltse be az eredeti prezentációs fájlt a tulajdonságainak és tartalmának eléréséhez.
    
-   ```python
+```python
 data_dir = "A_DOKUMENTUM_KÖNYVTÁRA/"
 out_dir = "A_KIMENETI_KÖNYVTÁRAD/"
 
@@ -89,7 +89,7 @@ a slides.Presentation(adatkönyvtár + "üdvözöljük a PowerPointban.pptx") pr
 2. **Create an Auxiliary Presentation:**
    This is where you'll clone your slides.
 
-   ```python
+```python
 with slides.Presentation() as aux_presentation:
     ...
 ```
@@ -97,7 +97,7 @@ with slides.Presentation() as aux_presentation:
 3. **Dia méretének beállítása:**
    A kiegészítő prezentáció diaméretét igazítsa a forrásprezentációéhoz.
    
-   ```python
+```python
 dia = prezentáció.diák[0]
 aux_presentation.slide_size.set_size(
     prezentáció.dia_méret.típus,
@@ -108,7 +108,7 @@ aux_presentation.slide_size.set_size(
 4. **Clone and Modify Slides:**
    Clone a specific slide to the new presentation.
 
-   ```python
+```python
 # Clone the first slide from original to auxiliary presentation
 aux_presentation.slides.insert_clone(0, slide)
 

@@ -59,7 +59,7 @@
 1. **載入簡報**：
    首先載入包含 ActiveX 控制項的 PowerPoint 簡報。
 
-   ```python
+```python
 def change_textbox_and_image（）：
     使用 slides.Presentation(“YOUR_DOCUMENT_DIRECTORY/activex_master.pptm”) 作為簡報：
         投影片 = 簡報.投影片[0]
@@ -67,7 +67,7 @@ def change_textbox_and_image（）：
 2. **Access the TextBox Control**:
    Access the specific control you intend to modify.
 
-   ```python
+```python
         control = slide.controls[0]
         if control.name == "TextBox1" and control.properties is not None:
             new_text = "Changed text"
@@ -79,7 +79,7 @@ def change_textbox_and_image（）：
 3. **創建替代圖像**：
    ActiveX啟動時產生影像替換原有內容。
 
-   ```python
+```python
             import aspose.pydrawing as drawing
 
             # 建立具有指定尺寸的影像
@@ -103,7 +103,7 @@ def change_textbox_and_image（）：
 4. **Add the Image to Presentation**:
    Finally, add this image as a substitute for the ActiveX control.
 
-   ```python
+```python
                 # Add the created image to presentation images
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
@@ -115,7 +115,7 @@ def change_textbox_and_image（）：
 1. **載入簡報**：
    與以前一樣，首先載入 PowerPoint 文件。
 
-   ```python
+```python
 def change_button_caption_and_image（）：
     使用 slides.Presentation(“YOUR_DOCUMENT_DIRECTORY/activex_master.pptm”) 作為簡報：
         投影片 = 簡報.投影片[0]
@@ -123,7 +123,7 @@ def change_button_caption_and_image（）：
 2. **Access the Button Control**:
    Identify and modify the button control's caption.
 
-   ```python
+```python
         control = slide.controls[1]
         if control.name == "CommandButton1" and control.properties is not None:
             new_caption = "MessageBox"
@@ -133,7 +133,7 @@ def change_button_caption_and_image（）：
 3. **創建替代圖像**：
    產生用於視覺替換的圖像。
 
-   ```python
+```python
             # 為按鈕的尺寸建立點陣圖
             image = drawing.Bitmap(int(control.frame.width), int(control.frame.height))
             with drawing.Graphics.from_image(image) as graphics:
@@ -156,7 +156,7 @@ def change_button_caption_and_image（）：
 4. **Add the Image to Presentation**:
    Save the newly created image in your presentation.
 
-   ```python
+```python
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
 ### 功能：向下移動 ActiveX 控制項並儲存簡報
@@ -167,7 +167,7 @@ def change_button_caption_and_image（）：
 1. **載入簡報**：
    開啟您的 PowerPoint 文件進行編輯。
 
-   ```python
+```python
 def move_active_x_controls_and_save()：
     使用 slides.Presentation(“YOUR_DOCUMENT_DIRECTORY/activex_master.pptm”) 作為簡報：
         投影片 = 簡報.投影片[0]
@@ -175,7 +175,7 @@ def move_active_x_controls_and_save()：
 2. **Reposition Controls**:
    Iterate through controls to adjust their positions.
 
-   ```python
+```python
         for ctl in slide.controls:
             frame = ctl.frame
             # Move each control down by 100 points on the y-axis

@@ -110,7 +110,7 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 
 2. **Изменить логические свойства**
    - Измените настройки документа, например `setLinksUpToDate`.
-   ```java
+```java
 documentProperties.setLinksUpToDate(истина);
 ``` 
 

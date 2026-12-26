@@ -71,7 +71,7 @@ Per garantire che il contenuto si adatti a dimensioni specifiche senza alterarne
 2. **Carica la tua presentazione**:
    Specificare il percorso del documento e dei file di output.
    
-   ```python
+```python
 document_path = 'DIRECTORY_DEL_TUO_DOCUMENTO/benvenuto-in-powerpoint.pptx'
 output_path = 'TUA_DIRECTORY_DI_OUTPUT/layout_slide_size_scale_out.pptx'
 ```

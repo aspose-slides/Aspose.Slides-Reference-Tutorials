@@ -85,7 +85,7 @@ slides.Presentation(document_directory + "charts_with_external_workbook.pptx") m
 2. **Hozzáférés dia és diagramhoz**
    Navigálj a prezentációd szerkezetében a konkrét diagram azonosításához.
 
-    ```python
+```python
 dia = preslides[0]
 chart = slide.shapes[0] # Feltételezve, hogy az első alakzat egy diagram
 ```
@@ -93,7 +93,7 @@ chart = slide.shapes[0] # Feltételezve, hogy az első alakzat egy diagram
 3. **Retrieve Data Source Type**
    Check if the chart uses an external workbook as its data source and retrieve relevant details.
 
-    ```python
+```python
 source_type = chart.chart_data.data_source_type
 
 if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
@@ -104,7 +104,7 @@ if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
 4. **Változtatások mentése**
    A szükséges adatok beolvasása után mentse el a prezentációt.
 
-    ```python
+```python
 kimeneti_könyvtár = "A_KIMENETI_KÖNYVTÁRAD/"
 pres.save(kimeneti_könyvtár + "charts_data_source_type_property_added_out.pptx", slides.export.SaveFormat.PPTX)
 ```

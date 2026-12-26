@@ -110,6 +110,7 @@ Spara slutligen din presentation med det modifierade diagrammet till en ny fil.
 ```csharp
     // Spara den uppdaterade presentationen
     presentation.Save(dataDir + "/ChangeChartCategoryAxis_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

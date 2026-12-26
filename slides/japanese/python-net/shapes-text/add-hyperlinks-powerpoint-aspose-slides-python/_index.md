@@ -108,6 +108,7 @@ shape1.text_frame.paragraphs[0].portions[0].portion_format.font_height = 32
 ```python\presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
 ```
 交換する `YOUR_OUTPUT_DIRECTORY` ファイルを保存する実際のパスを入力します。
+```
 
 ## 実用的な応用
 ハイパーリンクを追加すると、さまざまな方法でプレゼンテーションを強化できます。

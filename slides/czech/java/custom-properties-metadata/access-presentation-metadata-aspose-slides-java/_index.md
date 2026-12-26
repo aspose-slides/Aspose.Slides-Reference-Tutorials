@@ -103,6 +103,7 @@ Tato funkce umožňuje načíst metadata z prezentací bez nutnosti hesla. Je to
    ```java
    // Otevření souboru prezentace se zadanými možnostmi načtení
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

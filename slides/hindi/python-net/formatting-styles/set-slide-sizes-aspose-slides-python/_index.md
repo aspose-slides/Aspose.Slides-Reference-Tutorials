@@ -71,7 +71,7 @@ license.set_license("path_to_your_license.lic")
 2. **अपना प्रेजेंटेशन लोड करें**:
    अपने दस्तावेज़ और आउटपुट फ़ाइलों का पथ निर्दिष्ट करें.
    
-   ```python
+```python
 दस्तावेज़_पथ = 'YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx'
 आउटपुट_पथ = 'YOUR_OUTPUT_DIRECTORY/लेआउट_स्लाइड_साइज़_स्केल_आउट.pptx'
 ```

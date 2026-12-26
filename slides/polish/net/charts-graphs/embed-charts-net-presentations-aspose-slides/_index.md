@@ -98,6 +98,7 @@ Przeanalizujmy kroki tworzenia wykresu i dodawania go do prezentacji.
 1. **Przegląd**:Po dodaniu wykresu zapisz prezentację do pliku.
    ```csharp
    pres.Save("YOUR_DOCUMENT_DIRECTORY\\Chart_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

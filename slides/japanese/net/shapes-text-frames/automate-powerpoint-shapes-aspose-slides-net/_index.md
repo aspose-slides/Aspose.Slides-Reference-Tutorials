@@ -125,6 +125,7 @@ dynamic shape = pres.Slides[0].Shapes[0];
 foreach (var adj in shape.Adjustments)
 {
     // 例: Console.WriteLine("\ ポイント {0} の型は \"{1}\"\ です
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

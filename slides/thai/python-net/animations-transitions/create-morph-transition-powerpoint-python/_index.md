@@ -81,6 +81,7 @@ presentation.slides[1].slide_show_transition.type = slides.slideshow.TransitionT
 ```python
     # บันทึกการนำเสนอไปที่ไดเร็กทอรีเอาท์พุตที่ระบุ
 presentation.save("YOUR_OUTPUT_DIRECTORY/transition_SupportOfMorphTransition_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

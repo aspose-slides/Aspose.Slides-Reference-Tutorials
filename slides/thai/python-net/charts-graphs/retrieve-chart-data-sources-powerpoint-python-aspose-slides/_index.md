@@ -75,7 +75,7 @@ presentation = slides.Presentation()
 1. **โหลดการนำเสนอของคุณ**
    โหลดไฟล์ PowerPoint ที่มีแผนภูมิที่คุณต้องการวิเคราะห์
 
-    ```python
+```python
 document_directory = "ไดเรกทอรีเอกสารของคุณ/"
 
 พร้อมสไลด์ Presentation(document_directory + "charts_with_external_workbook.pptx") เป็นการนำเสนอ:
@@ -85,7 +85,7 @@ document_directory = "ไดเรกทอรีเอกสารของค�
 2. **การเข้าถึงสไลด์และแผนภูมิ**
    นำทางผ่านโครงสร้างการนำเสนอของคุณเพื่อระบุแผนภูมิที่เฉพาะเจาะจง
 
-    ```python
+```python
 สไลด์ = สไลด์ pres[0]
 chart = slide.shapes[0] # สมมติว่ารูปร่างแรกเป็นแผนภูมิ
 ```
@@ -93,7 +93,7 @@ chart = slide.shapes[0] # สมมติว่ารูปร่างแรก
 3. **Retrieve Data Source Type**
    Check if the chart uses an external workbook as its data source and retrieve relevant details.
 
-    ```python
+```python
 source_type = chart.chart_data.data_source_type
 
 if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
@@ -104,7 +104,7 @@ if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
 4. **บันทึกการเปลี่ยนแปลงของคุณ**
    หลังจากดึงข้อมูลที่จำเป็นแล้ว ให้บันทึกการนำเสนอของคุณ
 
-    ```python
+```python
 output_directory = "ไดเรกทอรีเอาต์พุตของคุณ/"
 pres.save(ไดเรกทอรีเอาต์พุต + "แผนภูมิ_ข้อมูล_แหล่งที่มา_ประเภท_คุณสมบัติ_เพิ่ม_ออก.pptx", สไลด์.ส่งออก.SaveFormat.PPTX)
 ```

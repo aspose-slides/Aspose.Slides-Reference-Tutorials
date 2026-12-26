@@ -82,6 +82,7 @@ Tính năng này cho phép bạn điều chỉnh độ mờ của hiệu ứng �
 Tải tệp PowerPoint của bạn bằng Aspose.Slides cho .NET.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

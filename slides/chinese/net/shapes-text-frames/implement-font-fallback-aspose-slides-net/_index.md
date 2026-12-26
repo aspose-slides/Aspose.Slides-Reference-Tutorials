@@ -114,6 +114,7 @@ uint endUnicodeIndexEmoji = 0x1F64F;   // 表情符号范围结束
 ##### 步骤 2：创建后备规则
 ```csharp
 string[] fontNamesEmoji = { "Segoe UI Emoji, Segoe UI Symbol\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

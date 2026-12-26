@@ -114,6 +114,7 @@ Definisce l'intervallo Unicode per gli emoji.
 ##### Passaggio 2: creare una regola di fallback
 ```csharp
 string[] fontNamesEmoji = { "Segoe UI Emoji, Segoe UI Symbol\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

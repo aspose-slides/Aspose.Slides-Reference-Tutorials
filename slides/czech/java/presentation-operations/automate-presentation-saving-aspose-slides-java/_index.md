@@ -119,6 +119,7 @@ Presentation presentation = new Presentation();
 try {
     // Uložit prezentaci do zadaného adresáře v požadovaném formátu
     presentation.save(YOUR_OUTPUT_DIRECTORY + "/Saved_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

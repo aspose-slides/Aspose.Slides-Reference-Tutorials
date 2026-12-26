@@ -96,6 +96,7 @@ Après les modifications, enregistrez la présentation sur le disque :
 ```java
 // Enregistrer la présentation sur le disque
 pres.save(outputDir + "/Result.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

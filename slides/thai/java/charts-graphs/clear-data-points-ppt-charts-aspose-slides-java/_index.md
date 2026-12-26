@@ -144,7 +144,7 @@ Aspose.Slides for Java เป็น API ครบวงจรที่ช่ว�
 ### การดำเนินการแบบขั้นตอน
 
 1. **โหลดงานนำเสนอ** – สร้างอินสแตนซ์ `Presentation` ชี้ไปยังไฟล์ต้นทางของคุณ  
-   ```xml
+```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -154,12 +154,12 @@ Aspose.Slides for Java เป็น API ครบวงจรที่ช่ว�
 ```
 
 2. **เข้าถึงสไลด์และแผนภูมิ** – ดึงสไลด์ (โดยทั่วไปที่ตำแหน่ง index 0) แล้วแคสต์รูปร่างแรกเป็น `IChart`  
-   ```gradle
+```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
 3. **วนลูปผ่านซีรีส์เป้าหมาย** – เลือกซีรีส์ที่ต้องการลบ (เช่น `chart.getChartData().getSeries().get_Item(0)`) แล้ววนลูปจุดข้อมูลของมัน เพื่อตั้งค่าเซลล์ X และ Y ให้เป็น `null`  
-   ```java
+```java
 import com.aspose.slides.*;
 
 public class ChartManipulation {

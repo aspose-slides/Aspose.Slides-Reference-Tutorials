@@ -60,7 +60,7 @@ import aspose.slides as slides
 ##### ขั้นตอนการดำเนินการ
 1. **นำเข้า Aspose.Slides**: ตรวจสอบให้แน่ใจว่าห้องสมุดถูกนำเข้า
 2. **การกำหนดฟังก์ชัน**-
-   ```python
+```python
 def get_ole_object_frame_count (คอลเลกชันสไลด์):
     จำนวนเฟรม ole, จำนวนเฟรม ole ที่ว่างเปล่า = 0, 0
     
@@ -92,7 +92,7 @@ Streamline your presentation by deleting all embedded binaries upon loading the 
 ##### Implementation Steps
 1. **Set Load Options**:
    Configure load options to delete binaries automatically.
-   ```python
+```python
 def delete_embedded_binary_objects():
     load_options = slides.LoadOptions()
     load_options.delete_embedded_binary_objects = True

@@ -103,6 +103,7 @@ Ta funkcja umożliwia pobieranie metadanych z prezentacji bez konieczności poda
    ```java
    // Otwieranie pliku prezentacji z określonymi opcjami ładowania
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

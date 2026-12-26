@@ -79,6 +79,7 @@ Xác định ai là người thêm bình luận và bình luận đó sẽ xuấ
 ```python
 # Thêm bình luận tác giả
 author = presentation.comment_authors.add_author("Jawad\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

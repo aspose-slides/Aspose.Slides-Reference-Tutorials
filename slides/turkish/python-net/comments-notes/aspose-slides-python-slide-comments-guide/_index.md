@@ -79,6 +79,7 @@ Yorumu kimin ekleyeceğini ve slaytta nerede görüneceğini tanımlayın:
 ```python
 # Yorum yazarı ekle
 author = presentation.comment_authors.add_author("Jawad\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

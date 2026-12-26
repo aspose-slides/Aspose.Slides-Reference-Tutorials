@@ -107,6 +107,7 @@ import com.aspose.slides.*;
 // Definieren und Hinzufügen einer Standard-OLE-Typbibliotheksreferenz
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

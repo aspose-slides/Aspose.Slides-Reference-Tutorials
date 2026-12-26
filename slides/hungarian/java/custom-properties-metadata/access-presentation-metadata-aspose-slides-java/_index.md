@@ -103,6 +103,7 @@ Ez a funkció lehetővé teszi a metaadatok jelszó nélküli lekérését a pre
    ```java
    // Bemutatófájl megnyitása megadott betöltési beállításokkal
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -128,6 +128,7 @@ Ta funkcja przeprowadzi Cię przez proces tworzenia pustego slajdu i dołączeni
    Upewnij się, że zmiany zostały zapisane:
    ```csharp
    pres.Save(dataDir + "/ModifiedPresentation.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

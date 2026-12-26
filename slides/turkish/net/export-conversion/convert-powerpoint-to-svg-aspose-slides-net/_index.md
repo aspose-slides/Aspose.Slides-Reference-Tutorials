@@ -98,6 +98,7 @@ Slayt içeriğini bir SVG dosyasına yazmak için bir dosya akışı oluşturun:
 
 ```csharp
 using (FileStream svgStream = new FileStream(dataDir + "/pptxFileName.svg\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

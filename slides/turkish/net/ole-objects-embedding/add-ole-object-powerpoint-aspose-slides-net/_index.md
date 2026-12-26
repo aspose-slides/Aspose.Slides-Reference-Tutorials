@@ -115,6 +115,7 @@ Aspose.Slides for .NET kullanarak değiştirilmiş sununuzu istediğiniz formatt
 ```csharp
 string outputDir = \@"YOUR_OUTPUT_DIRECTORY";
 pres.Save(outputDir + "SetFileTypeForAnEmbeddingObject.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -111,6 +111,7 @@ Nakonec uložte prezentaci s použitím zadaných možností:
 try {
     // Uložte prezentaci ve formátu TIFF s přizpůsobenými možnostmi
     pres.save(dir + "TestNotes_out.tiff\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

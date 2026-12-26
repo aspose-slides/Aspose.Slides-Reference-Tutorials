@@ -103,6 +103,7 @@ Den här funktionen låter dig hämta metadata från presentationer utan att beh
    ```java
    // Öppna presentationsfilen med angivna laddningsalternativ
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -98,6 +98,7 @@ using Aspose.Slides;
 1. **Επισκόπηση**Αποθήκευση της παρουσίασης σε αρχείο μετά την προσθήκη του γραφήματος.
    ```csharp
    pres.Save("YOUR_DOCUMENT_DIRECTORY\\Chart_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -98,6 +98,7 @@ using Aspose.Slides;
 1. **개요**: 차트를 추가한 후 프레젠테이션을 파일로 저장합니다.
    ```csharp
    pres.Save("YOUR_DOCUMENT_DIRECTORY\\Chart_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

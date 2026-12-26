@@ -126,6 +126,7 @@ pres.Slides.AddFromPdf(pdfFileName);
 ```
 
 **이것이 중요한 이유:** 저장 중 `SaveFormat.Pptx` 출력물이 PowerPoint 응용 프로그램과 호환되는지 확인하세요.
+```
 
 ### 문제 해결 팁
 

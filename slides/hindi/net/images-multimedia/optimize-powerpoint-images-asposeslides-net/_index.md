@@ -82,6 +82,7 @@ license.SetLicense("Aspose.Slides.lic");
 - अपनी PowerPoint फ़ाइल को Aspose.Slides में लोड करके शुरू करें `Presentation` वस्तु।
 ```csharp
 string presentationName = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

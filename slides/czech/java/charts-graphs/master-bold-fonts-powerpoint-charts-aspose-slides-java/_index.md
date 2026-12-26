@@ -128,6 +128,7 @@ Nakonec uložte prezentaci s použitými změnami.
 #### Krok 5: Uložení prezentace
 ```java
 pres.save("YOUR_OUTPUT_DIRECTORY/output.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

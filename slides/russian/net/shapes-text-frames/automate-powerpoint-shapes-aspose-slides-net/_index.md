@@ -125,6 +125,7 @@ dynamic shape = pres.Slides[0].Shapes[0];
 foreach (var adj in shape.Adjustments)
 {
     // Пример: Console.WriteLine("\ Тип для точки {0} — \"{1}\"\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

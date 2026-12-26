@@ -96,6 +96,7 @@ ISlide slide = pres.getSlides().get_Item(1);
 ```java
 // プレゼンテーションをディスクに保存する
 pres.save(outputDir + "/Result.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

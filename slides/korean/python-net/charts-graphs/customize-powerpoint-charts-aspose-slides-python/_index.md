@@ -68,7 +68,7 @@ class PresentationExample:
    
    프레젠테이션 슬라이드에 지정된 위치와 크기에 차트를 추가합니다.
    
-   ```python
+```python
 클래스 PresentationExample(PresentationExample):
     def add_chart(자기 자신):
         slides.Presentation()을 pres로 사용:
@@ -81,7 +81,7 @@ class PresentationExample:
    
    Adjust the font size of the legend to improve legibility.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def customize_legend(self):
         with slides.Presentation() as pres:
@@ -97,7 +97,7 @@ class PresentationExample(PresentationExample):
    
    변경 사항을 저장하여 수정 사항이 적용되도록 하세요.
    
-   ```python
+```python
 클래스 PresentationExample(PresentationExample):
     def save_presentation(자기 자신, 파일 경로):
         slides.Presentation()을 pres로 사용:
@@ -120,7 +120,7 @@ Customizing the vertical axis range allows you to better control how data is dis
    
    Similar to setting up for legend customization, start by adding your chart.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def add_chart(self):
         with slides.Presentation() as pres:
@@ -133,7 +133,7 @@ class PresentationExample(PresentationExample):
    
    수직 축에 대한 사용자 정의 최소값과 최대값을 설정합니다.
    
-   ```python
+```python
 클래스 PresentationExample(PresentationExample):
     def customize_axis(자기 자신):
         slides.Presentation()을 pres로 사용:
@@ -153,7 +153,7 @@ class PresentationExample(PresentationExample):
    
    Ensure your changes are stored.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def save_presentation(self, file_path):
         with slides.Presentation() as pres:

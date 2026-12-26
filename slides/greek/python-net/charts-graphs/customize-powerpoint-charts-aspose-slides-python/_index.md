@@ -68,7 +68,7 @@ class PresentationExample:
    
    Προσθέστε ένα γράφημα στη διαφάνεια της παρουσίασής σας σε μια συγκεκριμένη θέση και διάσταση.
    
-   ```python
+```python
 Παράδειγμα Παρουσίασης κλάσης (Παράδειγμα Παρουσίασης):
     def add_chart(self):
         με διαφάνειες.Presentation() ως pres:
@@ -81,7 +81,7 @@ class PresentationExample:
    
    Adjust the font size of the legend to improve legibility.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def customize_legend(self):
         with slides.Presentation() as pres:
@@ -97,7 +97,7 @@ class PresentationExample(PresentationExample):
    
    Αποθηκεύστε τις αλλαγές για να βεβαιωθείτε ότι θα εφαρμοστούν.
    
-   ```python
+```python
 Παράδειγμα Παρουσίασης κλάσης (Παράδειγμα Παρουσίασης):
     def save_presentation(self, διαδρομή_αρχείου):
         με διαφάνειες.Presentation() ως pres:
@@ -120,7 +120,7 @@ Customizing the vertical axis range allows you to better control how data is dis
    
    Similar to setting up for legend customization, start by adding your chart.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def add_chart(self):
         with slides.Presentation() as pres:
@@ -133,7 +133,7 @@ class PresentationExample(PresentationExample):
    
    Ορίστε προσαρμοσμένες ελάχιστες και μέγιστες τιμές για τον κατακόρυφο άξονα.
    
-   ```python
+```python
 Παράδειγμα Παρουσίασης κλάσης (Παράδειγμα Παρουσίασης):
     def customize_axis(self):
         με διαφάνειες.Presentation() ως pres:
@@ -153,7 +153,7 @@ class PresentationExample(PresentationExample):
    
    Ensure your changes are stored.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def save_presentation(self, file_path):
         with slides.Presentation() as pres:

@@ -53,7 +53,7 @@ setup_aspose()
 要解锁全部功能，请按照以下步骤操作：
 1. **下载临时许可证**： 访问 [Aspose 的临时许可证页面](https://purchase。aspose.com/temporary-license/).
 2. **应用许可证**：
-   ```python
+```python
 从 aspose.slides 导入许可证
 
 def apply_license（）：

@@ -89,13 +89,13 @@ chart.ValidateChartLayout();
 데이터 표현에 있어 축 값을 이해하는 것은 매우 중요합니다. 축 값을 가져오는 방법은 다음과 같습니다.
 1. **세로 축 값 가져오기:**
    수직축에서 최대값과 최소값을 검색합니다.
-   ```csharp
+```csharp
 더블 최대값 = 차트.축.수직축.실제최대값;
 이중 최소값 = 차트.축.수직축.실제 최소값;
 ```
 2. **Get Horizontal Axis Scales:**
    Obtain major and minor unit scales for horizontal axis adjustment.
-   ```csharp
+```csharp
 double majorUnit = chart.Axes.HorizontalAxis.ActualMajorUnit;
 double minorUnit = chart.Axes.HorizontalAxis.ActualMinorUnit;
 ```

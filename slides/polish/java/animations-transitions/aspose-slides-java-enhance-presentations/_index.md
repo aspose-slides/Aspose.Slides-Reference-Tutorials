@@ -134,7 +134,7 @@ Zalecany jest Java Development Kit (JDK) 16 lub nowszy, ponieważ przykłady uż
 1. **Zainstaluj bibliotekę** – użyj Maven lub Gradle, albo pobierz ją bezpośrednio z [wydania Aspose.Slides for Java](https://releases.aspose.com/slides/java/).  
 2. **Pozyskanie licencji** – rozpocznij od darmowej wersji próbnej z [Temporary License](https://purchase.aspose.com/temporary-license/) i przejdź na pełną licencję pod [Purchase Aspose.Slides](https://purchase.aspose.com/buy) dla środowisk produkcyjnych.  
 3. **Podstawowa inicjalizacja** – utwórz nowy obiekt `Presentation` i wczytaj lub utwórz slajdy w razie potrzeby.  
-   ```java
+```java
 import com.aspose.slides.*;
 
 Presentation pres = new Presentation();

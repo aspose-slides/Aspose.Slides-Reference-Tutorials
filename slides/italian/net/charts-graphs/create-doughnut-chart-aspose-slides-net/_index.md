@@ -191,6 +191,7 @@ categoryIndex++;
 Infine, salva la presentazione in una directory specificata:
 ```csharp
 pres.Save(dataDir + "chart.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

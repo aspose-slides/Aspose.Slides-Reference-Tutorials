@@ -120,6 +120,7 @@ Finally, save your presentation with the newly added shape.
 
 ```csharp
 pres.Save(dataDir + "/LineShape1_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

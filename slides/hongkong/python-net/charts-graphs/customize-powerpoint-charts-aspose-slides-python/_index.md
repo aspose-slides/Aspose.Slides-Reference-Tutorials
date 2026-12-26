@@ -68,7 +68,7 @@ class PresentationExample:
    
    在簡報投影片的指定位置和尺寸處新增圖表。
    
-   ```python
+```python
 類別PresentationExample（PresentationExample）：
     def add_chart（自身）：
         使用 slides.Presentation() 作為示範：
@@ -81,7 +81,7 @@ class PresentationExample:
    
    Adjust the font size of the legend to improve legibility.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def customize_legend(self):
         with slides.Presentation() as pres:
@@ -97,7 +97,7 @@ class PresentationExample(PresentationExample):
    
    儲存變更以確保您的修改已套用。
    
-   ```python
+```python
 類別PresentationExample（PresentationExample）：
     def save_presentation（self，file_path）：
         使用 slides.Presentation() 作為示範：
@@ -120,7 +120,7 @@ Customizing the vertical axis range allows you to better control how data is dis
    
    Similar to setting up for legend customization, start by adding your chart.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def add_chart(self):
         with slides.Presentation() as pres:
@@ -133,7 +133,7 @@ class PresentationExample(PresentationExample):
    
    為垂直軸設定自訂最小值和最大值。
    
-   ```python
+```python
 類別PresentationExample（PresentationExample）：
     def customize_axis（自身）：
         使用 slides.Presentation() 作為示範：
@@ -153,7 +153,7 @@ class PresentationExample(PresentationExample):
    
    Ensure your changes are stored.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def save_presentation(self, file_path):
         with slides.Presentation() as pres:

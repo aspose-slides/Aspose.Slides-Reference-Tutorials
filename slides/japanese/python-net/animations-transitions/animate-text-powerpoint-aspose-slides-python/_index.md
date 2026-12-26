@@ -136,6 +136,7 @@ effect.delay_between_text_parts = -1.5  # 遅延（秒）（負の値は即時�
 ```python
     # アニメーション付きのプレゼンテーションを保存する
 presentation.save("YOUR_OUTPUT_DIRECTORY/AnimateTextEffect_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

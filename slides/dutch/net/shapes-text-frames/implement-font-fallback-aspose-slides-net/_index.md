@@ -114,6 +114,7 @@ Hiermee wordt het Unicode-bereik voor emoji's gedefinieerd.
 ##### Stap 2: Een fallbackregel maken
 ```csharp
 string[] fontNamesEmoji = { "Segoe UI Emoji, Segoe UI Symbol\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

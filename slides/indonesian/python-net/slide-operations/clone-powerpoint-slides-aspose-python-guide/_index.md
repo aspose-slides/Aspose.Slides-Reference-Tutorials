@@ -99,7 +99,7 @@ Fitur ini memungkinkan Anda menduplikasi slide dari satu file PowerPoint dan men
    
    Gunakan `insert_clone` metode untuk menduplikasi slide tertentu dari presentasi sumber ke posisi yang diinginkan di tujuan:
    
-   ```python
+```python
 def insert_cloned_slide(tujuan, sumber, indeks):
     slide_collection = tujuan.slide
     # Masukkan slide kedua dari sumber di indeks 1 tujuan

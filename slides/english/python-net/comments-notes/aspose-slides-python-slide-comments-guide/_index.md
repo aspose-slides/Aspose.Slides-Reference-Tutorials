@@ -84,6 +84,7 @@ Define who is adding the comment and where it will appear on the slide:
 ```python
 # Add a comment author
 author = presentation.comment_authors.add_author("Jawad\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

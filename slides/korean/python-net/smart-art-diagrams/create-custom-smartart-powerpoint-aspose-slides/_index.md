@@ -109,6 +109,7 @@ smart.nodes[0].organization_chart_layout = slides.smartart.OrganizationChartLayo
 
 ```python
 # SmartArt\presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_organization_chart_layout_out.pptx\를 사용하여 프레젠테이션을 저장합니다.
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

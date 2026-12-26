@@ -104,6 +104,7 @@ Son olarak sununuzu TIFF dosyası olarak kaydedin:
 ```python
         # Çıktı dizinini ve dosya adını belirtin
         pres.save("YOUR_OUTPUT_DIRECTORY/convert_to_tiff_custom_size_out.tiff\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

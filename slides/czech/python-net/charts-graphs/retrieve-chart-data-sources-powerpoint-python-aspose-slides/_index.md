@@ -85,7 +85,7 @@ s slides.Presentation(adresář_dokumentů + "charts_with_external_workbook.ppt
 2. **Přístup k snímku a grafu**
    Projděte si strukturu prezentace a identifikujte konkrétní graf.
 
-    ```python
+```python
 snímek = předvolba.snímky[0]
 chart = slide.shapes[0] # Za předpokladu, že první tvar je graf
 ```
@@ -93,7 +93,7 @@ chart = slide.shapes[0] # Za předpokladu, že první tvar je graf
 3. **Retrieve Data Source Type**
    Check if the chart uses an external workbook as its data source and retrieve relevant details.
 
-    ```python
+```python
 source_type = chart.chart_data.data_source_type
 
 if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
@@ -104,7 +104,7 @@ if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
 4. **Uložte změny**
    Po načtení potřebných dat uložte prezentaci.
 
-    ```python
+```python
 výstupní_adresář = "VÁŠ_VÝSTUPNÍ_ADRESÁŘ/"
 pres.save(výstupní_adresář + "charts_data_source_type_property_added_out.pptx", slides.export.SaveFormat.PPTX)
 ```

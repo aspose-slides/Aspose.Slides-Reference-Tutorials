@@ -110,6 +110,7 @@ using (Presentation presentation = new Presentation(dataDir + "/ExistingChart.pp
 ```csharp
     // 업데이트된 프레젠테이션을 저장합니다
     presentation.Save(dataDir + "/ChangeChartCategoryAxis_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

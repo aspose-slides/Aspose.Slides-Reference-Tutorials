@@ -107,6 +107,7 @@ import com.aspose.slides.*;
 // Xác định và thêm tham chiếu thư viện kiểu OLE chuẩn
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

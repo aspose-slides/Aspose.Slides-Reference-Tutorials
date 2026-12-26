@@ -128,6 +128,7 @@ Bu özellik, boş bir slayt oluşturmanız ve bunu sununuza eklemeniz konusunda 
    Değişikliklerinizin kaydedildiğinden emin olun:
    ```csharp
    pres.Save(dataDir + "/ModifiedPresentation.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

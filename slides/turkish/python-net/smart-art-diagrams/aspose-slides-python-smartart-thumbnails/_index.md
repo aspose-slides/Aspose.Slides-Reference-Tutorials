@@ -102,6 +102,7 @@ Son olarak bu küçük resmi JPEG formatında istediğiniz yere kaydedin:
 
 ```python
 image.save("YOUR_OUTPUT_DIRECTORY/shapes_create_smartart_thumbnail_out.jpeg\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

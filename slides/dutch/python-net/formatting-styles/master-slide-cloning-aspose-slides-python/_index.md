@@ -77,7 +77,7 @@ Met deze functie kunt u de dia-afmetingen van een gekloonde presentatie afstemme
 1. **Bronpresentatie laden:**
    Laad uw originele presentatiebestand om toegang te krijgen tot de eigenschappen en inhoud.
    
-   ```python
+```python
 data_dir = "UW_DOCUMENTENMAP/"
 out_dir = "UW_UITVOERMAP/"
 
@@ -89,7 +89,7 @@ met slides.Presentation(data_dir + "welcome-to-powerpoint.pptx") als presentatie
 2. **Create an Auxiliary Presentation:**
    This is where you'll clone your slides.
 
-   ```python
+```python
 with slides.Presentation() as aux_presentation:
     ...
 ```
@@ -97,7 +97,7 @@ with slides.Presentation() as aux_presentation:
 3. **Diagrootte instellen:**
    Zorg ervoor dat de diagrootte van de hulppresentatie overeenkomt met die van de bron.
    
-   ```python
+```python
 dia = presentatie.slides[0]
 hulp_presentatie.slide_grootte.set_grootte(
     presentatie.slide_size.type,
@@ -108,7 +108,7 @@ hulp_presentatie.slide_grootte.set_grootte(
 4. **Clone and Modify Slides:**
    Clone a specific slide to the new presentation.
 
-   ```python
+```python
 # Clone the first slide from original to auxiliary presentation
 aux_presentation.slides.insert_clone(0, slide)
 

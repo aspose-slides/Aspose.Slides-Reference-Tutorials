@@ -89,6 +89,7 @@ Cuối cùng, lưu bài thuyết trình của bạn vào vị trí mong muốn:
 # Lưu bản trình bày vào thư mục đầu ra được chỉ định.
 pres.save(
     "YOUR_OUTPUT_DIRECTORY/charts_font_properties_for_chart_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -77,7 +77,7 @@ Esta función le permite hacer coincidir las dimensiones de la diapositiva de un
 1. **Cargar la presentación fuente:**
    Cargue su archivo de presentación original para acceder a sus propiedades y contenido.
    
-   ```python
+```python
 data_dir = "SU_DIRECTORIO_DE_DOCUMENTOS/"
 out_dir = "SU_DIRECTORIO_DE_SALIDA/"
 
@@ -89,7 +89,7 @@ con slides.Presentation(data_dir + "welcome-to-powerpoint.pptx") como presentaci
 2. **Create an Auxiliary Presentation:**
    This is where you'll clone your slides.
 
-   ```python
+```python
 with slides.Presentation() as aux_presentation:
     ...
 ```
@@ -97,7 +97,7 @@ with slides.Presentation() as aux_presentation:
 3. **Establecer tamaño de diapositiva:**
    Haga coincidir el tamaño de la diapositiva de la presentación auxiliar con el de la fuente.
    
-   ```python
+```python
 diapositiva = presentación.diapositivas[0]
 aux_presentation.slide_size.set_size(
     presentación.tamaño_de_diapositiva.tipo,
@@ -108,7 +108,7 @@ aux_presentation.slide_size.set_size(
 4. **Clone and Modify Slides:**
    Clone a specific slide to the new presentation.
 
-   ```python
+```python
 # Clone the first slide from original to auxiliary presentation
 aux_presentation.slides.insert_clone(0, slide)
 

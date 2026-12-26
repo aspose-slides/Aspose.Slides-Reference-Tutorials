@@ -56,7 +56,7 @@ Po instalaci knihovny můžete získat dočasnou licenci pro používání všec
 - Návštěva [Stránka s dočasnou licencí od Aspose](https://purchase.aspose.com/temporary-license/).
 - Vyplňte formulář žádosti a obdržíte soubor s licencí.
 - Použijte licenci ve svém skriptu takto:
-  ```python
+```python
 importovat aspose.slides jako snímky
 
 # Načíst licenci

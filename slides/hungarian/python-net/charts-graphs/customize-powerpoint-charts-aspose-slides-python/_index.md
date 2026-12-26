@@ -68,7 +68,7 @@ Ez a funkció javítja az olvashatóságot azáltal, hogy lehetővé teszi a dia
    
    Diagram hozzáadása a bemutató diájához a megadott helyen és méretben.
    
-   ```python
+```python
 class BemutatóPélda(BemutatóPélda):
     def hozzáadás_diagram(self):
         slides.Presentation() függvénnyel, mint presentáció:
@@ -81,7 +81,7 @@ class BemutatóPélda(BemutatóPélda):
    
    Adjust the font size of the legend to improve legibility.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def customize_legend(self):
         with slides.Presentation() as pres:
@@ -97,7 +97,7 @@ class PresentationExample(PresentationExample):
    
    Mentsd el a módosításokat, hogy biztosan érvénybe lépjenek a módosítások.
    
-   ```python
+```python
 class BemutatóPélda(BemutatóPélda):
     def save_presentation(self, file_path):
         slides.Presentation() függvénnyel, mint presentáció:
@@ -120,7 +120,7 @@ Customizing the vertical axis range allows you to better control how data is dis
    
    Similar to setting up for legend customization, start by adding your chart.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def add_chart(self):
         with slides.Presentation() as pres:
@@ -133,7 +133,7 @@ class PresentationExample(PresentationExample):
    
    Állítson be egyéni minimum és maximum értékeket a függőleges tengelyhez.
    
-   ```python
+```python
 class BemutatóPélda(BemutatóPélda):
     def customize_axis(self):
         slides.Presentation() függvénnyel, mint presentáció:
@@ -153,7 +153,7 @@ class BemutatóPélda(BemutatóPélda):
    
    Ensure your changes are stored.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def save_presentation(self, file_path):
         with slides.Presentation() as pres:

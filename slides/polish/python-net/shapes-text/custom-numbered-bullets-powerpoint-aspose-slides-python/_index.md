@@ -110,6 +110,7 @@ Na koniec zapisz skonfigurowaną prezentację:
 
 ```python
 # Zapisz prezentację\presentation.save("TWOJ_KATALOG_WYJŚCIOWY/text_set_custom_bullets_number_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

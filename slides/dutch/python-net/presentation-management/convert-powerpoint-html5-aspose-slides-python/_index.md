@@ -53,7 +53,7 @@ setup_aspose()
 Om alle functies te ontgrendelen, volgt u deze stappen:
 1. **Download een tijdelijke licentie**Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
 2. **De licentie toepassen**:
-   ```python
+```python
 van aspose.slides import Licentie
 
 def apply_license():

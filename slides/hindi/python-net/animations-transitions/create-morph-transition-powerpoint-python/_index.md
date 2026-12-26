@@ -81,6 +81,7 @@ presentation.slides[1].slide_show_transition.type = slides.slideshow.TransitionT
 ```python
     # प्रस्तुति को निर्दिष्ट आउटपुट निर्देशिका में सहेजें.
 presentation.save("YOUR_OUTPUT_DIRECTORY/transition_SupportOfMorphTransition_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

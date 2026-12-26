@@ -56,7 +56,7 @@ pip install aspose.slides
 - يزور [صفحة الترخيص المؤقت لـ Aspose](https://purchase.aspose.com/temporary-license/).
 - قم بملء نموذج الطلب واحصل على ملف الترخيص الخاص بك.
 - قم بتطبيق الترخيص في البرنامج النصي الخاص بك على النحو التالي:
-  ```python
+```python
 استيراد aspose.slides كشرائح
 
 # تحميل الترخيص

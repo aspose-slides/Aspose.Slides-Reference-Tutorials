@@ -98,6 +98,7 @@ Cree un flujo de archivos para escribir el contenido de la diapositiva en un arc
 
 ```csharp
 using (FileStream svgStream = new FileStream(dataDir + "/pptxFileName.svg\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

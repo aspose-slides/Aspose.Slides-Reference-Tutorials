@@ -60,7 +60,7 @@ Conte quadros OLE para avaliar a composição do conteúdo e se preparar para mo
 ##### Etapas de implementação
 1. **Importar Aspose.Slides**: Certifique-se de que a biblioteca foi importada.
 2. **Defina a função**:
-   ```python
+```python
 def get_ole_object_frame_count(coleção_de_slides):
     contagem_de_quadros_ole, contagem_de_quadros_ole_vazios = 0, 0
     
@@ -92,7 +92,7 @@ Streamline your presentation by deleting all embedded binaries upon loading the 
 ##### Implementation Steps
 1. **Set Load Options**:
    Configure load options to delete binaries automatically.
-   ```python
+```python
 def delete_embedded_binary_objects():
     load_options = slides.LoadOptions()
     load_options.delete_embedded_binary_objects = True

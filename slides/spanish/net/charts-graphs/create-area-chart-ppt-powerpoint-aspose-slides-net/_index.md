@@ -89,13 +89,13 @@ Este paso garantiza que todos los componentes estén alineados y mostrados corre
 Comprender los valores de los ejes es crucial para la representación de datos. Aquí te explicamos cómo recuperarlos:
 1. **Obtener valores del eje vertical:**
    Recupere valores máximos y mínimos del eje vertical.
-   ```csharp
+```csharp
 doble maxValue = gráfico.Ejes.EjeVertical.ActualMaxValue;
 doble minValue = gráfico.Ejes.EjeVertical.ActualMinValue;
 ```
 2. **Get Horizontal Axis Scales:**
    Obtain major and minor unit scales for horizontal axis adjustment.
-   ```csharp
+```csharp
 double majorUnit = chart.Axes.HorizontalAxis.ActualMajorUnit;
 double minorUnit = chart.Axes.HorizontalAxis.ActualMinorUnit;
 ```

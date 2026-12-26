@@ -82,6 +82,7 @@ license.SetLicense("Aspose.Slides.lic");
 - まずPowerPointファイルをAspose.Slidesに読み込みます。 `Presentation` 物体。
 ```csharp
 string presentationName = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

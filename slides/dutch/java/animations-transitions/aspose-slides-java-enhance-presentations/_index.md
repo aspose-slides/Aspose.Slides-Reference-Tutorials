@@ -134,7 +134,7 @@ Een Java Development Kit (JDK) 16 of nieuwer wordt aanbevolen omdat de voorbee
 1. **Installeer de bibliotheek** – gebruik Maven of Gradle, of download direct van [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/).  
 2. **Licentie‑acquisitie** – begin met een gratis proefversie via [Temporary License](https://purchase.aspose.com/temporary-license/) en upgrade naar een volledige licentie op [Purchase Aspose.Slides](https://purchase.aspose.com/buy) voor productie‑workloads.  
 3. **Basisinitialisatie** – maak een nieuw `Presentation`‑object aan en laad of maak dia’s naar behoefte.  
-   ```java
+```java
 import com.aspose.slides.*;
 
 Presentation pres = new Presentation();

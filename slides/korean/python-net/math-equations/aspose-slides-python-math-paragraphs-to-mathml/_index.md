@@ -137,6 +137,7 @@ math_paragraph.add(
 ```python
 # 출력을 MathML 파일에 씁니다.
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

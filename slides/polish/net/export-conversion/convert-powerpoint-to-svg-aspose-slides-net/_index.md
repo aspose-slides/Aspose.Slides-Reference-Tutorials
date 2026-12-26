@@ -98,6 +98,7 @@ Utwórz strumień pliku, aby zapisać zawartość slajdu w pliku SVG:
 
 ```csharp
 using (FileStream svgStream = new FileStream(dataDir + "/pptxFileName.svg\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

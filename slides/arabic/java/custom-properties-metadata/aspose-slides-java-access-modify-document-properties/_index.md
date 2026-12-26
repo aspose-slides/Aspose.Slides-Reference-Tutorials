@@ -110,7 +110,7 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 
 2. **تعديل الخصائص المنطقية**
    - تغيير إعدادات المستند مثل `setLinksUpToDate`.
-   ```java
+```java
 documentProperties.setLinksUpToDate(صحيح)؛
 ``` 
 

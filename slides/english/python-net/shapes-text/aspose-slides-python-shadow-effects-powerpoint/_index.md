@@ -113,6 +113,7 @@ shadow.shadow_color.preset_color = slides.PresetColor.BLACK
 Save your presentation to a file in the specified output directory:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/text_ShadowEffects_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -137,6 +137,7 @@ math_paragraph.add(
 ```python
 # 將輸出寫入 MathML 文件
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

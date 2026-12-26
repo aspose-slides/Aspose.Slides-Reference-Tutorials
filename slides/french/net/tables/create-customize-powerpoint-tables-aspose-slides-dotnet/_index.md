@@ -126,6 +126,7 @@ Enfin, enregistrez votre présentation dans un fichier sur disque. Cette étape 
 ```csharp
 // Enregistrez la présentation avec le nom de fichier et le format spécifiés.
 pres.Save("StandardTables_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -114,6 +114,7 @@ Dies definiert den Unicode-Bereich für Emojis.
 ##### Schritt 2: Fallback-Regel erstellen
 ```csharp
 string[] fontNamesEmoji = { "Segoe UI Emoji, Segoe UI Symbol\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

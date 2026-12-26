@@ -116,6 +116,7 @@ def main():
         
         # プレゼンテーションを保存する
         pres.save("YOUR_OUTPUT_DIRECTORY/charts_setting_rotation_angle_out.pptx
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

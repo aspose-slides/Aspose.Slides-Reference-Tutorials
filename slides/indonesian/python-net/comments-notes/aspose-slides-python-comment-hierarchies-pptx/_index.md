@@ -56,7 +56,7 @@ Setelah menginstal pustaka, Anda dapat memperoleh lisensi sementara untuk menggu
 - Mengunjungi [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/).
 - Isi formulir permohonan dan terima berkas lisensi Anda.
 - Terapkan lisensi pada skrip Anda sebagai berikut:
-  ```python
+```python
 impor aspose.slides sebagai slide
 
 # Muat lisensi

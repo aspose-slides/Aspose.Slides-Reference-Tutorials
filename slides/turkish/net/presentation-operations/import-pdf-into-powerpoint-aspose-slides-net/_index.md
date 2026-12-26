@@ -126,6 +126,7 @@ Son olarak, değiştirilen sunumu PPTX dosyası olarak kaydedin:
 ```
 
 **Bunun Önemi:** Tasarruf ediliyor `SaveFormat.Pptx` Çıktınızın PowerPoint uygulamalarıyla uyumlu olmasını sağlar.
+```
 
 ### Sorun Giderme İpuçları
 

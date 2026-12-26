@@ -98,6 +98,7 @@ def save(presentation, path, format, options):
 
 # Χρήση μεθόδων προσομοίωσης για την προσομοίωση πραγματικών συναρτήσεων Aspose.Slides για λόγους απεικόνισης.
 save(presentation, output_dir + "secure_pptx.pdf\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

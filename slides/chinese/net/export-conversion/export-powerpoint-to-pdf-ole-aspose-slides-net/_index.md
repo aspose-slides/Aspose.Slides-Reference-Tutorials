@@ -92,6 +92,7 @@ pdfOptions.EmbedFullFonts = true; // 确保字体嵌入在 PDF 中
 ```csharp
 // 将演示文稿保存为带有 OLE 数据的 PDF。
 presentation.Save(outFilePath + "ExportedPresentation.pdf\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

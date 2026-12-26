@@ -53,7 +53,7 @@ setup_aspose()
 För att låsa upp alla funktioner, följ dessa steg:
 1. **Ladda ner en tillfällig licens**Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/).
 2. **Tillämpa licensen**:
-   ```python
+```python
 från aspose.slides importlicens
 
 def tillämpa_licens():

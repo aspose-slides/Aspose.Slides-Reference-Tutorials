@@ -86,6 +86,7 @@ class ChartEditor {
         
         // Сохраните презентацию после редактирования
         pres.save("YOUR_OUTPUT_DIRECTORY/presentation_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

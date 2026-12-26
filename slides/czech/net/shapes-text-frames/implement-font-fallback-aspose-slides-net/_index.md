@@ -114,6 +114,7 @@ Toto definuje rozsah Unicode pro emoji.
 ##### Krok 2: Vytvořte záložní pravidlo
 ```csharp
 string[] fontNamesEmoji = { "Segoe UI Emoji, Segoe UI Symbol\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

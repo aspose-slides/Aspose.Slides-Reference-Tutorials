@@ -90,6 +90,7 @@ Convert and save the presentation into a TIFF format using Aspose's `save` metho
 
 ```python
 presentation.save(output_directory + "convert_to_tiff_out.tiff\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

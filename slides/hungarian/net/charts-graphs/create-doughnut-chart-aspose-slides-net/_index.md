@@ -191,6 +191,7 @@ categoryIndex++;
 Végül mentse el a prezentációt egy megadott könyvtárba:
 ```csharp
 pres.Save(dataDir + "chart.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

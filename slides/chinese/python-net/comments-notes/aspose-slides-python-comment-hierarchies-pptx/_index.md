@@ -56,7 +56,7 @@ pip install aspose.slides
 - 访问 [Aspose 的临时许可证页面](https://purchase。aspose.com/temporary-license/).
 - 填写申请表并接收您的许可证文件。
 - 在您的脚本中应用许可证如下：
-  ```python
+```python
 将 aspose.slides 导入为幻灯片
 
 # 加载许可证

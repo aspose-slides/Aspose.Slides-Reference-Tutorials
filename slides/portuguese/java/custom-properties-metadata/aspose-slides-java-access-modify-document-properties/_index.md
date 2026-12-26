@@ -110,7 +110,7 @@ Ajustar propriedades booleanas é crucial para manter a integridade da apresenta
 
 2. **Modificar propriedades booleanas**
    - Alterar configurações do documento como `setLinksUpToDate`.
-   ```java
+```java
 documentProperties.setLinksUpToDate(true);
 ``` 
 

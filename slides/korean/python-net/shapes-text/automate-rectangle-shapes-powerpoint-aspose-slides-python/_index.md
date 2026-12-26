@@ -89,6 +89,7 @@ with slides.Presentation() as pres:
    마지막으로 프레젠테이션을 파일로 저장합니다.
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

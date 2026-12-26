@@ -131,6 +131,7 @@ Finally, save the modified presentation as a PPTX file:
 ```
 
 **Why This Matters:** Saving in `SaveFormat.Pptx` ensures that your output is compatible with PowerPoint applications.
+```
 
 ### Troubleshooting Tips
 

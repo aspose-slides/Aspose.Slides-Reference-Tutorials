@@ -89,13 +89,13 @@ Bu adım tüm bileşenlerin doğru şekilde hizalanmasını ve görüntülenmesi
 Eksen değerlerini anlamak veri gösterimi için çok önemlidir. İşte bunları nasıl alabileceğiniz:
 1. **Dikey Eksen Değerlerini Al:**
    Dikey eksenden maksimum ve minimum değerleri al.
-   ```csharp
+```csharp
 double maxValue = grafik.Eksenler.DikeyEksen.GerçekMaksimumDeğer;
 double minValue = grafik.Eksenler.DikeyEksen.GerçekMinValue;
 ```
 2. **Get Horizontal Axis Scales:**
    Obtain major and minor unit scales for horizontal axis adjustment.
-   ```csharp
+```csharp
 double majorUnit = chart.Axes.HorizontalAxis.ActualMajorUnit;
 double minorUnit = chart.Axes.HorizontalAxis.ActualMinorUnit;
 ```

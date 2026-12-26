@@ -136,6 +136,7 @@ Enfin, enregistrez votre présentation dans un répertoire désigné :
 ```python
     # Enregistrer la présentation avec des animations
 presentation.save("YOUR_OUTPUT_DIRECTORY/AnimateTextEffect_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

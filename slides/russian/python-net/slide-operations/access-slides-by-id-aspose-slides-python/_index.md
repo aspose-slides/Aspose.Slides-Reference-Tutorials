@@ -92,6 +92,7 @@ def access_and_modify_slide_by_id():
         # Получите и распечатайте идентификатор слайда для демонстрации.
         slide_id = first_slide.slide_id
         print("Slide ID:\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

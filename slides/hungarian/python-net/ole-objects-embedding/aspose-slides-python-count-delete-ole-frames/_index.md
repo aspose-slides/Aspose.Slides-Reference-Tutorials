@@ -60,7 +60,7 @@ Az OLE keretek számlálása a tartalom összetételének felméréséhez és a 
 ##### Megvalósítási lépések
 1. **Aspose.Slides importálása**: Győződjön meg róla, hogy a könyvtár importálva van.
 2. **Definiálja a függvényt**:
-   ```python
+```python
 def get_ole_object_frame_count(diák_gyűjteménye):
     keretek_számlálása, üres keretek_számlálása = 0, 0
     
@@ -92,7 +92,7 @@ Streamline your presentation by deleting all embedded binaries upon loading the 
 ##### Implementation Steps
 1. **Set Load Options**:
    Configure load options to delete binaries automatically.
-   ```python
+```python
 def delete_embedded_binary_objects():
     load_options = slides.LoadOptions()
     load_options.delete_embedded_binary_objects = True

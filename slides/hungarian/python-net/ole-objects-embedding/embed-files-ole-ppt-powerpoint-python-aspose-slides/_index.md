@@ -83,6 +83,7 @@ Olvasd el a beágyazni kívánt fájl bináris tartalmát. Ez magában foglalja 
 
 ```python
 test_zip_path = os.path.join("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

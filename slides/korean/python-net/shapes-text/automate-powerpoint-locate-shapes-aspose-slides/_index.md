@@ -84,7 +84,7 @@ class PresentationWithSlides:
 
 2. **모양 검색 기능 정의**
    특정 대체 텍스트가 있는 모양을 검색하는 함수를 만듭니다.
-   ```python
+```python
 def find_shape(슬라이드, 대체 텍스트):
     """
     주어진 대체 텍스트가 있는 모양을 검색하세요.
@@ -104,7 +104,7 @@ def find_shape(슬라이드, 대체 텍스트):
 
 3. **Locate a Shape within a Slide**
    Implement a function to locate and print details of the shape:
-   ```python
+```python
 def find_shape_in_slide(presentation_path, slide_index=0):
     """
     Locate a shape within a specified slide of a presentation.

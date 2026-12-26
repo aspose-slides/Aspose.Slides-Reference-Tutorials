@@ -86,6 +86,7 @@ Hozz létre egy szerzői objektumot a következő használatával: `CommentAutho
 ```csharp
 // Szerző hozzáadása a hozzászólásokhoz
 ICommentAuthor author1 = pres.CommentAuthors.AddAuthor("Author_1\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

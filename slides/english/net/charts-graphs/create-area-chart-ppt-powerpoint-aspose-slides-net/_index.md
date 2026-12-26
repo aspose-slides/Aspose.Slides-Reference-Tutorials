@@ -94,13 +94,13 @@ This step ensures that all components are correctly aligned and displayed.
 Understanding axis values is crucial for data representation. Here’s how you can retrieve them:
 1. **Get Vertical Axis Values:**
    Retrieve maximum and minimum values from the vertical axis.
-   ```csharp
+```csharp
 double maxValue = chart.Axes.VerticalAxis.ActualMaxValue;
 double minValue = chart.Axes.VerticalAxis.ActualMinValue;
 ```
 2. **Get Horizontal Axis Scales:**
    Obtain major and minor unit scales for horizontal axis adjustment.
-   ```csharp
+```csharp
 double majorUnit = chart.Axes.HorizontalAxis.ActualMajorUnit;
 double minorUnit = chart.Axes.HorizontalAxis.ActualMinorUnit;
 ```

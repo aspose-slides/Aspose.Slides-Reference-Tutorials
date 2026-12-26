@@ -111,6 +111,7 @@ Enfin, enregistrez votre présentation en utilisant les options spécifiées :
 try {
     // Enregistrez la présentation au format TIFF avec des options personnalisées
     pres.save(dir + "TestNotes_out.tiff\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

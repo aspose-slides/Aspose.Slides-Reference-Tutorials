@@ -59,7 +59,7 @@ Aspose.Slides for Python を詳しく検討する前に、前提条件を確認�
 1. **プレゼンテーションを読み込む**：
    まず、ActiveX コントロールを含む PowerPoint プレゼンテーションを読み込みます。
 
-   ```python
+```python
 def change_textbox_and_image():
     プレゼンテーションとして slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") を使用します:
         スライド = プレゼンテーション.スライド[0]
@@ -67,7 +67,7 @@ def change_textbox_and_image():
 2. **Access the TextBox Control**:
    Access the specific control you intend to modify.
 
-   ```python
+```python
         control = slide.controls[0]
         if control.name == "TextBox1" and control.properties is not None:
             new_text = "Changed text"
@@ -79,7 +79,7 @@ def change_textbox_and_image():
 3. **代替画像を作成**：
    ActiveX のアクティブ化中に元のコンテンツを置き換えるイメージを生成します。
 
-   ```python
+```python
             import aspose.pydrawing as drawing
 
             # 指定した寸法の画像を作成する
@@ -103,7 +103,7 @@ def change_textbox_and_image():
 4. **Add the Image to Presentation**:
    Finally, add this image as a substitute for the ActiveX control.
 
-   ```python
+```python
                 # Add the created image to presentation images
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
@@ -115,7 +115,7 @@ def change_textbox_and_image():
 1. **プレゼンテーションを読み込む**：
    前と同じように、まず PowerPoint ファイルを読み込みます。
 
-   ```python
+```python
 変更ボタンキャプションと画像()の定義:
     プレゼンテーションとして slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") を使用します:
         スライド = プレゼンテーション.スライド[0]
@@ -123,7 +123,7 @@ def change_textbox_and_image():
 2. **Access the Button Control**:
    Identify and modify the button control's caption.
 
-   ```python
+```python
         control = slide.controls[1]
         if control.name == "CommandButton1" and control.properties is not None:
             new_caption = "MessageBox"
@@ -133,7 +133,7 @@ def change_textbox_and_image():
 3. **代替画像を作成**：
    視覚的に置き換えるための画像を生成します。
 
-   ```python
+```python
             # ボタンの寸法のビットマップを作成する
             image = drawing.Bitmap(int(control.frame.width), int(control.frame.height))
             with drawing.Graphics.from_image(image) as graphics:
@@ -156,7 +156,7 @@ def change_textbox_and_image():
 4. **Add the Image to Presentation**:
    Save the newly created image in your presentation.
 
-   ```python
+```python
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
 ### 機能: ActiveX コントロールを下に移動してプレゼンテーションを保存
@@ -167,7 +167,7 @@ def change_textbox_and_image():
 1. **プレゼンテーションを読み込む**：
    PowerPoint ドキュメントを開いて編集します。
 
-   ```python
+```python
 def move_active_x_controls_and_save():
     プレゼンテーションとして slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") を使用します:
         スライド = プレゼンテーション.スライド[0]
@@ -175,7 +175,7 @@ def move_active_x_controls_and_save():
 2. **Reposition Controls**:
    Iterate through controls to adjust their positions.
 
-   ```python
+```python
         for ctl in slide.controls:
             frame = ctl.frame
             # Move each control down by 100 points on the y-axis

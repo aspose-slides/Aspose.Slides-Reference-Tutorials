@@ -92,6 +92,7 @@ pdfOptions.EmbedFullFonts = true; // Assure que les polices sont intégrées dan
 ```csharp
 // Enregistrez la présentation au format PDF avec des données OLE.
 presentation.Save(outFilePath + "ExportedPresentation.pdf\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

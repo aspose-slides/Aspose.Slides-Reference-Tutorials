@@ -97,6 +97,7 @@ def access_and_modify_slide_by_id():
         # Retrieve and print the Slide ID for demonstration
         slide_id = first_slide.slide_id
         print("Slide ID:\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

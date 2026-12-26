@@ -145,7 +145,7 @@ weight: 1
 ### Υλοποίηση βήμα‑βήμα
 
 1. **Φορτώστε την παρουσίαση** – δημιουργήστε ένα αντικείμενο `Presentation` που δείχνει στο αρχείο προέλευσης σας.  
-   ```xml
+```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -155,12 +155,12 @@ weight: 1
 ```
 
 2. **Πρόσβαση στη διαφάνεια και στο διάγραμμα** – ανακτήστε τη διαφάνεια (συνήθως δείκτης 0) και μετατρέψτε το πρώτο σχήμα σε `IChart`.  
-   ```gradle
+```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
 3. **Επανάληψη στη στοχευμένη σειρά** – επιλέξτε τη σειρά που θέλετε να διαγράψετε (π.χ., `chart.getChartData().getSeries().get_Item(0)`) και επαναλάβετε τα σημεία δεδομένων της, ορίζοντας και τις τιμές κελιών X και Y σε `null`.  
-   ```java
+```java
 import com.aspose.slides.*;
 
 public class ChartManipulation {

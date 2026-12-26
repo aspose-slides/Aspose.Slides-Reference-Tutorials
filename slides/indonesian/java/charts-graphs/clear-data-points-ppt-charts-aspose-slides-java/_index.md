@@ -146,7 +146,7 @@ Untuk menghapus titik data diagram, buka PPTX dengan `new Presentation("input.pp
 ### Implementasi langkah demi langkah
 
 1. **Muat presentasi** – buat instance `Presentation` yang menunjuk ke file sumber Anda.  
-   ```xml
+```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -156,12 +156,12 @@ Untuk menghapus titik data diagram, buka PPTX dengan `new Presentation("input.pp
 ```
 
 2. **Akses slide dan diagram** – ambil slide (biasanya indeks 0) dan cast bentuk pertama ke `IChart`.  
-   ```gradle
+```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
 3. **Iterasi melalui seri target** – pilih seri yang ingin Anda hapus (misalnya, `chart.getChartData().getSeries().get_Item(0)`) dan lakukan loop pada titik datanya, mengatur nilai sel X dan Y menjadi `null`.  
-   ```java
+```java
 import com.aspose.slides.*;
 
 public class ChartManipulation {

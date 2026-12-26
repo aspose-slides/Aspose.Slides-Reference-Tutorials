@@ -146,7 +146,7 @@ Om grafiek‑gegevenspunten te wissen, open je de PPTX met `new Presentation("in
 ### Stapsgewijze implementatie
 
 1. **Load the presentation** – create a `Presentation` instance pointing to your source file.  
-   ```xml
+```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -156,12 +156,12 @@ Om grafiek‑gegevenspunten te wissen, open je de PPTX met `new Presentation("in
 ```
 
 2. **Access the slide and chart** – retrieve the slide (usually index 0) and cast the first shape to `IChart`.  
-   ```gradle
+```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
 3. **Iterate through the target series** – select the series you want to clear (e.g., `chart.getChartData().getSeries().get_Item(0)`) and loop over its data points, setting both X and Y cell values to `null`.  
-   ```java
+```java
 import com.aspose.slides.*;
 
 public class ChartManipulation {

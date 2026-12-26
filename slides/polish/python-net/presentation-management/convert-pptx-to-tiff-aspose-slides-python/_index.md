@@ -85,6 +85,7 @@ Konwertuj i zapisz prezentację do formatu TIFF za pomocą Aspose `save` metoda.
 
 ```python
 presentation.save(output_directory + "convert_to_tiff_out.tiff\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

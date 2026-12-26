@@ -191,6 +191,7 @@ categoryIndex++;
 Nakonec uložte prezentaci do určeného adresáře:
 ```csharp
 pres.Save(dataDir + "chart.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

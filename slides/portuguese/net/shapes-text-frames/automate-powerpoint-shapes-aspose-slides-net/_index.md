@@ -125,6 +125,7 @@ Percorra cada ponto de ajuste, demonstrando como recuperar e potencialmente modi
 foreach (var adj in shape.Adjustments)
 {
     // Exemplo: Console.WriteLine("\ O tipo para o ponto {0} é \"{1}\"\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

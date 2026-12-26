@@ -103,6 +103,7 @@ public class SlideInitialization {
    ```java
    // 使用指定的載入選項開啟簡報文件
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

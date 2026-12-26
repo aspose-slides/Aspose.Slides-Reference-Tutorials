@@ -86,6 +86,7 @@ Skapa ett författarobjekt med hjälp av `CommentAuthors.AddAuthor` metod. Detta
 ```csharp
 // Lägg till en författare för kommentarerna
 ICommentAuthor author1 = pres.CommentAuthors.AddAuthor("Author_1\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

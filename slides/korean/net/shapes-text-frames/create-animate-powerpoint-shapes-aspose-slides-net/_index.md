@@ -140,6 +140,7 @@ using (Presentation presentation = new Presentation())
 {
     // PPTX 형식으로 지정된 경로에 프레젠테이션을 저장합니다.
     presentation.Save(dataDir + "presentation-out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

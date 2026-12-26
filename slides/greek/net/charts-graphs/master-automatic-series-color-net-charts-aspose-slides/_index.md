@@ -107,6 +107,7 @@ for (int i = 0; i < chart.ChartData.Series.Count; i++) {
 Αποθηκεύστε την παρουσίαση με τη νέα διαμόρφωση γραφήματος:
 ```csharp
 // Αποθήκευση σε μορφή PPTX\presentation.Save(dataDir + "AutoFillSeries_out.pptx\"
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

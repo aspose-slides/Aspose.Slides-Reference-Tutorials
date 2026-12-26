@@ -103,6 +103,7 @@ Tính năng này cho phép bạn lấy siêu dữ liệu từ các bài thuyết
    ```java
    // Mở tệp trình bày với các tùy chọn tải được chỉ định
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

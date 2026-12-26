@@ -98,6 +98,7 @@ def save(presentation, path, format, options):
 
 # 使用模擬方法來模擬實際的 Aspose.Slides 函數以用於說明目的。
 save(presentation, output_dir + "secure_pptx.pdf\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

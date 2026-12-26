@@ -147,6 +147,7 @@ Na koniec zapisz prezentację w wybranym miejscu:
 
 ```python
 # Zdefiniuj katalog wyjściowy i zapisz presentation\presentation.save("YOUR_OUTPUT_DIRECTORY/text_set_anchor_text_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

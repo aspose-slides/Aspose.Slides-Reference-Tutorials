@@ -134,7 +134,7 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 1. **Установить библиотеку** – используйте Maven или Gradle, либо скачайте её напрямую с [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/).  
 2. **Получение лицензии** – начните с бесплатной пробной версии по ссылке [Temporary License](https://purchase.aspose.com/temporary-license/) и перейдите к полной лицензии на [Purchase Aspose.Slides](https://purchase.aspose.com/buy) для производственных нагрузок.  
 3. **Базовая инициализация** – создайте новый объект `Presentation` и загрузите или создайте слайды по необходимости.  
-   ```java
+```java
 import com.aspose.slides.*;
 
 Presentation pres = new Presentation();

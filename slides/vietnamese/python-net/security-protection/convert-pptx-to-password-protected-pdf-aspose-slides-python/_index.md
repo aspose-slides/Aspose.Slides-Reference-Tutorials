@@ -98,6 +98,7 @@ def save(presentation, path, format, options):
 
 # Sử dụng các phương pháp giả lập để mô phỏng các chức năng Aspose.Slides thực tế nhằm mục đích minh họa.
 save(presentation, output_dir + "secure_pptx.pdf\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

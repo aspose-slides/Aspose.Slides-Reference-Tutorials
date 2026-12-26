@@ -103,6 +103,7 @@ Este recurso permite recuperar metadados de apresentações sem precisar de senh
    ```java
    // Abrindo o arquivo de apresentação com opções de carga especificadas
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

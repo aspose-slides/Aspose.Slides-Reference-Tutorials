@@ -89,6 +89,7 @@ chart.chart_data.series[0].labels.default_data_label_format.show_value = True
 # 将演示文稿保存到指定的输出目录。
 pres.save(
     "YOUR_OUTPUT_DIRECTORY/charts_font_properties_for_chart_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

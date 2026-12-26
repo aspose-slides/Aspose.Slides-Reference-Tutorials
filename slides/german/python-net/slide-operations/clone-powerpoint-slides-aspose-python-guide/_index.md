@@ -99,7 +99,7 @@ Mit dieser Funktion können Sie eine Folie aus einer PowerPoint-Datei dupliziere
    
    Verwenden Sie die `insert_clone` Methode zum Duplizieren einer bestimmten Folie aus der Quellpräsentation an die gewünschte Position im Ziel:
    
-   ```python
+```python
 def insert_cloned_slide(Ziel, Quelle, Index):
     Foliensammlung = Zielfolien
     # Fügen Sie die zweite Folie aus der Quelle an Index 1 des Ziels ein

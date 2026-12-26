@@ -110,6 +110,7 @@ Son olarak sununuzu belirtilen bir konuma kaydedin:
 
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/tables_create_table_out.ppt\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

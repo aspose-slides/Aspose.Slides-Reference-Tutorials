@@ -110,6 +110,7 @@ for start_number, bullet_text in [(2, "bullet 2"), (3, "bullet 3"), (7, "bullet 
 
 ```python
 # 保存演示文稿\presentation.save("YOUR_OUTPUT_DIRECTORY/text_set_custom_bullets_number_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -339,7 +339,7 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
     for (IChartSeries ser : chart.getChartData().getSeries()) {
         ser.getLabels().getDefaultDataLabelFormat().setShowValue(true);
     }
-    ```
+```
 
 ### Ορισμός χρώματος γεμίσματος μπαρών άνω/κάτω
 #### Επισκόπηση
@@ -360,7 +360,7 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
             ser.getFormat().getFill().getSolidFillColor().setColor(Color.DARKSEAGREEN); // Down bars in dark sea green
         }
     }
-    ```
+```
 
 ### Αποθήκευση του αρχείου PowerPoint
 #### Επισκόπηση
@@ -373,7 +373,7 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 
 ```java
     pres.save("Add_Stock_Chart.pptx", com.aspose.slides.SaveFormat.Pptx);
-    ```
+```
 
 ## Συχνά προβλήματα και αντιμετώπιση
 - **Το διάγραμμα δεν εμφανίζεται** – βεβαιωθείτε ότι οι συντεταγμένες X/Y και οι διαστάσεις του διαγράμματος είναι εντός των ορίων της διαφάνειας.  

@@ -77,7 +77,7 @@ presentation = slides.Presentation()
 1. **載入來源簡報：**
    載入您的原始簡報檔案以存取其屬性和內容。
    
-   ```python
+```python
 data_dir =“您的文件目錄/”
 out_dir =“您的輸出目錄/”
 
@@ -89,7 +89,7 @@ out_dir =“您的輸出目錄/”
 2. **Create an Auxiliary Presentation:**
    This is where you'll clone your slides.
 
-   ```python
+```python
 with slides.Presentation() as aux_presentation:
     ...
 ```
@@ -97,7 +97,7 @@ with slides.Presentation() as aux_presentation:
 3. **設定幻燈片大小：**
    將輔助簡報的投影片大小與來源投影片大小相符。
    
-   ```python
+```python
 投影片 = 簡報.投影片[0]
 aux_presentation.slide_size.設定大小（
     簡報.投影片尺寸.類型，
@@ -108,7 +108,7 @@ aux_presentation.slide_size.設定大小（
 4. **Clone and Modify Slides:**
    Clone a specific slide to the new presentation.
 
-   ```python
+```python
 # Clone the first slide from original to auxiliary presentation
 aux_presentation.slides.insert_clone(0, slide)
 

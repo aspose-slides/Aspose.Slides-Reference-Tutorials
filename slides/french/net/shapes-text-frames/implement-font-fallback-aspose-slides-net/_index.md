@@ -114,6 +114,7 @@ Ceci définit la plage Unicode pour les emojis.
 ##### Étape 2 : Créer une règle de secours
 ```csharp
 string[] fontNamesEmoji = { "Segoe UI Emoji, Segoe UI Symbol\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -134,7 +134,7 @@ Java Development Kit (JDK) 16 atau yang lebih baru disarankan karena contoh meng
 1. **Instal perpustakaan** – gunakan Maven atau Gradle, atau unduh langsung dari [Rilis Aspose.Slides untuk Java](https://releases.aspose.com/slides/java/).  
 2. **Perolehan lisensi** – mulai dengan percobaan gratis dari [Lisensi Sementara](https://purchase.aspose.com/temporary-license/) dan tingkatkan ke lisensi penuh di [Beli Aspose.Slides](https://purchase.aspose.com/buy) untuk beban kerja produksi.  
 3. **Inisialisasi dasar** – buat objek `Presentation` baru dan muat atau buat slide sesuai kebutuhan.  
-   ```java
+```java
 import com.aspose.slides.*;
 
 Presentation pres = new Presentation();

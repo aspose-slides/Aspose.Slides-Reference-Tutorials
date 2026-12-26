@@ -83,6 +83,7 @@ Lea el contenido binario del archivo que desea incrustar. Esto implica abrir el 
 
 ```python
 test_zip_path = os.path.join("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -139,6 +139,7 @@ Sla ten slotte uw aangepaste presentatie op in de opgegeven map.
 ```python
 # Sla de presentatie op
 presentation.save("YOUR_OUTPUT_DIRECTORY/tables_clone_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

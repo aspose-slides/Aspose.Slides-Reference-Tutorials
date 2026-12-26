@@ -97,6 +97,7 @@ Inizieremo impostando una directory, creando un oggetto di presentazione e quind
    Infine, salva la presentazione nella directory desiderata:
    ```csharp
    pres.Save(dataDir + "SimpleSmartArt_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

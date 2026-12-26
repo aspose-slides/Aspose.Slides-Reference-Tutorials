@@ -98,6 +98,7 @@ def save(presentation, path, format, options):
 
 # Wykorzystanie metod pozorowanych do symulacji rzeczywistych funkcji Aspose.Slides w celach ilustracyjnych.
 save(presentation, output_dir + "secure_pptx.pdf\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

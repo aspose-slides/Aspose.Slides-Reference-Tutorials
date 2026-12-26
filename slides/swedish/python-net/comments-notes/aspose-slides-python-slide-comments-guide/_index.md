@@ -79,6 +79,7 @@ Definiera vem som lägger till kommentaren och var den ska visas på bilden:
 ```python
 # Lägg till en kommentarförfattare
 author = presentation.comment_authors.add_author("Jawad\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -110,6 +110,7 @@ if (sourceType == ChartDataSourceType.ExternalWorkbook)
 Τέλος, αποθηκεύστε την παρουσίαση αφού κάνετε οποιεσδήποτε τροποποιήσεις:
 ```csharp
 pres.Save(dataDir + "/Result.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

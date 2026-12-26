@@ -136,6 +136,7 @@ effect.delay_between_text_parts = -1.5  # 초 단위 지연(즉각적인 경우 
 ```python
     # 애니메이션으로 프레젠테이션 저장
 presentation.save("YOUR_OUTPUT_DIRECTORY/AnimateTextEffect_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

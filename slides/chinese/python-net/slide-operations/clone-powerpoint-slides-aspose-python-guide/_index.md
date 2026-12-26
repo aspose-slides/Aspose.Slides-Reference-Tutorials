@@ -99,7 +99,7 @@ def load_presentation(file_path):
    
    使用 `insert_clone` 方法将源演示文稿中的特定幻灯片复制到目标中的所需位置：
    
-   ```python
+```python
 def insert_cloned_slide（目标，源，索引）：
     slide_collection = 目标幻灯片
     将源中的第二张幻灯片插入目标中的索引 1

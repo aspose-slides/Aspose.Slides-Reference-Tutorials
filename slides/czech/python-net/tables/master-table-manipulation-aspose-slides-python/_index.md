@@ -139,6 +139,7 @@ Nakonec uložte upravenou prezentaci do určeného adresáře.
 ```python
 # Uložit prezentaci
 presentation.save("YOUR_OUTPUT_DIRECTORY/tables_clone_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

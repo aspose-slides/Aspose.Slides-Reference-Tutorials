@@ -71,7 +71,7 @@ Annak érdekében, hogy a tartalom a képarány megváltoztatása nélkül illes
 2. **Töltsd be a prezentációdat**:
    Adja meg a dokumentum és a kimeneti fájlok elérési útját.
    
-   ```python
+```python
 document_path = 'A_DOKUMENTUM_KÖNYVTÁRAD/üdvözöljük a_powerpointban.pptx'
 output_path = 'A_KIMENETI_KÖNYVTÁRAD/layout_slide_size_scale_out.pptx'
 ```

@@ -108,6 +108,7 @@ shape1.text_frame.paragraphs[0].portions[0].portion_format.font_height = 32
 ```python\presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
 ```
 Заменять `YOUR_OUTPUT_DIRECTORY` на фактический путь, по которому вы хотите сохранить файл.
+```
 
 ## Практические применения
 Добавление гиперссылок может улучшить презентации различными способами:

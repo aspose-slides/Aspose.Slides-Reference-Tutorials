@@ -59,7 +59,7 @@ Ez a funkció lehetővé teszi a TextBox ActiveX vezérlőn belüli szöveg fris
 1. **Töltse be a prezentációt**:
    Kezdje az ActiveX-vezérlőket tartalmazó PowerPoint-bemutató betöltésével.
 
-   ```python
+```python
 def szövegdoboz_és_kép_módosítás():
     a slides.Presentation("A_DOKUMENTUM_KÖNYVTÁRA/activex_master.pptm") prezentációként:
         dia = prezentáció.diák[0]
@@ -67,7 +67,7 @@ def szövegdoboz_és_kép_módosítás():
 2. **Access the TextBox Control**:
    Access the specific control you intend to modify.
 
-   ```python
+```python
         control = slide.controls[0]
         if control.name == "TextBox1" and control.properties is not None:
             new_text = "Changed text"
@@ -79,7 +79,7 @@ def szövegdoboz_és_kép_módosítás():
 3. **Helyettesítő kép létrehozása**:
    Kép létrehozása az eredeti tartalom helyettesítésére az ActiveX aktiválásakor.
 
-   ```python
+```python
             import aspose.pydrawing as drawing
 
             # Hozzon létre egy képet megadott méretekkel
@@ -103,7 +103,7 @@ def szövegdoboz_és_kép_módosítás():
 4. **Add the Image to Presentation**:
    Finally, add this image as a substitute for the ActiveX control.
 
-   ```python
+```python
                 # Add the created image to presentation images
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
@@ -115,7 +115,7 @@ Frissítse a gombfeliratokat a bemutató ActiveX-vezérlőin belül, dinamikus f
 1. **Töltse be a prezentációt**:
    Mint korábban, kezdje a PowerPoint fájl betöltésével.
 
-   ```python
+```python
 def gomb_felirat_és_kép_módosítása():
     a slides.Presentation("A_DOKUMENTUM_KÖNYVTÁRA/activex_master.pptm") prezentációként:
         dia = prezentáció.diák[0]
@@ -123,7 +123,7 @@ def gomb_felirat_és_kép_módosítása():
 2. **Access the Button Control**:
    Identify and modify the button control's caption.
 
-   ```python
+```python
         control = slide.controls[1]
         if control.name == "CommandButton1" and control.properties is not None:
             new_caption = "MessageBox"
@@ -133,7 +133,7 @@ def gomb_felirat_és_kép_módosítása():
 3. **Helyettesítő kép létrehozása**:
    Kép létrehozása vizuális cseréhez.
 
-   ```python
+```python
             # Hozz létre egy bitképet a gomb méreteiről
             image = drawing.Bitmap(int(control.frame.width), int(control.frame.height))
             with drawing.Graphics.from_image(image) as graphics:
@@ -156,7 +156,7 @@ def gomb_felirat_és_kép_módosítása():
 4. **Add the Image to Presentation**:
    Save the newly created image in your presentation.
 
-   ```python
+```python
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
 ### Funkció: ActiveX-vezérlők áthelyezése lejjebb és a prezentáció mentése
@@ -167,7 +167,7 @@ Ismerje meg, hogyan helyezheti át az ActiveX-vezérlőket egy dián belül, ez�
 1. **Töltse be a prezentációt**:
    Nyisd meg a PowerPoint dokumentumot szerkesztésre.
 
-   ```python
+```python
 def move_active_x_controls_and_save():
     a slides.Presentation("A_DOKUMENTUM_KÖNYVTÁRA/activex_master.pptm") prezentációként:
         dia = prezentáció.diák[0]
@@ -175,7 +175,7 @@ def move_active_x_controls_and_save():
 2. **Reposition Controls**:
    Iterate through controls to adjust their positions.
 
-   ```python
+```python
         for ctl in slide.controls:
             frame = ctl.frame
             # Move each control down by 100 points on the y-axis

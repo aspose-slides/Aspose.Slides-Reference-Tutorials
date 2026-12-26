@@ -59,7 +59,7 @@ Aspose.Slides for Python में गोता लगाने से पहल
 1. **प्रस्तुति लोड करें**:
    एक्टिवएक्स नियंत्रणों वाले अपने पावरपॉइंट प्रेजेंटेशन को लोड करके आरंभ करें।
 
-   ```python
+```python
 डेफ़ चेंज_टेक्स्टबॉक्स_और_इमेज():
     प्रस्तुति के रूप में slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") के साथ:
         स्लाइड = प्रस्तुति.स्लाइड्स[0]
@@ -67,7 +67,7 @@ Aspose.Slides for Python में गोता लगाने से पहल
 2. **Access the TextBox Control**:
    Access the specific control you intend to modify.
 
-   ```python
+```python
         control = slide.controls[0]
         if control.name == "TextBox1" and control.properties is not None:
             new_text = "Changed text"
@@ -79,7 +79,7 @@ Aspose.Slides for Python में गोता लगाने से पहल
 3. **स्थानापन्न छवि बनाएँ**:
    ActiveX सक्रियण के दौरान मूल सामग्री को प्रतिस्थापित करने के लिए एक छवि उत्पन्न करें।
 
-   ```python
+```python
             import aspose.pydrawing as drawing
 
             # निर्दिष्ट आयामों के साथ एक छवि बनाएँ
@@ -103,7 +103,7 @@ Aspose.Slides for Python में गोता लगाने से पहल
 4. **Add the Image to Presentation**:
    Finally, add this image as a substitute for the ActiveX control.
 
-   ```python
+```python
                 # Add the created image to presentation images
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
@@ -115,7 +115,7 @@ Aspose.Slides for Python में गोता लगाने से पहल
 1. **प्रस्तुति लोड करें**:
    पहले की तरह, पावरपॉइंट फ़ाइल लोड करके शुरुआत करें।
 
-   ```python
+```python
 def परिवर्तन_बटन_कैप्शन_और_छवि():
     प्रस्तुति के रूप में slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") के साथ:
         स्लाइड = प्रस्तुति.स्लाइड्स[0]
@@ -123,7 +123,7 @@ def परिवर्तन_बटन_कैप्शन_और_छवि():
 2. **Access the Button Control**:
    Identify and modify the button control's caption.
 
-   ```python
+```python
         control = slide.controls[1]
         if control.name == "CommandButton1" and control.properties is not None:
             new_caption = "MessageBox"
@@ -133,7 +133,7 @@ def परिवर्तन_बटन_कैप्शन_और_छवि():
 3. **स्थानापन्न छवि बनाएँ**:
    दृश्य प्रतिस्थापन के लिए एक छवि उत्पन्न करें.
 
-   ```python
+```python
             # बटन के आयामों के लिए बिटमैप बनाएँ
             image = drawing.Bitmap(int(control.frame.width), int(control.frame.height))
             with drawing.Graphics.from_image(image) as graphics:
@@ -156,7 +156,7 @@ def परिवर्तन_बटन_कैप्शन_और_छवि():
 4. **Add the Image to Presentation**:
    Save the newly created image in your presentation.
 
-   ```python
+```python
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
 ### फ़ीचर: ActiveX नियंत्रणों को नीचे ले जाएं और प्रेजेंटेशन सहेजें
@@ -167,7 +167,7 @@ def परिवर्तन_बटन_कैप्शन_और_छवि():
 1. **प्रस्तुति लोड करें**:
    संपादन के लिए अपना पावरपॉइंट दस्तावेज़ खोलें.
 
-   ```python
+```python
 def move_active_x_controls_and_save():
     प्रस्तुति के रूप में slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") के साथ:
         स्लाइड = प्रस्तुति.स्लाइड्स[0]
@@ -175,7 +175,7 @@ def move_active_x_controls_and_save():
 2. **Reposition Controls**:
    Iterate through controls to adjust their positions.
 
-   ```python
+```python
         for ctl in slide.controls:
             frame = ctl.frame
             # Move each control down by 100 points on the y-axis

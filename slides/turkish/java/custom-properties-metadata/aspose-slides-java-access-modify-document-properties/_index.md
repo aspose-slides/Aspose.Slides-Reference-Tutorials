@@ -110,7 +110,7 @@ Sunum bütünlüğünü korumak veya meta verileri güncellemek için Boole öze
 
 2. **Boolean Özelliklerini Değiştir**
    - Belge ayarlarını şu şekilde değiştirin: `setLinksUpToDate`.
-   ```java
+```java
 belgeÖzellikleri.setLinksUpToDate(true);
 ``` 
 

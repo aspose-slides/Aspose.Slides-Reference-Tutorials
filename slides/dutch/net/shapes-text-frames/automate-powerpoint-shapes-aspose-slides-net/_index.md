@@ -125,6 +125,7 @@ Loop door elk aanpassingspunt en laat zien hoe u deze eigenschappen kunt ophalen
 foreach (var adj in shape.Adjustments)
 {
     // Voorbeeld: Console.WriteLine("\ Type voor punt {0} is \"{1}\"\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

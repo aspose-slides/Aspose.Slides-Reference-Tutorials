@@ -111,6 +111,7 @@ opts.setSlidesLayoutOptions(notesOptions);
 try {
     // 使用自訂選項將簡報儲存為 TIFF 格式
     pres.save(dir + "TestNotes_out.tiff\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

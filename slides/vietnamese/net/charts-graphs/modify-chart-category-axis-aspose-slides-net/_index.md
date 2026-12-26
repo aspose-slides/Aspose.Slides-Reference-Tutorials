@@ -110,6 +110,7 @@ Cuối cùng, hãy lưu bản trình bày có biểu đồ đã chỉnh sửa v�
 ```csharp
     // Lưu bản trình bày đã cập nhật
     presentation.Save(dataDir + "/ChangeChartCategoryAxis_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

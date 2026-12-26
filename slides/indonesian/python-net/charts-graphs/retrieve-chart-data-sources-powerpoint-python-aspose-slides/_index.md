@@ -75,7 +75,7 @@ Tentukan apakah sumber data bagan bersifat internal atau tertaut ke buku kerja e
 1. **Muat Presentasi Anda**
    Muat berkas PowerPoint yang berisi bagan yang ingin Anda analisis.
 
-    ```python
+```python
 direktori_dokumen = "DIREKTORI_DOKUMEN_ANDA/"
 
 dengan slide.Presentation(direktori_dokumen + "charts_with_external_workbook.pptx") sebagai pres:
@@ -85,7 +85,7 @@ dengan slide.Presentation(direktori_dokumen + "charts_with_external_workbook.ppt
 2. **Akses Slide dan Bagan**
    Navigasi melalui struktur presentasi Anda untuk mengidentifikasi bagan tertentu.
 
-    ```python
+```python
 slide = pres.slide[0]
 chart = slide.shapes[0] # Dengan asumsi bentuk pertama adalah bagan
 ```
@@ -93,7 +93,7 @@ chart = slide.shapes[0] # Dengan asumsi bentuk pertama adalah bagan
 3. **Retrieve Data Source Type**
    Check if the chart uses an external workbook as its data source and retrieve relevant details.
 
-    ```python
+```python
 source_type = chart.chart_data.data_source_type
 
 if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
@@ -104,7 +104,7 @@ if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
 4. **Simpan Perubahan Anda**
    Setelah mengambil data yang diperlukan, simpan presentasi Anda.
 
-    ```python
+```python
 output_directory = "DIREKTORI_OUTPUT_ANDA/"
 pres.simpan(direktori_keluaran + "jenis_sumber_data_grafik_properti_yang_ditambahkan_keluar.pptx", slide.ekspor.Format_Simpan.PPTX)
 ```

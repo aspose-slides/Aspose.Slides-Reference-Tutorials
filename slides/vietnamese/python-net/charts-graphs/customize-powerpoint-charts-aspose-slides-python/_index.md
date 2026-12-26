@@ -68,7 +68,7 @@ Tính năng này cải thiện khả năng đọc bằng cách cho phép bạn �
    
    Thêm biểu đồ vào trang trình bày của bạn ở vị trí và kích thước đã chỉ định.
    
-   ```python
+```python
 lớp PresentationExample(PresentationExample):
     def add_chart(bản thân):
         với slides.Presentation() như trình bày:
@@ -81,7 +81,7 @@ lớp PresentationExample(PresentationExample):
    
    Adjust the font size of the legend to improve legibility.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def customize_legend(self):
         with slides.Presentation() as pres:
@@ -97,7 +97,7 @@ class PresentationExample(PresentationExample):
    
    Lưu thay đổi để đảm bảo những sửa đổi của bạn được áp dụng.
    
-   ```python
+```python
 lớp PresentationExample(PresentationExample):
     def save_presentation(bản thân, đường dẫn tệp):
         với slides.Presentation() như trình bày:
@@ -120,7 +120,7 @@ Customizing the vertical axis range allows you to better control how data is dis
    
    Similar to setting up for legend customization, start by adding your chart.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def add_chart(self):
         with slides.Presentation() as pres:
@@ -133,7 +133,7 @@ class PresentationExample(PresentationExample):
    
    Đặt giá trị tối thiểu và tối đa tùy chỉnh cho trục dọc.
    
-   ```python
+```python
 lớp PresentationExample(PresentationExample):
     def tùy chỉnh_trục(bản thân):
         với slides.Presentation() như trình bày:
@@ -153,7 +153,7 @@ lớp PresentationExample(PresentationExample):
    
    Ensure your changes are stored.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def save_presentation(self, file_path):
         with slides.Presentation() as pres:

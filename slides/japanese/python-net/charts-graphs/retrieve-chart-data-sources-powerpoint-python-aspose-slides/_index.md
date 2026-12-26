@@ -75,7 +75,7 @@ PowerPoint プレゼンテーションからグラフ データ ソースを取�
 1. **プレゼンテーションを読み込む**
    分析するグラフが含まれている PowerPoint ファイルを読み込みます。
 
-    ```python
+```python
 document_directory = "ドキュメントディレクトリ/"
 
 slides.Presentation(document_directory + "charts_with_external_workbook.pptx") を pres として使用します。
@@ -85,7 +85,7 @@ slides.Presentation(document_directory + "charts_with_external_workbook.pptx") �
 2. **スライドとチャートにアクセス**
    プレゼンテーションの構造を移動して、特定のグラフを識別します。
 
-    ```python
+```python
 スライド = pres.slides[0]
 chart = slide.shapes[0] # 最初の図形がチャートであると仮定します
 ```
@@ -93,7 +93,7 @@ chart = slide.shapes[0] # 最初の図形がチャートであると仮定しま
 3. **Retrieve Data Source Type**
    Check if the chart uses an external workbook as its data source and retrieve relevant details.
 
-    ```python
+```python
 source_type = chart.chart_data.data_source_type
 
 if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
@@ -104,7 +104,7 @@ if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
 4. **変更を保存**
    必要なデータを取得したら、プレゼンテーションを保存します。
 
-    ```python
+```python
 output_directory = "YOUR_OUTPUT_DIRECTORY/"
 pres.save(出力ディレクトリ + "charts_data_source_type_property_added_out.pptx", slides.export.SaveFormat.PPTX)
 ```

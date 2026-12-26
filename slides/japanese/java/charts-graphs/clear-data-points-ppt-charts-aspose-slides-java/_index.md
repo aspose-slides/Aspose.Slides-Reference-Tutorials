@@ -143,7 +143,7 @@ Aspose.Slides for Java は、Microsoft Office を使用せずに PowerPoint フ�
 ### 手順ごとの実装
 
 1. **プレゼンテーションの読み込み** – ソース ファイルを指す `Presentation` インスタンスを作成します。  
-   ```xml
+```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -153,12 +153,12 @@ Aspose.Slides for Java は、Microsoft Office を使用せずに PowerPoint フ�
 ```
 
 2. **スライドとチャートへのアクセス** – スライド（通常はインデックス 0）を取得し、最初のシェイプを `IChart` にキャストします。  
-   ```gradle
+```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
 3. **対象シリーズの反復処理** – クリアしたいシリーズを選択（例: `chart.getChartData().getSeries().get_Item(0)`）し、データ ポイントをループして X と Y のセル値を `null` に設定します。  
-   ```java
+```java
 import com.aspose.slides.*;
 
 public class ChartManipulation {

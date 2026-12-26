@@ -58,7 +58,7 @@ setup_aspose()
 To unlock full features, follow these steps:
 1. **Download a Temporary License**: Visit [Aspose's temporary license page](https://purchase.aspose.com/temporary-license/).
 2. **Apply the License**:
-   ```python
+```python
 from aspose.slides import License
 
 def apply_license():

@@ -115,6 +115,7 @@ Tanuld meg, hogyan mentheted el a módosított prezentációdat a kívánt form�
 ```csharp
 string outputDir = \@"YOUR_OUTPUT_DIRECTORY";
 pres.Save(outputDir + "SetFileTypeForAnEmbeddingObject.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

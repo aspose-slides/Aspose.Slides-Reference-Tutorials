@@ -53,7 +53,7 @@ setup_aspose()
 لفتح الميزات الكاملة، اتبع الخطوات التالية:
 1. **تنزيل ترخيص مؤقت**يزور [صفحة الترخيص المؤقت لـ Aspose](https://purchase.aspose.com/temporary-license/).
 2. **تطبيق الترخيص**:
-   ```python
+```python
 من aspose.slides استيراد الترخيص
 
 def apply_license():

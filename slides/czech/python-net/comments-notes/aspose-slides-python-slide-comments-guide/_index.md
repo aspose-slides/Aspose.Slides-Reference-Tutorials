@@ -79,6 +79,7 @@ Definujte, kdo přidává komentář a kde se na snímku zobrazí:
 ```python
 # Přidat autora komentáře
 author = presentation.comment_authors.add_author("Jawad\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

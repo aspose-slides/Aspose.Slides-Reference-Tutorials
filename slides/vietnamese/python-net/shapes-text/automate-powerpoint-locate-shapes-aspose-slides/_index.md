@@ -84,7 +84,7 @@ Chúng tôi muốn tìm các hình dạng cụ thể trong một slide dựa tr�
 
 2. **Xác định hàm tìm kiếm hình dạng**
    Tạo một hàm để tìm kiếm các hình dạng có văn bản thay thế cụ thể:
-   ```python
+```python
 def tìm_hình(trang trình bày, văn_bản_thay_đổi):
     """
     Tìm kiếm hình dạng có văn bản thay thế cho sẵn.
@@ -104,7 +104,7 @@ def tìm_hình(trang trình bày, văn_bản_thay_đổi):
 
 3. **Locate a Shape within a Slide**
    Implement a function to locate and print details of the shape:
-   ```python
+```python
 def find_shape_in_slide(presentation_path, slide_index=0):
     """
     Locate a shape within a specified slide of a presentation.

@@ -89,13 +89,13 @@ Dieser Schritt stellt sicher, dass alle Komponenten richtig ausgerichtet und ang
 Das Verständnis der Achsenwerte ist für die Datendarstellung entscheidend. So können Sie sie abrufen:
 1. **Werte der vertikalen Achse abrufen:**
    Rufen Sie Maximal- und Minimalwerte von der vertikalen Achse ab.
-   ```csharp
+```csharp
 doppelter Maxwert = Diagramm.Achsen.VertikaleAchse.TatsächlicherMaxwert;
 doppelter Mindestwert = Diagramm.Achsen.VertikaleAchse.AktuellerMindestwert;
 ```
 2. **Get Horizontal Axis Scales:**
    Obtain major and minor unit scales for horizontal axis adjustment.
-   ```csharp
+```csharp
 double majorUnit = chart.Axes.HorizontalAxis.ActualMajorUnit;
 double minorUnit = chart.Axes.HorizontalAxis.ActualMinorUnit;
 ```

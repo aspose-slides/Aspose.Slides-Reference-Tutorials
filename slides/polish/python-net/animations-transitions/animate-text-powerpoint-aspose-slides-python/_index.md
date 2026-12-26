@@ -136,6 +136,7 @@ Na koniec zapisz prezentację w wyznaczonym katalogu:
 ```python
     # Zapisz prezentację z animacjami
 presentation.save("YOUR_OUTPUT_DIRECTORY/AnimateTextEffect_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

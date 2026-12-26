@@ -119,6 +119,7 @@ Presentation presentation = new Presentation();
 try {
     // Сохраните презентацию в указанном каталоге в желаемом формате.
     presentation.save(YOUR_OUTPUT_DIRECTORY + "/Saved_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -98,6 +98,7 @@ using Aspose.Slides;
 1. **ภาพรวม**:บันทึกการนำเสนอลงในไฟล์หลังจากเพิ่มแผนภูมิ
    ```csharp
    pres.Save("YOUR_DOCUMENT_DIRECTORY\\Chart_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

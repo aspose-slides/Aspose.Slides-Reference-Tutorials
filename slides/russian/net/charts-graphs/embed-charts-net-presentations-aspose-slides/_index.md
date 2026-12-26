@@ -98,6 +98,7 @@ using Aspose.Slides;
 1. **Обзор**: Сохраните презентацию в файл после добавления диаграммы.
    ```csharp
    pres.Save("YOUR_DOCUMENT_DIRECTORY\\Chart_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

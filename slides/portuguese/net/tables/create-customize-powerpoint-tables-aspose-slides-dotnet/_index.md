@@ -126,6 +126,7 @@ Por fim, salve sua apresentação em um arquivo em disco. Esta etapa garante que
 ```csharp
 // Salve a apresentação com o nome de arquivo e formato especificados.
 pres.Save("StandardTables_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

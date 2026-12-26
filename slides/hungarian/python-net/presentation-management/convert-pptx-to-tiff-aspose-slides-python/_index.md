@@ -85,6 +85,7 @@ Konvertálja és mentse el a prezentációt TIFF formátumba az Aspose segítsé
 
 ```python
 presentation.save(output_directory + "convert_to_tiff_out.tiff\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

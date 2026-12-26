@@ -89,13 +89,13 @@ chart.ValidateChartLayout();
 يُعد فهم قيم المحاور أمرًا بالغ الأهمية لتمثيل البيانات. إليك كيفية استرجاعها:
 1. **الحصول على قيم المحور الرأسي:**
    استرجاع القيم القصوى والدنيا من المحور الرأسي.
-   ```csharp
+```csharp
 القيمة القصوى المزدوجة = الرسم البياني. المحاور. المحور الرأسي. القيمة القصوى الفعلية؛
 القيمة الدنيا المزدوجة = الرسم البياني. المحاور. المحور الرأسي. القيمة الدنيا الفعلية؛
 ```
 2. **Get Horizontal Axis Scales:**
    Obtain major and minor unit scales for horizontal axis adjustment.
-   ```csharp
+```csharp
 double majorUnit = chart.Axes.HorizontalAxis.ActualMajorUnit;
 double minorUnit = chart.Axes.HorizontalAxis.ActualMinorUnit;
 ```

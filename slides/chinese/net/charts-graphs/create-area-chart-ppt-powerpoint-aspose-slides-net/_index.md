@@ -89,13 +89,13 @@ chart.ValidateChartLayout();
 理解轴值对于数据表示至关重要。您可以按照以下方法获取它们：
 1. **获取垂直轴值：**
    从垂直轴检索最大值和最小值。
-   ```csharp
+```csharp
 双精度最大值 = 图表.Axes.VerticalAxis.ActualMaxValue;
 双精度最小值 = 图表.Axes.VerticalAxis.ActualMinValue;
 ```
 2. **Get Horizontal Axis Scales:**
    Obtain major and minor unit scales for horizontal axis adjustment.
-   ```csharp
+```csharp
 double majorUnit = chart.Axes.HorizontalAxis.ActualMajorUnit;
 double minorUnit = chart.Axes.HorizontalAxis.ActualMinorUnit;
 ```

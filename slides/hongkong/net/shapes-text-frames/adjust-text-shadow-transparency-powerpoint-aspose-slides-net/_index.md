@@ -82,6 +82,7 @@ Install-Package Aspose.Slides
 使用 Aspose.Slides for .NET 載入您的 PowerPoint 檔案。
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

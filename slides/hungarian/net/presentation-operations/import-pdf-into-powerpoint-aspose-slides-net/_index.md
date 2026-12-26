@@ -126,6 +126,7 @@ Végül mentse el a módosított prezentációt PPTX fájlként:
 ```
 
 **Miért fontos ez:** Mentés ide: `SaveFormat.Pptx` biztosítja, hogy a kimenet kompatibilis legyen a PowerPoint alkalmazásokkal.
+```
 
 ### Hibaelhárítási tippek
 

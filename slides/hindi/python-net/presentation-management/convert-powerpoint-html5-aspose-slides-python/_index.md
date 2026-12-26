@@ -53,7 +53,7 @@ setup_aspose()
 संपूर्ण सुविधाएँ अनलॉक करने के लिए, इन चरणों का पालन करें:
 1. **अस्थायी लाइसेंस डाउनलोड करें**मिलने जाना [Aspose का अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
 2. **लाइसेंस लागू करें**:
-   ```python
+```python
 aspose.slides से लाइसेंस आयात करें
 
 डिफ़ apply_license():

@@ -98,6 +98,7 @@ Buat aliran file untuk menulis konten slide ke dalam file SVG:
 
 ```csharp
 using (FileStream svgStream = new FileStream(dataDir + "/pptxFileName.svg\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

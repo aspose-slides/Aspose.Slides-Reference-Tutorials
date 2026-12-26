@@ -108,6 +108,7 @@ Son olarak sununuzu tüm değişiklikleri uygulayarak kaydedin.
 ```python\presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
 ```
 Yer değiştirmek `YOUR_OUTPUT_DIRECTORY` dosyayı kaydetmek istediğiniz gerçek yol ile.
+```
 
 ## Pratik Uygulamalar
 Köprü metinleri eklemek sunumları çeşitli şekillerde geliştirebilir:

@@ -77,7 +77,7 @@ Questa funzionalità consente di abbinare le dimensioni delle diapositive di una
 1. **Carica la presentazione sorgente:**
    Carica il file di presentazione originale per accederne alle proprietà e al contenuto.
    
-   ```python
+```python
 data_dir = "DIRECTORY_DEL_TUO_DOCUMENTO/"
 out_dir = "LA_TUA_DIRECTORY_DI_OUTPUT/"
 
@@ -89,7 +89,7 @@ con slides.Presentation(data_dir + "welcome-to-powerpoint.pptx") come presentazi
 2. **Create an Auxiliary Presentation:**
    This is where you'll clone your slides.
 
-   ```python
+```python
 with slides.Presentation() as aux_presentation:
     ...
 ```
@@ -97,7 +97,7 @@ with slides.Presentation() as aux_presentation:
 3. **Imposta dimensione diapositiva:**
    Adattare la dimensione della diapositiva della presentazione ausiliaria a quella della diapositiva di origine.
    
-   ```python
+```python
 slide = presentazione.slides[0]
 aux_presentation.slide_size.set_size(
     presentazione.dimensione_diapositiva.tipo,
@@ -108,7 +108,7 @@ aux_presentation.slide_size.set_size(
 4. **Clone and Modify Slides:**
    Clone a specific slide to the new presentation.
 
-   ```python
+```python
 # Clone the first slide from original to auxiliary presentation
 aux_presentation.slides.insert_clone(0, slide)
 

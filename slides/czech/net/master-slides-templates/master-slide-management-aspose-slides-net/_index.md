@@ -128,6 +128,7 @@ Tato funkce vás provede vytvořením prázdného snímku a jeho připojením k 
    Ujistěte se, že se vaše změny uloží:
    ```csharp
    pres.Save(dataDir + "/ModifiedPresentation.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -125,6 +125,7 @@ Végigmegyünk az egyes beállítási pontokon, bemutatva, hogyan lehet lekérni
 foreach (var adj in shape.Adjustments)
 {
     // Példa: Console.WriteLine("\ A {0} pont típusa \"{1}\"\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

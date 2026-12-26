@@ -89,13 +89,13 @@ chart.ValidateChartLayout();
 理解軸值對於數據表示至關重要。檢索它們的方法如下：
 1. **取得垂直軸值：**
    從垂直軸檢索最大值和最小值。
-   ```csharp
+```csharp
 雙精度最大值 = 圖表.Axes.VerticalAxis.ActualMaxValue;
 雙精度最小值 = 圖表.Axes.VerticalAxis.ActualMinValue;
 ```
 2. **Get Horizontal Axis Scales:**
    Obtain major and minor unit scales for horizontal axis adjustment.
-   ```csharp
+```csharp
 double majorUnit = chart.Axes.HorizontalAxis.ActualMajorUnit;
 double minorUnit = chart.Axes.HorizontalAxis.ActualMinorUnit;
 ```

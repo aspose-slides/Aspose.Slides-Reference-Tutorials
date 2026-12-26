@@ -136,6 +136,7 @@ Nakonec uložte prezentaci do určeného adresáře:
 ```python
     # Uložení prezentace s animacemi
 presentation.save("YOUR_OUTPUT_DIRECTORY/AnimateTextEffect_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

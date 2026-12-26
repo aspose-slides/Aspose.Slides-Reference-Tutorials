@@ -107,6 +107,7 @@ for (int i = 0; i < chart.ChartData.Series.Count; i++) {
 नए चार्ट कॉन्फ़िगरेशन के साथ प्रस्तुति सहेजें:
 ```csharp
 // PPTX प्रारूप में सहेजें\presentation.Save(dataDir + "AutoFillSeries_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

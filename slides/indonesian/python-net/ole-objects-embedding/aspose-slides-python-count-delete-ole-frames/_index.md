@@ -60,7 +60,7 @@ Hitung bingkai OLE untuk menilai komposisi konten dan mempersiapkan modifikasi.
 ##### Langkah-langkah Implementasi
 1. **Impor Aspose.Slides**Pastikan pustaka telah diimpor.
 2. **Definisikan Fungsi**:
-   ```python
+```python
 def get_ole_object_frame_count(kumpulan_slide):
     jumlah_bingkai_ole, jumlah_bingkai_ole_kosong = 0, 0
     
@@ -92,7 +92,7 @@ Streamline your presentation by deleting all embedded binaries upon loading the 
 ##### Implementation Steps
 1. **Set Load Options**:
    Configure load options to delete binaries automatically.
-   ```python
+```python
 def delete_embedded_binary_objects():
     load_options = slides.LoadOptions()
     load_options.delete_embedded_binary_objects = True

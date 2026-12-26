@@ -107,6 +107,7 @@ for (int i = 0; i < chart.ChartData.Series.Count; i++) {
 Sunuyu yeni grafik yapılandırmasıyla kaydedin:
 ```csharp
 // PPTX formatında kaydet\presentation.Save(dataDir + "AutoFillSeries_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

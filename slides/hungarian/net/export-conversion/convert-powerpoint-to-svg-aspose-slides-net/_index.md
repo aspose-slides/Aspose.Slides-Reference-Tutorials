@@ -98,6 +98,7 @@ Hozz létre egy fájlfolyamot a dia tartalmának SVG fájlba írásához:
 
 ```csharp
 using (FileStream svgStream = new FileStream(dataDir + "/pptxFileName.svg\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

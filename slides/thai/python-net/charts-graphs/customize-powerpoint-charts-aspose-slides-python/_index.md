@@ -68,7 +68,7 @@ class PresentationExample:
    
    เพิ่มแผนภูมิลงในสไลด์การนำเสนอของคุณในตำแหน่งและมิติที่ระบุ
    
-   ```python
+```python
 คลาส PresentationExample(PresentationExample):
     def add_chart(ตัวเอง):
         ด้วย slides.Presentation() เป็นการนำเสนอ:
@@ -81,7 +81,7 @@ class PresentationExample:
    
    Adjust the font size of the legend to improve legibility.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def customize_legend(self):
         with slides.Presentation() as pres:
@@ -97,7 +97,7 @@ class PresentationExample(PresentationExample):
    
    บันทึกการเปลี่ยนแปลงเพื่อให้แน่ใจว่าการปรับเปลี่ยนของคุณถูกนำไปใช้
    
-   ```python
+```python
 คลาส PresentationExample(PresentationExample):
     def save_presentation(ตัวเอง, เส้นทางไฟล์):
         ด้วย slides.Presentation() เป็นการนำเสนอ:
@@ -120,7 +120,7 @@ Customizing the vertical axis range allows you to better control how data is dis
    
    Similar to setting up for legend customization, start by adding your chart.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def add_chart(self):
         with slides.Presentation() as pres:
@@ -133,7 +133,7 @@ class PresentationExample(PresentationExample):
    
    ตั้งค่าต่ำสุดและสูงสุดที่กำหนดเองสำหรับแกนแนวตั้ง
    
-   ```python
+```python
 คลาส PresentationExample(PresentationExample):
     def customize_axis(ตัวเอง):
         ด้วย slides.Presentation() เป็นการนำเสนอ:
@@ -153,7 +153,7 @@ class PresentationExample(PresentationExample):
    
    Ensure your changes are stored.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def save_presentation(self, file_path):
         with slides.Presentation() as pres:

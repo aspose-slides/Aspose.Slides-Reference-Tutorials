@@ -84,7 +84,7 @@ Wir suchen gezielt nach Formen in einer Folie anhand ihres alternativen Textattr
 
 2. **Definieren der Formsuchfunktion**
    Erstellen Sie eine Funktion zum Suchen nach Formen mit einem bestimmten Alternativtext:
-   ```python
+```python
 def find_shape(Folie, Alt_Text):
     """
     Suchen Sie nach einer Form mit dem angegebenen Alternativtext.
@@ -104,7 +104,7 @@ def find_shape(Folie, Alt_Text):
 
 3. **Locate a Shape within a Slide**
    Implement a function to locate and print details of the shape:
-   ```python
+```python
 def find_shape_in_slide(presentation_path, slide_index=0):
     """
     Locate a shape within a specified slide of a presentation.

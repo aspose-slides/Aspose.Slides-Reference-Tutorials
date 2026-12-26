@@ -71,7 +71,7 @@ Untuk memastikan konten Anda sesuai dengan dimensi tertentu tanpa mengubah rasio
 2. **Muat Presentasi Anda**:
    Tentukan jalur ke dokumen dan file keluaran Anda.
    
-   ```python
+```python
 document_path = 'DIREKTORI_DOKUMEN_ANDA/selamat_datang-di-powerpoint.pptx'
 output_path = 'DIREKTORI_OUTPUT_ANDA/skala_ukuran_slide_tata letak.pptx'
 ```

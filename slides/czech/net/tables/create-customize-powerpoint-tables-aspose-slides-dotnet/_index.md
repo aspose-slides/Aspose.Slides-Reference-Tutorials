@@ -126,6 +126,7 @@ Nakonec uložte prezentaci do souboru na disku. Tímto krokem zajistíte zachov�
 ```csharp
 // Uložte prezentaci se zadaným názvem souboru a formátem.
 pres.Save("StandardTables_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

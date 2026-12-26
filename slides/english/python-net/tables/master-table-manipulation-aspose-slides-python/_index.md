@@ -144,6 +144,7 @@ Finally, save your modified presentation to a specified directory.
 ```python
 # Save the presentation
 presentation.save("YOUR_OUTPUT_DIRECTORY/tables_clone_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

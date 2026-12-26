@@ -98,6 +98,7 @@ Sununuza bir grafik oluşturma ve ekleme adımlarını inceleyelim.
 1. **Genel bakış**: Grafiği ekledikten sonra sunumu bir dosyaya kaydedin.
    ```csharp
    pres.Save("YOUR_DOCUMENT_DIRECTORY\\Chart_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

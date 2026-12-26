@@ -110,6 +110,7 @@ Végül mentse el a beállított prezentációt:
 
 ```python
 # Mentse el a prezentációt\presentation.save("A_KIMENETI_KÖNYVTÁR/text_set_custom_bullets_number_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -108,6 +108,7 @@ Nakonec uložte prezentaci se všemi použitými změnami.
 ```python\presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
 ```
 Nahradit `YOUR_OUTPUT_DIRECTORY` se skutečnou cestou, kam chcete soubor uložit.
+```
 
 ## Praktické aplikace
 Přidání hypertextových odkazů může vylepšit prezentace různými způsoby:

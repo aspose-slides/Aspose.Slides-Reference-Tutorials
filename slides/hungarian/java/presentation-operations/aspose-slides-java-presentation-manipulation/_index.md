@@ -96,6 +96,7 @@ A módosítások után mentse vissza a prezentációt lemezre:
 ```java
 // Mentse a prezentációt lemezre
 pres.save(outputDir + "/Result.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

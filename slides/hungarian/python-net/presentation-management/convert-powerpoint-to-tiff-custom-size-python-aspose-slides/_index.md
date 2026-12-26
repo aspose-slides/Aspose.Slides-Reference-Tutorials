@@ -104,6 +104,7 @@ Végül mentsd el a prezentációdat TIFF fájlként:
 ```python
         # Adja meg a kimeneti könyvtárat és a fájlnevet
         pres.save("YOUR_OUTPUT_DIRECTORY/convert_to_tiff_custom_size_out.tiff\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

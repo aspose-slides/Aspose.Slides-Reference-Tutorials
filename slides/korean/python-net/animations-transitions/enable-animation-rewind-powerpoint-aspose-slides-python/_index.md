@@ -111,6 +111,7 @@ effect.timing.rewind = True
 변경 사항을 새 파일에 저장합니다.
 ```python
 # 수정된 프레젠테이션을 저장합니다.\presentation.save(YOUR_OUTPUT_DIRECTORY + "AnimationRewind-out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

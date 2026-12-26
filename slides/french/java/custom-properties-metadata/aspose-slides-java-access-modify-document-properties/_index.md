@@ -110,7 +110,7 @@ L’ajustement des propriétés booléennes est essentiel pour maintenir l’int
 
 2. **Modifier les propriétés booléennes**
    - Modifier les paramètres du document comme `setLinksUpToDate`.
-   ```java
+```java
 documentProperties.setLinksUpToDate(true);
 ``` 
 

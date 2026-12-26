@@ -130,6 +130,7 @@ Loop through each adjustment point, demonstrating how to retrieve and potentiall
 foreach (var adj in shape.Adjustments)
 {
     // Example: Console.WriteLine("\	Type for point {0} is \"{1}\"\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

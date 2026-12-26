@@ -77,7 +77,7 @@ Cette fonctionnalité vous permet de faire correspondre les dimensions des diapo
 1. **Charger la présentation source :**
    Chargez votre fichier de présentation d’origine pour accéder à ses propriétés et à son contenu.
    
-   ```python
+```python
 data_dir = "VOTRE_REPERTOIRE_DE_DOCUMENTS/"
 out_dir = "VOTRE_RÉPERTOIRES_DE_SORTIE/"
 
@@ -89,7 +89,7 @@ avec slides.Presentation(data_dir + "welcome-to-powerpoint.pptx") comme présent
 2. **Create an Auxiliary Presentation:**
    This is where you'll clone your slides.
 
-   ```python
+```python
 with slides.Presentation() as aux_presentation:
     ...
 ```
@@ -97,7 +97,7 @@ with slides.Presentation() as aux_presentation:
 3. **Définir la taille de la diapositive :**
    Faites correspondre la taille de la diapositive de la présentation auxiliaire à celle de la source.
    
-   ```python
+```python
 diapositive = présentation.slides[0]
 aux_presentation.slide_size.set_size(
     présentation.slide_size.type,
@@ -108,7 +108,7 @@ aux_presentation.slide_size.set_size(
 4. **Clone and Modify Slides:**
    Clone a specific slide to the new presentation.
 
-   ```python
+```python
 # Clone the first slide from original to auxiliary presentation
 aux_presentation.slides.insert_clone(0, slide)
 

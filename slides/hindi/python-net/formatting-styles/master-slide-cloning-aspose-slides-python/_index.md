@@ -77,7 +77,7 @@ presentation = slides.Presentation()
 1. **स्रोत प्रस्तुति लोड करें:**
    अपनी मूल प्रस्तुति फ़ाइल को लोड करके उसके गुणों और विषय-वस्तु तक पहुँचें।
    
-   ```python
+```python
 डेटा_निर्देशिका = "आपका_दस्तावेज़_निर्देशिका/"
 आउट_डायरेक्टरी = "आपका_आउटपुट_डायरेक्टरी/"
 
@@ -89,7 +89,7 @@ presentation = slides.Presentation()
 2. **Create an Auxiliary Presentation:**
    This is where you'll clone your slides.
 
-   ```python
+```python
 with slides.Presentation() as aux_presentation:
     ...
 ```
@@ -97,7 +97,7 @@ with slides.Presentation() as aux_presentation:
 3. **स्लाइड का आकार सेट करें:**
    सहायक प्रस्तुति के स्लाइड आकार का मिलान स्रोत के स्लाइड आकार से करें।
    
-   ```python
+```python
 स्लाइड = प्रस्तुति.स्लाइड्स[0]
 aux_presentation.स्लाइड_साइज़.सेट_साइज़(
     प्रस्तुति.स्लाइड_आकार.प्रकार,
@@ -108,7 +108,7 @@ aux_presentation.स्लाइड_साइज़.सेट_साइज़(
 4. **Clone and Modify Slides:**
    Clone a specific slide to the new presentation.
 
-   ```python
+```python
 # Clone the first slide from original to auxiliary presentation
 aux_presentation.slides.insert_clone(0, slide)
 

@@ -85,7 +85,7 @@ ze slajdami.Prezentacja(katalog_dokumentów + "wykresy_z_zewnętrznym_skoroszyte
 2. **Dostęp do slajdów i wykresów**
    Przejrzyj strukturę prezentacji, aby zidentyfikować konkretny wykres.
 
-    ```python
+```python
 slajd = pres.slides[0]
 chart = slide.shapes[0] # Zakładając, że pierwszy kształt jest wykresem
 ```
@@ -93,7 +93,7 @@ chart = slide.shapes[0] # Zakładając, że pierwszy kształt jest wykresem
 3. **Retrieve Data Source Type**
    Check if the chart uses an external workbook as its data source and retrieve relevant details.
 
-    ```python
+```python
 source_type = chart.chart_data.data_source_type
 
 if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
@@ -104,7 +104,7 @@ if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
 4. **Zapisz zmiany**
    Po pobraniu niezbędnych danych zapisz prezentację.
 
-    ```python
+```python
 output_directory = "TWÓJ_KATALOG_WYJŚCIOWY/"
 pres.save(katalog_wyjściowy + "właściwość_typu_źródła_danych_wykresów_dodana_out.pptx", slajdy.export.SaveFormat.PPTX)
 ```

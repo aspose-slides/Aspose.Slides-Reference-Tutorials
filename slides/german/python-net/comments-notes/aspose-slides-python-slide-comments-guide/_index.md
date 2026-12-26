@@ -79,6 +79,7 @@ Legen Sie fest, wer den Kommentar hinzufügt und wo er auf der Folie angezeigt w
 ```python
 # Einen Kommentarautor hinzufügen
 author = presentation.comment_authors.add_author("Jawad\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

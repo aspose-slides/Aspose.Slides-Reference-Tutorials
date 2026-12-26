@@ -103,6 +103,7 @@ public class SlideInitialization {
    ```java
    // 指定された読み込みオプションでプレゼンテーションファイルを開く
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -92,6 +92,7 @@ pdfOptions.EmbedFullFonts = true; // Yazı tiplerinin PDF'ye gömülmesini sağl
 ```csharp
 // Sunumu OLE verileriyle PDF olarak kaydedin.
 presentation.Save(outFilePath + "ExportedPresentation.pdf\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

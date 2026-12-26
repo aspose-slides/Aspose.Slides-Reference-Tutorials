@@ -114,6 +114,7 @@ Ez határozza meg az emojik Unicode tartományát.
 ##### 2. lépés: Tartalék szabály létrehozása
 ```csharp
 string[] fontNamesEmoji = { "Segoe UI Emoji, Segoe UI Symbol\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

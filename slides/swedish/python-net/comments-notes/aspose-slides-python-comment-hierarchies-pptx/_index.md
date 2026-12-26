@@ -56,7 +56,7 @@ Efter att du har installerat biblioteket kan du få en tillfällig licens för a
 - Besök [Asposes sida om tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - Fyll i ansökningsblanketten och få din licensfil.
 - Använd licensen i ditt skript enligt följande:
-  ```python
+```python
 importera aspose.slides som bilder
 
 # Ladda licensen

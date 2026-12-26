@@ -59,7 +59,7 @@ Python용 Aspose.Slides를 살펴보기 전에 필수 구성 요소를 살펴보
 1. **프레젠테이션 로드**:
    ActiveX 컨트롤이 포함된 PowerPoint 프레젠테이션을 로드하여 시작하세요.
 
-   ```python
+```python
 def change_textbox_and_image():
     프레젠테이션으로 slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm")을 사용합니다.
         슬라이드 = 프레젠테이션.슬라이드[0]
@@ -67,7 +67,7 @@ def change_textbox_and_image():
 2. **Access the TextBox Control**:
    Access the specific control you intend to modify.
 
-   ```python
+```python
         control = slide.controls[0]
         if control.name == "TextBox1" and control.properties is not None:
             new_text = "Changed text"
@@ -79,7 +79,7 @@ def change_textbox_and_image():
 3. **대체 이미지 만들기**:
    ActiveX 활성화 중에 원본 콘텐츠를 대체할 이미지를 생성합니다.
 
-   ```python
+```python
             import aspose.pydrawing as drawing
 
             # 지정된 치수로 이미지 생성
@@ -103,7 +103,7 @@ def change_textbox_and_image():
 4. **Add the Image to Presentation**:
    Finally, add this image as a substitute for the ActiveX control.
 
-   ```python
+```python
                 # Add the created image to presentation images
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
@@ -115,7 +115,7 @@ def change_textbox_and_image():
 1. **프레젠테이션 로드**:
    이전과 마찬가지로 PowerPoint 파일을 로드하여 시작합니다.
 
-   ```python
+```python
 def change_button_caption_and_image():
     프레젠테이션으로 slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm")을 사용합니다.
         슬라이드 = 프레젠테이션.슬라이드[0]
@@ -123,7 +123,7 @@ def change_button_caption_and_image():
 2. **Access the Button Control**:
    Identify and modify the button control's caption.
 
-   ```python
+```python
         control = slide.controls[1]
         if control.name == "CommandButton1" and control.properties is not None:
             new_caption = "MessageBox"
@@ -133,7 +133,7 @@ def change_button_caption_and_image():
 3. **대체 이미지 만들기**:
    시각적으로 대체할 이미지를 생성합니다.
 
-   ```python
+```python
             # 버튼 크기에 대한 비트맵을 만듭니다.
             image = drawing.Bitmap(int(control.frame.width), int(control.frame.height))
             with drawing.Graphics.from_image(image) as graphics:
@@ -156,7 +156,7 @@ def change_button_caption_and_image():
 4. **Add the Image to Presentation**:
    Save the newly created image in your presentation.
 
-   ```python
+```python
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
 ### 기능: ActiveX 컨트롤을 아래로 이동하고 프레젠테이션 저장
@@ -167,7 +167,7 @@ def change_button_caption_and_image():
 1. **프레젠테이션 로드**:
    편집을 위해 PowerPoint 문서를 엽니다.
 
-   ```python
+```python
 def move_active_x_controls_and_save():
     프레젠테이션으로 slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm")을 사용합니다.
         슬라이드 = 프레젠테이션.슬라이드[0]
@@ -175,7 +175,7 @@ def move_active_x_controls_and_save():
 2. **Reposition Controls**:
    Iterate through controls to adjust their positions.
 
-   ```python
+```python
         for ctl in slide.controls:
             frame = ctl.frame
             # Move each control down by 100 points on the y-axis

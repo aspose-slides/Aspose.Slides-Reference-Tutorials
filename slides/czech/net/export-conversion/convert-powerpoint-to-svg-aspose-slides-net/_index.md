@@ -98,6 +98,7 @@ Vytvořte souborový proud pro zápis obsahu snímku do souboru SVG:
 
 ```csharp
 using (FileStream svgStream = new FileStream(dataDir + "/pptxFileName.svg\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

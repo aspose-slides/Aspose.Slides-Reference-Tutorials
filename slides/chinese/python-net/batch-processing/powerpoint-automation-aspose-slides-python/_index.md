@@ -68,7 +68,7 @@ with slides.Presentation() as presentation:
 #### 实施步骤
 1. **定义文档路径**
    
-   ```python
+```python
 document_path =“您的文档目录/welcome-to-powerpoint.pptx”
 ```
 
@@ -76,7 +76,7 @@ document_path =“您的文档目录/welcome-to-powerpoint.pptx”
    
    Use a context manager to ensure resources are managed efficiently:
 
-   ```python
+```python
 with slides.Presentation(document_path) as presentation:
     # Proceed to manipulate slides
 ```
@@ -85,7 +85,7 @@ with slides.Presentation(document_path) as presentation:
    
    使用索引访问幻灯片，第一张幻灯片从零开始：
 
-   ```python
+```python
 幻灯片 = 演示文稿.幻灯片[0]
 返回幻灯片#幻灯片对象现在可以用于进一步的操作
 ```
@@ -98,7 +98,7 @@ Creating a new PowerPoint presentation allows you to start with a fresh file and
 #### Implementation Steps
 1. **Define Output Path**
    
-   ```python
+```python
 output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
 ```
 
@@ -106,7 +106,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
    
    使用 `Presentation` 类来创建一个新的演示实例：
 
-   ```python
+```python
 使用 slides.Presentation() 作为演示：
     # 在此处添加幻灯片或内容
 ```
@@ -115,7 +115,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
    
    Utilize predefined layouts for adding blank slides:
 
-   ```python
+```python
 blank_slide_layout = presentation.layout_slides.get_by_type(slides.SlideLayoutType.BLANK)
 presentation.slides.add_empty_slide(blank_slide_layout)
 ```
@@ -124,7 +124,7 @@ presentation.slides.add_empty_slide(blank_slide_layout)
    
    将新演示文稿保存到所需位置：
 
-   ```python
+```python
 演示文稿.保存（输出路径，幻灯片导出.保存格式.PPTX）
 ```
 
@@ -136,7 +136,7 @@ Adding text to a slide is crucial for delivering content effectively in presenta
 #### Implementation Steps
 1. **Define Input and Output Paths**
    
-   ```python
+```python
 input_path = "YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx"
 output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
 ```
@@ -145,7 +145,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
    
    使用上下文管理器进行有效的资源处理：
 
-   ```python
+```python
 使用 slides.Presentation(input_path) 作为演示：
     幻灯片 = 演示文稿.幻灯片[0]
 ```
@@ -154,7 +154,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
    
    Add and configure a text box shape:
 
-   ```python
+```python
 text_box = slide.shapes.add_auto_shape(slides.ShapeType.RECTANGLE, 100, 50, 300, 150)
 text_frame = text_box.text_frame
 text_frame.text = "Hello, Aspose.Slides!"
@@ -164,7 +164,7 @@ text_frame.text = "Hello, Aspose.Slides!"
    
    将更改保存到新文件：
 
-   ```python
+```python
 演示文稿.保存（输出路径，幻灯片导出.保存格式.PPTX）
 ```
 

@@ -98,6 +98,7 @@ Presentation pres = new Presentation(dataDir + "/presentation.pptx");
 
 ```csharp
 using (FileStream svgStream = new FileStream(dataDir + "/pptxFileName.svg\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

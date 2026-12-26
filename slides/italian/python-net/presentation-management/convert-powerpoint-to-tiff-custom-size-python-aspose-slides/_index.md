@@ -104,6 +104,7 @@ Infine, salva la presentazione come file TIFF:
 ```python
         # Specificare la directory di output e il nome del file
         pres.save("YOUR_OUTPUT_DIRECTORY/convert_to_tiff_custom_size_out.tiff\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

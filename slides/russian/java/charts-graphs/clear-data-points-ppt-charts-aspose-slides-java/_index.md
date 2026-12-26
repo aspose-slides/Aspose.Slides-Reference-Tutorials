@@ -145,7 +145,7 @@ Aspose.Slides for Java — это полнофункциональный API, п
 ### Пошаговая реализация
 
 1. **Загрузить презентацию** – создайте экземпляр `Presentation`, указывающий на ваш исходный файл.  
-   ```xml
+```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -155,12 +155,12 @@ Aspose.Slides for Java — это полнофункциональный API, п
 ```
 
 2. **Получить слайд и диаграмму** – извлеките слайд (обычно индекс 0) и приведите первую форму к типу `IChart`.  
-   ```gradle
+```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
 3. **Перебрать целевую серию** – выберите серию, которую хотите очистить (например, `chart.getChartData().getSeries().get_Item(0)`) и пройдитесь по её точкам данных, установив оба значения ячеек X и Y в `null`.  
-   ```java
+```java
 import com.aspose.slides.*;
 
 public class ChartManipulation {

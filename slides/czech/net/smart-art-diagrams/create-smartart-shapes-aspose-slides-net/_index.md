@@ -97,6 +97,7 @@ Začneme nastavením adresáře, vytvořením prezentačního objektu a následn
    Nakonec uložte prezentaci do požadovaného adresáře:
    ```csharp
    pres.Save(dataDir + "SimpleSmartArt_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

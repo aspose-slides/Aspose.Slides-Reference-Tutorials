@@ -89,6 +89,7 @@ Son olarak sununuzu istediğiniz yere kaydedin:
 # Sunumu belirtilen çıktı dizinine kaydedin.
 pres.save(
     "YOUR_OUTPUT_DIRECTORY/charts_font_properties_for_chart_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

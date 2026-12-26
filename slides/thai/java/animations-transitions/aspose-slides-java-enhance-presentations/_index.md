@@ -128,7 +128,7 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 1. **Install the library** – ใช้ Maven หรือ Gradle, หรือดาวน์โหลดโดยตรงจาก [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/)  
 2. **License acquisition** – เริ่มต้นด้วยการทดลองใช้ฟรีจาก [Temporary License](https://purchase.aspose.com/temporary-license/) แล้วอัปเกรดเป็นใบอนุญาตเต็มที่ [Purchase Aspose.Slides](https://purchase.aspose.com/buy) สำหรับการใช้งานในสภาพแวดล้อมการผลิต  
 3. **Basic initialization** – สร้างอ็อบเจกต์ `Presentation` ใหม่และโหลดหรือสร้างสไลด์ตามต้องการ  
-   ```java
+```java
 import com.aspose.slides.*;
 
 Presentation pres = new Presentation();

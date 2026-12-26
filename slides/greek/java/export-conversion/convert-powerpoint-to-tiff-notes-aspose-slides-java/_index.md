@@ -111,6 +111,7 @@ opts.setSlidesLayoutOptions(notesOptions);
 try {
     // Αποθηκεύστε την παρουσίαση σε μορφή TIFF με προσαρμοσμένες επιλογές
     pres.save(dir + "TestNotes_out.tiff\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

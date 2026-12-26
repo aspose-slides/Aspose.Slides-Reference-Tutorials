@@ -71,7 +71,7 @@ license.set_license("path_to_your_license.lic")
 2. **Загрузите вашу презентацию**:
    Укажите путь к вашему документу и выходным файлам.
    
-   ```python
+```python
 document_path = 'ВАШ_КАТАЛОГ_ДОКУМЕНТОВ/welcome-to-powerpoint.pptx'
 output_path = 'ВАШ_ВЫХОДНОЙ_КАТАЛОГ/layout_slide_size_scale_out.pptx'
 ```

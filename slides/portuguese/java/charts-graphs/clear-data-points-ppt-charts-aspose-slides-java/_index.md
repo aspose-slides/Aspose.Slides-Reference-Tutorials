@@ -145,7 +145,7 @@ Para limpar pontos de dados de gráfico, abra o PPTX com `new Presentation("inpu
 ### Implementação passo a passo
 
 1. **Carregar a apresentação** – crie uma instância `Presentation` apontando para seu arquivo de origem.  
-   ```xml
+```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -155,12 +155,12 @@ Para limpar pontos de dados de gráfico, abra o PPTX com `new Presentation("inpu
 ```
 
 2. **Acessar o slide e o gráfico** – recupere o slide (geralmente índice 0) e faça cast do primeiro shape para `IChart`.  
-   ```gradle
+```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
 3. **Iterar através da série alvo** – selecione a série que deseja limpar (por exemplo, `chart.getChartData().getSeries().get_Item(0)`) e itere seus pontos de dados, definindo ambos os valores de célula X e Y como `null`.  
-   ```java
+```java
 import com.aspose.slides.*;
 
 public class ChartManipulation {

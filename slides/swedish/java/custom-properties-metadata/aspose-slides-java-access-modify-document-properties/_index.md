@@ -110,7 +110,7 @@ Att justera booleska egenskaper är avgörande för att bibehålla presentatione
 
 2. **Ändra booleska egenskaper**
    - Ändra dokumentinställningar som `setLinksUpToDate`.
-   ```java
+```java
 dokumentEgenskaper.setLänkarUppTillDatum(true);
 ``` 
 

@@ -145,7 +145,7 @@ Pro vymazání datových bodů v grafu otevřete PPTX pomocí `new Presentation(
 ### Krok za krokem implementace
 
 1. **Načtěte prezentaci** – vytvořte instanci `Presentation`, která ukazuje na váš zdrojový soubor.  
-   ```xml
+```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -155,12 +155,12 @@ Pro vymazání datových bodů v grafu otevřete PPTX pomocí `new Presentation(
 ```
 
 2. **Přístup k snímku a grafu** – získejte snímek (obvykle index 0) a přetypujte první tvar na `IChart`.  
-   ```gradle
+```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
 3. **Iterujte cílovou sérii** – vyberte sérii, kterou chcete vymazat (např. `chart.getChartData().getSeries().get_Item(0)`) a projděte její datové body, přičemž nastavíte buňky X i Y na `null`.  
-   ```java
+```java
 import com.aspose.slides.*;
 
 public class ChartManipulation {

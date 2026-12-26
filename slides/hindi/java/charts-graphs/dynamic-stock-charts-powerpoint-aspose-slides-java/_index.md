@@ -336,7 +336,7 @@ X‑axis की श्रेणियों (जैसे तिथियों)
     for (IChartSeries ser : chart.getChartData().getSeries()) {
         ser.getLabels().getDefaultDataLabelFormat().setShowValue(true);
     }
-    ```
+```
 
 ### अप/डाउन बार्स के फ़िल कलर सेट करें
 #### अवलोकन
@@ -356,7 +356,7 @@ X‑axis की श्रेणियों (जैसे तिथियों)
             ser.getFormat().getFill().getSolidFillColor().setColor(Color.DARKSEAGREEN); // Down bars in dark sea green
         }
     }
-    ```
+```
 
 ### PowerPoint फ़ाइल को सहेजें
 #### अवलोकन
@@ -368,7 +368,7 @@ X‑axis की श्रेणियों (जैसे तिथियों)
 
 ```java
     pres.save("Add_Stock_Chart.pptx", com.aspose.slides.SaveFormat.Pptx);
-    ```
+```
 
 ## सामान्य समस्याएँ और ट्रबलशूटिंग
 

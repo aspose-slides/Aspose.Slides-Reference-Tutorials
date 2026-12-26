@@ -128,6 +128,7 @@ Met deze functie kunt u een lege dia maken en deze aan uw presentatie toevoegen.
    Zorg ervoor dat uw wijzigingen zijn opgeslagen:
    ```csharp
    pres.Save(dataDir + "/ModifiedPresentation.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

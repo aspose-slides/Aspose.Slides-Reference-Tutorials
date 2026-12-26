@@ -84,7 +84,7 @@ class PresentationWithSlides:
 
 2. **تحديد وظيفة البحث عن الشكل**
    إنشاء وظيفة للبحث عن الأشكال باستخدام نص بديل محدد:
-   ```python
+```python
 def find_shape(الشريحة، النص البديل):
     """
     ابحث عن شكل باستخدام النص البديل المحدد.
@@ -104,7 +104,7 @@ def find_shape(الشريحة، النص البديل):
 
 3. **Locate a Shape within a Slide**
    Implement a function to locate and print details of the shape:
-   ```python
+```python
 def find_shape_in_slide(presentation_path, slide_index=0):
     """
     Locate a shape within a specified slide of a presentation.

@@ -95,6 +95,7 @@ shape.set_geometry_path(path)
 ```python
 # Speichern Sie die aktualisierte Präsentation in einem Ausgabeverzeichnis
 pres.save("YOUR_OUTPUT_DIRECTORY/shapes_geometry_path_remove_at_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

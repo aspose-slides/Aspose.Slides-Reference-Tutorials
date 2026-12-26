@@ -77,7 +77,7 @@ presentation = slides.Presentation()
 1. **Φόρτωση της παρουσίασης πηγής:**
    Φορτώστε το αρχικό αρχείο παρουσίασης για να αποκτήσετε πρόσβαση στις ιδιότητες και το περιεχόμενό του.
    
-   ```python
+```python
 data_dir = "Ο ΚΑΤΑΛΟΓΟΣ_ΕΓΓΡΑΦΩΝ_ΣΑΣ/"
 out_dir = "ΚΑΤΑΛΟΓΟΣ_ΕΞΟΔΩΝ_ΣΑΣ/"
 
@@ -89,7 +89,7 @@ out_dir = "ΚΑΤΑΛΟΓΟΣ_ΕΞΟΔΩΝ_ΣΑΣ/"
 2. **Create an Auxiliary Presentation:**
    This is where you'll clone your slides.
 
-   ```python
+```python
 with slides.Presentation() as aux_presentation:
     ...
 ```
@@ -97,7 +97,7 @@ with slides.Presentation() as aux_presentation:
 3. **Ορισμός μεγέθους διαφάνειας:**
    Αντιστοιχίστε το μέγεθος της διαφάνειας της βοηθητικής παρουσίασης με αυτό της πηγής.
    
-   ```python
+```python
 διαφάνεια = παρουσίαση.slides[0]
 aux_presentation.slide_size.set_size(
     παρουσίαση.μέγεθος_διαφάνειας.τύπος,
@@ -108,7 +108,7 @@ aux_presentation.slide_size.set_size(
 4. **Clone and Modify Slides:**
    Clone a specific slide to the new presentation.
 
-   ```python
+```python
 # Clone the first slide from original to auxiliary presentation
 aux_presentation.slides.insert_clone(0, slide)
 

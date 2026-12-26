@@ -59,7 +59,7 @@
 1. **Загрузить презентацию**:
    Начните с загрузки презентации PowerPoint, содержащей элементы управления ActiveX.
 
-   ```python
+```python
 определение change_textbox_and_image():
     с slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") в качестве презентации:
         слайд = презентация.слайды[0]
@@ -67,7 +67,7 @@
 2. **Access the TextBox Control**:
    Access the specific control you intend to modify.
 
-   ```python
+```python
         control = slide.controls[0]
         if control.name == "TextBox1" and control.properties is not None:
             new_text = "Changed text"
@@ -79,7 +79,7 @@
 3. **Создать заменяющее изображение**:
    Создайте изображение для замены исходного содержимого во время активации ActiveX.
 
-   ```python
+```python
             import aspose.pydrawing as drawing
 
             # Создать изображение с указанными размерами
@@ -103,7 +103,7 @@
 4. **Add the Image to Presentation**:
    Finally, add this image as a substitute for the ActiveX control.
 
-   ```python
+```python
                 # Add the created image to presentation images
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
@@ -115,7 +115,7 @@
 1. **Загрузить презентацию**:
    Как и прежде, начните с загрузки файла PowerPoint.
 
-   ```python
+```python
 определение изменения_подписи_кнопки_и_изображения():
     с slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") в качестве презентации:
         слайд = презентация.слайды[0]
@@ -123,7 +123,7 @@
 2. **Access the Button Control**:
    Identify and modify the button control's caption.
 
-   ```python
+```python
         control = slide.controls[1]
         if control.name == "CommandButton1" and control.properties is not None:
             new_caption = "MessageBox"
@@ -133,7 +133,7 @@
 3. **Создать заменяющее изображение**:
    Создайте изображение для визуальной замены.
 
-   ```python
+```python
             # Создайте растровое изображение для размеров кнопки.
             image = drawing.Bitmap(int(control.frame.width), int(control.frame.height))
             with drawing.Graphics.from_image(image) as graphics:
@@ -156,7 +156,7 @@
 4. **Add the Image to Presentation**:
    Save the newly created image in your presentation.
 
-   ```python
+```python
                 control.substitute_picture_format.picture.image = presentation.images.add_image(image)
 ```
 ### Функция: Переместить элементы управления ActiveX вниз и сохранить презентацию
@@ -167,7 +167,7 @@
 1. **Загрузить презентацию**:
    Откройте документ PowerPoint для редактирования.
 
-   ```python
+```python
 определение move_active_x_controls_and_save():
     с slides.Presentation("YOUR_DOCUMENT_DIRECTORY/activex_master.pptm") в качестве презентации:
         слайд = презентация.слайды[0]
@@ -175,7 +175,7 @@
 2. **Reposition Controls**:
    Iterate through controls to adjust their positions.
 
-   ```python
+```python
         for ctl in slide.controls:
             frame = ctl.frame
             # Move each control down by 100 points on the y-axis

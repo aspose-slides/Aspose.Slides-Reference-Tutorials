@@ -89,13 +89,13 @@ Questo passaggio garantisce che tutti i componenti siano allineati e visualizzat
 Comprendere i valori degli assi è fondamentale per la rappresentazione dei dati. Ecco come recuperarli:
 1. **Ottieni i valori dell'asse verticale:**
    Recupera i valori massimo e minimo dall'asse verticale.
-   ```csharp
+```csharp
 doppio maxValue = chart.Axes.VerticalAxis.ActualMaxValue;
 doppio minValue = chart.Axes.VerticalAxis.ActualMinValue;
 ```
 2. **Get Horizontal Axis Scales:**
    Obtain major and minor unit scales for horizontal axis adjustment.
-   ```csharp
+```csharp
 double majorUnit = chart.Axes.HorizontalAxis.ActualMajorUnit;
 double minorUnit = chart.Axes.HorizontalAxis.ActualMinorUnit;
 ```

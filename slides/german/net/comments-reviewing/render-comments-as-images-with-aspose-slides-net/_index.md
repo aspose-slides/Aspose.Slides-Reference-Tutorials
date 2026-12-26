@@ -101,6 +101,7 @@ Rendern Sie nun die Folie mit Kommentaren in ein Bildformat.
 
 ```csharp
 string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

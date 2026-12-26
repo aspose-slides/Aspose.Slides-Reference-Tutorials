@@ -84,7 +84,7 @@ Nosso objetivo é encontrar formas específicas em um slide com base em seu atri
 
 2. **Defina a função de pesquisa de formas**
    Crie uma função para procurar formas com texto alternativo específico:
-   ```python
+```python
 def find_shape(slide, alt_text):
     """
     Procure uma forma com o texto alternativo fornecido.
@@ -104,7 +104,7 @@ def find_shape(slide, alt_text):
 
 3. **Locate a Shape within a Slide**
    Implement a function to locate and print details of the shape:
-   ```python
+```python
 def find_shape_in_slide(presentation_path, slide_index=0):
     """
     Locate a shape within a specified slide of a presentation.

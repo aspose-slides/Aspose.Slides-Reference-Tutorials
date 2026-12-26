@@ -71,7 +71,7 @@ Pour garantir que votre contenu s'adapte à des dimensions spécifiques sans mod
 2. **Chargez votre présentation**:
    Spécifiez le chemin d’accès à votre document et aux fichiers de sortie.
    
-   ```python
+```python
 document_path = 'VOTRE_RÉPERTOIRES_DE_DOCUMENTS/bienvenue-sur-powerpoint.pptx'
 output_path = 'VOTRE_RÉPERTOIRE_DE_SORTIE/layout_slide_size_scale_out.pptx'
 ```

@@ -149,6 +149,7 @@ shape.getTextFrame().getParagraphs().get_Item(0).getPortions().get_Item(0).getFi
 
 // Enregistrer la présentation
 pres.save("output.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

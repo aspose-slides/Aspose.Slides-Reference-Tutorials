@@ -60,7 +60,7 @@ OLE karelerinin sayısını anlamak, içeriği etkili bir şekilde yönetmenize 
 ##### Uygulama Adımları
 1. **Aspose.Slides'ı içe aktar**: Kütüphanenin içe aktarıldığından emin olun.
 2. **Fonksiyonu tanımlayın**:
-   ```python
+```python
 def get_ole_object_frame_count(slayt_koleksiyon):
     ole_frames_count, boş_ole_frames_count = 0, 0
     
@@ -92,7 +92,7 @@ Streamline your presentation by deleting all embedded binaries upon loading the 
 ##### Implementation Steps
 1. **Set Load Options**:
    Configure load options to delete binaries automatically.
-   ```python
+```python
 def delete_embedded_binary_objects():
     load_options = slides.LoadOptions()
     load_options.delete_embedded_binary_objects = True

@@ -125,6 +125,7 @@ Parcourez chaque point de réglage, en montrant comment récupérer et potentiel
 foreach (var adj in shape.Adjustments)
 {
     // Exemple : Console.WriteLine("\ Le type du point {0} est \"{1}\"\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

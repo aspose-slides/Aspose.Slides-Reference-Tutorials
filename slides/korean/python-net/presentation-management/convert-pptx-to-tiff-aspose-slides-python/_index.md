@@ -85,6 +85,7 @@ Aspose를 사용하여 프레젠테이션을 TIFF 형식으로 변환하고 저�
 
 ```python
 presentation.save(output_directory + "convert_to_tiff_out.tiff\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

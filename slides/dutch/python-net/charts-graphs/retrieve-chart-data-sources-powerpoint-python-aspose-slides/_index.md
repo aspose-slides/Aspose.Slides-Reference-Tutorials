@@ -85,7 +85,7 @@ met slides.Presentation(document_directory + "charts_with_external_workbook.pptx
 2. **Toegang tot dia en grafiek**
    Navigeer door de structuur van uw presentatie om de specifieke grafiek te identificeren.
 
-    ```python
+```python
 dia = pres.slides[0]
 grafiek = slide.shapes[0] # Ervan uitgaande dat de eerste vorm een grafiek is
 ```
@@ -93,7 +93,7 @@ grafiek = slide.shapes[0] # Ervan uitgaande dat de eerste vorm een grafiek is
 3. **Retrieve Data Source Type**
    Check if the chart uses an external workbook as its data source and retrieve relevant details.
 
-    ```python
+```python
 source_type = chart.chart_data.data_source_type
 
 if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
@@ -104,7 +104,7 @@ if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
 4. **Sla uw wijzigingen op**
    Nadat u de benodigde gegevens hebt opgehaald, slaat u uw presentatie op.
 
-    ```python
+```python
 output_directory = "UW_UITVOERMAP/"
 pres.save(uitvoermap + "charts_data_source_type_property_added_out.pptx", slides.export.SaveFormat.PPTX)
 ```

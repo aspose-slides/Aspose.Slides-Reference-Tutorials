@@ -98,6 +98,7 @@ Créez un flux de fichiers pour écrire le contenu de la diapositive dans un fic
 
 ```csharp
 using (FileStream svgStream = new FileStream(dataDir + "/pptxFileName.svg\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

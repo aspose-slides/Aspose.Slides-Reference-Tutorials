@@ -83,6 +83,7 @@ Přečtěte si binární obsah souboru, který chcete vložit. To zahrnuje otev�
 
 ```python
 test_zip_path = os.path.join("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

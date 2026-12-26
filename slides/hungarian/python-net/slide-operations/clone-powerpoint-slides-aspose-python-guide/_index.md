@@ -99,7 +99,7 @@ Ez a funkció lehetővé teszi, hogy egy PowerPoint-fájlból lemásoljon egy di
    
    Használd a `insert_clone` módszer egy adott diának a forrásbemutatóból a célbemutató kívánt pozíciójába való másolására:
    
-   ```python
+```python
 def insert_cloned_slide(cél, forrás, index):
     dia_gyűjtemény = cél.diák
     # Szúrja be a forrás második diáját a cél 1. indexébe

@@ -56,7 +56,7 @@ Kütüphaneyi yükledikten sonra, tüm özellikleri kısıtlama olmaksızın kul
 - Ziyaret etmek [Aspose'nin Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/).
 - Talep formunu doldurun ve lisans dosyanızı alın.
 - Lisansı betiğinize aşağıdaki şekilde uygulayın:
-  ```python
+```python
 aspose.slides'ı slaytlar olarak içe aktar
 
 # Lisansı yükle

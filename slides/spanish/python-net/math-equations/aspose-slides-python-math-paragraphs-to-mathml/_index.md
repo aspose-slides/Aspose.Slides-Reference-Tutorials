@@ -137,6 +137,7 @@ Por último, escribe el párrafo matemático en un archivo MathML:
 ```python
 # Escribe la salida en un archivo MathML
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

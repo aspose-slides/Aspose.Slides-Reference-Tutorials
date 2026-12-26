@@ -101,6 +101,7 @@ using (Presentation pres = new Presentation())
 
     // Speichern der Präsentation in einer Datei
     pres.Save("output.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

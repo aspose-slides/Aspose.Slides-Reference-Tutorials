@@ -191,6 +191,7 @@ categoryIndex++;
 Cuối cùng, lưu bài thuyết trình của bạn vào một thư mục được chỉ định:
 ```csharp
 pres.Save(dataDir + "chart.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

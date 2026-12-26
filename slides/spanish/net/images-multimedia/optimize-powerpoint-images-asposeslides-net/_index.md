@@ -82,6 +82,7 @@ Esta función le permite comprimir imágenes dentro de una presentación de Powe
 - Comience cargando su archivo de PowerPoint en Aspose.Slides `Presentation` objeto.
 ```csharp
 string presentationName = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

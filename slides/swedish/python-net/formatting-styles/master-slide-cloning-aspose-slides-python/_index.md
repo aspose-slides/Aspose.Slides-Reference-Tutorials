@@ -77,7 +77,7 @@ Den här funktionen låter dig matcha bilddimensionerna i en klonad presentation
 1. **Ladda källpresentationen:**
    Ladda din ursprungliga presentationsfil för att komma åt dess egenskaper och innehåll.
    
-   ```python
+```python
 data_dir = "DIN_DOKUMENTKATALOG/"
 utkatalog = "DIN_UTKÖRKATALOG/"
 
@@ -89,7 +89,7 @@ med slides.Presentation(data_dir + "welcome-to-powerpoint.pptx") som presentatio
 2. **Create an Auxiliary Presentation:**
    This is where you'll clone your slides.
 
-   ```python
+```python
 with slides.Presentation() as aux_presentation:
     ...
 ```
@@ -97,7 +97,7 @@ with slides.Presentation() as aux_presentation:
 3. **Ställ in bildstorlek:**
    Matcha bildstorleken på hjälppresentationen med källbilden.
    
-   ```python
+```python
 slide = presentation.slides[0]
 aux_presentation.slide_size.set_size(
     presentation.bildstorlek.typ,
@@ -108,7 +108,7 @@ aux_presentation.slide_size.set_size(
 4. **Clone and Modify Slides:**
    Clone a specific slide to the new presentation.
 
-   ```python
+```python
 # Clone the first slide from original to auxiliary presentation
 aux_presentation.slides.insert_clone(0, slide)
 

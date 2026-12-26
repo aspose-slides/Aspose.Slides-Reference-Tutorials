@@ -104,6 +104,7 @@ Cuối cùng, lưu bài thuyết trình của bạn dưới dạng tệp TIFF:
 ```python
         # Chỉ định thư mục đầu ra và tên tệp
         pres.save("YOUR_OUTPUT_DIRECTORY/convert_to_tiff_custom_size_out.tiff\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

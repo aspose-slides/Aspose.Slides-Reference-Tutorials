@@ -101,6 +101,7 @@ using (Presentation pres = new Presentation())
 
     // Uložit prezentaci do souboru
     pres.Save("output.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

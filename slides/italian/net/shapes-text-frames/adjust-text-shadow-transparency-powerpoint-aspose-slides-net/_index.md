@@ -82,6 +82,7 @@ Questa funzione consente di regolare l'opacità di un effetto ombra applicato al
 Carica il file PowerPoint utilizzando Aspose.Slides per .NET.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

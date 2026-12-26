@@ -84,7 +84,7 @@ class PresentationWithSlides:
 
 2. **定義形狀搜尋函數**
    建立一個函數來搜尋具有特定替代文字的形狀：
-   ```python
+```python
 def find_shape（投影片，alt_text）：
     “””
     搜尋具有給定替代文字的形狀。
@@ -104,7 +104,7 @@ def find_shape（投影片，alt_text）：
 
 3. **Locate a Shape within a Slide**
    Implement a function to locate and print details of the shape:
-   ```python
+```python
 def find_shape_in_slide(presentation_path, slide_index=0):
     """
     Locate a shape within a specified slide of a presentation.

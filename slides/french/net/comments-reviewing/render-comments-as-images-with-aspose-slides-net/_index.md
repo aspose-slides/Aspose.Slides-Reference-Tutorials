@@ -101,6 +101,7 @@ Maintenant, convertissez la diapositive avec les commentaires dans un format dâ€
 
 ```csharp
 string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

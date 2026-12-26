@@ -147,7 +147,7 @@ Aspose.Slides for Java एक पूर्ण‑फ़ीचर API है ज�
 ### चरण‑दर‑चरण कार्यान्वयन
 
 1. **प्रेजेंटेशन लोड करें** – अपने स्रोत फ़ाइल की ओर इशारा करने वाला `Presentation` इंस्टेंस बनाएं।  
-   ```xml
+```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -157,12 +157,12 @@ Aspose.Slides for Java एक पूर्ण‑फ़ीचर API है ज�
 ```
 
 2. **स्लाइड और चार्ट तक पहुँचें** – स्लाइड प्राप्त करें (आमतौर पर इंडेक्स 0) और पहले शेप को `IChart` में कास्ट करें।  
-   ```gradle
+```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
 3. **लक्ष्य सीरीज़ पर इटररेट करें** – वह सीरीज़ चुनें जिसे आप साफ़ करना चाहते हैं (उदा., `chart.getChartData().getSeries().get_Item(0)`) और उसके डेटा पॉइंट्स पर लूप चलाएँ, दोनों X और Y सेल वैल्यू को `null` सेट करें।  
-   ```java
+```java
 import com.aspose.slides.*;
 
 public class ChartManipulation {

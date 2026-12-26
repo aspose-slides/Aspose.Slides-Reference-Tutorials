@@ -125,6 +125,7 @@ dynamic shape = pres.Slides[0].Shapes[0];
 foreach (var adj in shape.Adjustments)
 {
     // Παράδειγμα: Console.WriteLine("\ Ο τύπος για το σημείο {0} είναι \"{1}\"\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

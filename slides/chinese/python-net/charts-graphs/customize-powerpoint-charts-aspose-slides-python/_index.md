@@ -68,7 +68,7 @@ class PresentationExample:
    
    在演示文稿幻灯片的指定位置和尺寸处添加图表。
    
-   ```python
+```python
 类PresentationExample（PresentationExample）：
     def add_chart（自身）：
         使用 slides.Presentation() 作为演示：
@@ -81,7 +81,7 @@ class PresentationExample:
    
    Adjust the font size of the legend to improve legibility.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def customize_legend(self):
         with slides.Presentation() as pres:
@@ -97,7 +97,7 @@ class PresentationExample(PresentationExample):
    
    保存更改以确保您的修改得到应用。
    
-   ```python
+```python
 类PresentationExample（PresentationExample）：
     def save_presentation（self，file_path）：
         使用 slides.Presentation() 作为演示：
@@ -120,7 +120,7 @@ Customizing the vertical axis range allows you to better control how data is dis
    
    Similar to setting up for legend customization, start by adding your chart.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def add_chart(self):
         with slides.Presentation() as pres:
@@ -133,7 +133,7 @@ class PresentationExample(PresentationExample):
    
    为垂直轴设置自定义最小值和最大值。
    
-   ```python
+```python
 类PresentationExample（PresentationExample）：
     def customize_axis（自身）：
         使用 slides.Presentation() 作为演示：
@@ -153,7 +153,7 @@ class PresentationExample(PresentationExample):
    
    Ensure your changes are stored.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def save_presentation(self, file_path):
         with slides.Presentation() as pres:

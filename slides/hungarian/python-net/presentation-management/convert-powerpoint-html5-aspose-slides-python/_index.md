@@ -53,7 +53,7 @@ setup_aspose()
 A teljes funkciók feloldásához kövesse az alábbi lépéseket:
 1. **Ideiglenes licenc letöltése**Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/).
 2. **Alkalmazd a licencet**:
-   ```python
+```python
 az aspose.slides fájlból import licenc
 
 def licenc_alkalmazás():

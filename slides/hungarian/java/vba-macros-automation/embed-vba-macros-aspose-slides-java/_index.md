@@ -107,6 +107,7 @@ import com.aspose.slides.*;
 // Standard OLE típustár-hivatkozás definiálása és hozzáadása
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

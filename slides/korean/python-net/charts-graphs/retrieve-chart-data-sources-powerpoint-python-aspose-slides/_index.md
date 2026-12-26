@@ -85,7 +85,7 @@ slides.Presentation(document_directory + "charts_with_external_workbook.pptx")�
 2. **슬라이드 및 차트 액세스**
    프레젠테이션의 구조를 탐색하여 특정 차트를 식별하세요.
 
-    ```python
+```python
 슬라이드 = 프레스.슬라이드[0]
 chart = slide.shapes[0] # 첫 번째 모양이 차트라고 가정합니다.
 ```
@@ -93,7 +93,7 @@ chart = slide.shapes[0] # 첫 번째 모양이 차트라고 가정합니다.
 3. **Retrieve Data Source Type**
    Check if the chart uses an external workbook as its data source and retrieve relevant details.
 
-    ```python
+```python
 source_type = chart.chart_data.data_source_type
 
 if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
@@ -104,7 +104,7 @@ if source_type == slides.charts.ChartDataSourceType.EXTERNAL_WORKBOOK:
 4. **변경 사항 저장**
    필요한 데이터를 가져온 후 프레젠테이션을 저장하세요.
 
-    ```python
+```python
 출력 디렉토리 = "당신의 출력 디렉토리/"
 출력 디렉토리 + "차트_데이터_소스_유형_속성_추가_아웃.pptx", 슬라이드.내보내기.저장포맷.PPTX)를 누릅니다.
 ```

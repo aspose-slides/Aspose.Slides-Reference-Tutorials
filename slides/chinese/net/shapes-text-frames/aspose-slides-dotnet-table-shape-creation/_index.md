@@ -88,6 +88,7 @@ ITable tbl = pres.Slides[0].Shapes.AddTable(50, 50, new double[] { 50, 70 }, new
 
 ```csharp
 pres.Save("YOUR_OUTPUT_DIRECTORY/CreateTable_Out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -56,7 +56,7 @@ A könyvtár telepítése után ideiglenes licencet szerezhet az összes funkci�
 - Látogatás [Az Aspose ideiglenes engedély oldala](https://purchase.aspose.com/temporary-license/).
 - Töltse ki a kéreleműrlapot, és megkapja a licencfájlt.
 - Alkalmazd a licencet a szkriptedben az alábbiak szerint:
-  ```python
+```python
 importálja az aspose.slides fájlt diákként
 
 # Töltse be a licencet

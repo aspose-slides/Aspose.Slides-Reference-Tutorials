@@ -68,7 +68,7 @@ Der Zugriff auf eine Folie über den Index ist wichtig, wenn Sie Inhalte einer b
 #### Implementierungsschritte
 1. **Dokumentpfad definieren**
    
-   ```python
+```python
 Dokumentpfad = "IHR DOKUMENTENVERZEICHNIS/willkommen-bei-powerpoint.pptx"
 ```
 
@@ -76,7 +76,7 @@ Dokumentpfad = "IHR DOKUMENTENVERZEICHNIS/willkommen-bei-powerpoint.pptx"
    
    Use a context manager to ensure resources are managed efficiently:
 
-   ```python
+```python
 with slides.Presentation(document_path) as presentation:
     # Proceed to manipulate slides
 ```
@@ -85,7 +85,7 @@ with slides.Presentation(document_path) as presentation:
    
    Greifen Sie auf Folien über ihren Index zu, beginnend bei Null für die erste Folie:
 
-   ```python
+```python
 Folie = Präsentation.Folien[0]
 return slide # Slide Objekt kann nun für weitere Operationen verwendet werden
 ```
@@ -98,7 +98,7 @@ Creating a new PowerPoint presentation allows you to start with a fresh file and
 #### Implementation Steps
 1. **Define Output Path**
    
-   ```python
+```python
 output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
 ```
 
@@ -106,7 +106,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
    
    Verwenden Sie die `Presentation` Klasse zum Erstellen einer neuen Präsentationsinstanz:
 
-   ```python
+```python
 mit slides.Presentation() als Präsentation:
     # Fügen Sie hier Folien oder Inhalte hinzu
 ```
@@ -115,7 +115,7 @@ mit slides.Presentation() als Präsentation:
    
    Utilize predefined layouts for adding blank slides:
 
-   ```python
+```python
 blank_slide_layout = presentation.layout_slides.get_by_type(slides.SlideLayoutType.BLANK)
 presentation.slides.add_empty_slide(blank_slide_layout)
 ```
@@ -124,7 +124,7 @@ presentation.slides.add_empty_slide(blank_slide_layout)
    
    Speichern Sie Ihre neue Präsentation am gewünschten Ort:
 
-   ```python
+```python
 Präsentation.Speichern(Ausgabepfad, Folien.Export.Speicherformat.PPTX)
 ```
 
@@ -136,7 +136,7 @@ Adding text to a slide is crucial for delivering content effectively in presenta
 #### Implementation Steps
 1. **Define Input and Output Paths**
    
-   ```python
+```python
 input_path = "YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx"
 output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
 ```
@@ -145,7 +145,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
    
    Verwenden Sie einen Kontextmanager für eine effiziente Ressourcenverwaltung:
 
-   ```python
+```python
 mit slides.Presentation(input_path) als Präsentation:
     Folie = Präsentation.Folien[0]
 ```
@@ -154,7 +154,7 @@ mit slides.Presentation(input_path) als Präsentation:
    
    Add and configure a text box shape:
 
-   ```python
+```python
 text_box = slide.shapes.add_auto_shape(slides.ShapeType.RECTANGLE, 100, 50, 300, 150)
 text_frame = text_box.text_frame
 text_frame.text = "Hello, Aspose.Slides!"
@@ -164,7 +164,7 @@ text_frame.text = "Hello, Aspose.Slides!"
    
    Änderungen in einer neuen Datei speichern:
 
-   ```python
+```python
 Präsentation.Speichern(Ausgabepfad, Folien.Export.Speicherformat.PPTX)
 ```
 

@@ -77,7 +77,7 @@ Bu özellik, klonlanmış bir sunumun slayt boyutlarını kaynak sunumdakilerle 
 1. **Kaynak Sunumunu Yükle:**
    Özelliklerine ve içeriğine erişmek için orijinal sunum dosyanızı yükleyin.
    
-   ```python
+```python
 data_dir = "BELGE_DİZİNİNİZ/"
 out_dir = "ÇIKTI_DİZİNİNİZ/"
 
@@ -89,7 +89,7 @@ slides.Presentation(data_dir + "welcome-to-powerpoint.pptx") ile sunum olarak:
 2. **Create an Auxiliary Presentation:**
    This is where you'll clone your slides.
 
-   ```python
+```python
 with slides.Presentation() as aux_presentation:
     ...
 ```
@@ -97,7 +97,7 @@ with slides.Presentation() as aux_presentation:
 3. **Slayt Boyutunu Ayarla:**
    Yardımcı sunumun slayt boyutunu kaynak sunumla eşleştirin.
    
-   ```python
+```python
 slayt = sunum.slaytlar[0]
 aux_sunum.slayt_boyutu.boyutu_ayarla(
     sunum.slayt_boyutu.tür,
@@ -108,7 +108,7 @@ aux_sunum.slayt_boyutu.boyutu_ayarla(
 4. **Clone and Modify Slides:**
    Clone a specific slide to the new presentation.
 
-   ```python
+```python
 # Clone the first slide from original to auxiliary presentation
 aux_presentation.slides.insert_clone(0, slide)
 

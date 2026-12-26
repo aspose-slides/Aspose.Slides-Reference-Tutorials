@@ -98,6 +98,7 @@ Mari kita telusuri langkah-langkah untuk membuat dan menambahkan bagan ke presen
 1. **Ringkasan**: Simpan presentasi ke file setelah menambahkan bagan.
    ```csharp
    pres.Save("YOUR_DOCUMENT_DIRECTORY\\Chart_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

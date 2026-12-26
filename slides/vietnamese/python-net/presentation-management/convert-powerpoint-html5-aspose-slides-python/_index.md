@@ -53,7 +53,7 @@ setup_aspose()
 Để mở khóa đầy đủ tính năng, hãy làm theo các bước sau:
 1. **Tải xuống Giấy phép tạm thời**Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/).
 2. **Áp dụng Giấy phép**:
-   ```python
+```python
 từ aspose.slides nhập Giấy phép
 
 định nghĩa apply_license():

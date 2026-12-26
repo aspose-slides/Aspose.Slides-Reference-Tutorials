@@ -111,6 +111,7 @@ effect.timing.rewind = True
 Uložte změny do nového souboru.
 ```python
 # Uložte upravenou prezentaci\presentation.save(VÁŠ_VÝSTUPNÍ_ADRESÁŘ + "AnimationRewind-out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

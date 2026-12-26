@@ -60,7 +60,7 @@ OLE 프레임을 계산하여 콘텐츠 구성을 평가하고 수정을 준비�
 ##### 구현 단계
 1. **Aspose.Slides 가져오기**: 라이브러리를 가져왔는지 확인하세요.
 2. **함수 정의**:
-   ```python
+```python
 def get_ole_object_frame_count(슬라이드_컬렉션):
     ole_frames_count, empty_ole_frames_count = 0, 0
     
@@ -92,7 +92,7 @@ Streamline your presentation by deleting all embedded binaries upon loading the 
 ##### Implementation Steps
 1. **Set Load Options**:
    Configure load options to delete binaries automatically.
-   ```python
+```python
 def delete_embedded_binary_objects():
     load_options = slides.LoadOptions()
     load_options.delete_embedded_binary_objects = True

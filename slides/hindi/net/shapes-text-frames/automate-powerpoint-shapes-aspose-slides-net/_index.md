@@ -125,6 +125,7 @@ dynamic shape = pres.Slides[0].Shapes[0];
 foreach (var adj in shape.Adjustments)
 {
     // उदाहरण: Console.WriteLine("\ बिंदु {0} के लिए प्रकार \"{1}\"\ है
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

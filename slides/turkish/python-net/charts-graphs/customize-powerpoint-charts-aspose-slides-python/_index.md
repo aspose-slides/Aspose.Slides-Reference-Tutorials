@@ -68,7 +68,7 @@ Bu özellik, grafiğinizin açıklama metninin yazı tipi boyutunu ayarlamanıza
    
    Sunum slaydınıza belirli bir konumda ve boyutta bir grafik ekleyin.
    
-   ```python
+```python
 sınıf PresentationExample(SunumÖrneği):
     def add_chart(self):
         slides.Presentation() ile pres:
@@ -81,7 +81,7 @@ sınıf PresentationExample(SunumÖrneği):
    
    Adjust the font size of the legend to improve legibility.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def customize_legend(self):
         with slides.Presentation() as pres:
@@ -97,7 +97,7 @@ class PresentationExample(PresentationExample):
    
    Değişikliklerinizin uygulandığından emin olmak için değişiklikleri kaydedin.
    
-   ```python
+```python
 sınıf PresentationExample(SunumÖrneği):
     def save_presentation(self, dosya_yolu):
         slides.Presentation() ile pres:
@@ -120,7 +120,7 @@ Customizing the vertical axis range allows you to better control how data is dis
    
    Similar to setting up for legend customization, start by adding your chart.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def add_chart(self):
         with slides.Presentation() as pres:
@@ -133,7 +133,7 @@ class PresentationExample(PresentationExample):
    
    Dikey eksen için özel minimum ve maksimum değerler ayarlayın.
    
-   ```python
+```python
 sınıf PresentationExample(SunumÖrneği):
     def özelleştir_eksen(kendi):
         slides.Presentation() ile pres:
@@ -153,7 +153,7 @@ sınıf PresentationExample(SunumÖrneği):
    
    Ensure your changes are stored.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def save_presentation(self, file_path):
         with slides.Presentation() as pres:

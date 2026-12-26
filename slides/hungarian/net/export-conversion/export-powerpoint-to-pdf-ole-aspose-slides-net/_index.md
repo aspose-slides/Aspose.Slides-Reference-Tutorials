@@ -92,6 +92,7 @@ pdfOptions.EmbedFullFonts = true; // Biztosítja a betűtípusok beágyazását 
 ```csharp
 // Mentse el a prezentációt PDF formátumban OLE-adatokkal.
 presentation.Save(outFilePath + "ExportedPresentation.pdf\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -60,7 +60,7 @@ Cuente los marcos OLE para evaluar la composición del contenido y prepararse pa
 ##### Pasos de implementación
 1. **Importar Aspose.Slides**:Asegúrese de que la biblioteca esté importada.
 2. **Definir la función**:
-   ```python
+```python
 def get_ole_object_frame_count(colección_de_diapositivas):
     recuento_de_marcos_ole, recuento_de_marcos_ole_vacíos = 0, 0
     
@@ -92,7 +92,7 @@ Streamline your presentation by deleting all embedded binaries upon loading the 
 ##### Implementation Steps
 1. **Set Load Options**:
    Configure load options to delete binaries automatically.
-   ```python
+```python
 def delete_embedded_binary_objects():
     load_options = slides.LoadOptions()
     load_options.delete_embedded_binary_objects = True

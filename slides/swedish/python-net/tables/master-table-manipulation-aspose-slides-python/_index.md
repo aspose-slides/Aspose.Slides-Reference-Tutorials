@@ -139,6 +139,7 @@ Spara slutligen din ändrade presentation i en angiven katalog.
 ```python
 # Spara presentationen
 presentation.save("YOUR_OUTPUT_DIRECTORY/tables_clone_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

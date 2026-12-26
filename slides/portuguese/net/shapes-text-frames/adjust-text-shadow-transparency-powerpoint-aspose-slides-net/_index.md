@@ -82,6 +82,7 @@ Este recurso permite ajustar a opacidade de um efeito de sombra aplicado ao text
 Carregue seu arquivo do PowerPoint usando o Aspose.Slides para .NET.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

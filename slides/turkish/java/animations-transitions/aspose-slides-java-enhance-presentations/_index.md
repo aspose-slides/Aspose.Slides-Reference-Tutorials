@@ -132,7 +132,7 @@ Java Development Kit (JDK) 16 veya daha yenisi önerilir çünkü örnekler `jdk
 1. **Kütüphaneyi kur** – Maven veya Gradle kullanın, ya da doğrudan [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/) adresinden indirin.  
 2. **Lisans edinimi** – [Temporary License](https://purchase.aspose.com/temporary-license/) adresinden ücretsiz deneme alın ve üretim iş yükleri için [Purchase Aspose.Slides](https://purchase.aspose.com/buy) adresinden tam lisansa geçin.  
 3. **Temel başlatma** – yeni bir `Presentation` nesnesi oluşturun ve gerektiğinde slaytları yükleyin veya oluşturun.  
-   ```java
+```java
 import com.aspose.slides.*;
 
 Presentation pres = new Presentation();

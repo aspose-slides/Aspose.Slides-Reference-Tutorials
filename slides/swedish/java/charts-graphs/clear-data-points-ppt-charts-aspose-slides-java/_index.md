@@ -145,7 +145,7 @@ För att rensa diagramdatapunkter, öppna PPTX‑filen med `new Presentation("in
 ### Steg‑för‑steg‑implementering
 
 1. **Läs in presentationen** – skapa en `Presentation`‑instans som pekar på din källfil.  
-   ```xml
+```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -155,12 +155,12 @@ För att rensa diagramdatapunkter, öppna PPTX‑filen med `new Presentation("in
 ```
 
 2. **Åtkomst till bilden och diagrammet** – hämta bilden (vanligtvis index 0) och kasta den första formen till `IChart`.  
-   ```gradle
+```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
 3. **Iterera genom målserien** – välj den serie du vill rensa (t.ex. `chart.getChartData().getSeries().get_Item(0)`) och loopa över dess datapunkter, sätt både X‑ och Y‑cellvärden till `null`.  
-   ```java
+```java
 import com.aspose.slides.*;
 
 public class ChartManipulation {

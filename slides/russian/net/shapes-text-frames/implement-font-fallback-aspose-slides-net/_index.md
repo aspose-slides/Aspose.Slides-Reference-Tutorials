@@ -114,6 +114,7 @@ uint endUnicodeIndexEmoji = 0x1F64F;   // Конец диапазона эмод
 ##### Шаг 2: Создайте резервное правило
 ```csharp
 string[] fontNamesEmoji = { "Segoe UI Emoji, Segoe UI Symbol\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

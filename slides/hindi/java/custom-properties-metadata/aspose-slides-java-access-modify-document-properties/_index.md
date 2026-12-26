@@ -110,7 +110,7 @@ Aspose.Slides को बिना किसी सीमा के पूर्�
 
 2. **बूलियन गुण संशोधित करें**
    - दस्तावेज़ सेटिंग बदलें जैसे `setLinksUpToDate`.
-   ```java
+```java
 documentProperties.setLinksUpToDate(सत्य);
 ``` 
 

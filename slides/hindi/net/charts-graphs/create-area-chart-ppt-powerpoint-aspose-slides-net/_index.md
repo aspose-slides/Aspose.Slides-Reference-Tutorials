@@ -89,13 +89,13 @@ chart.ValidateChartLayout();
 डेटा प्रतिनिधित्व के लिए अक्ष मानों को समझना महत्वपूर्ण है। यहां बताया गया है कि आप उन्हें कैसे प्राप्त कर सकते हैं:
 1. **ऊर्ध्वाधर अक्ष मान प्राप्त करें:**
    ऊर्ध्वाधर अक्ष से अधिकतम और न्यूनतम मान प्राप्त करें।
-   ```csharp
+```csharp
 डबल अधिकतम मान = चार्ट.Axes.VerticalAxis.ActualMaxValue;
 डबल न्यूनतम मान = चार्ट.Axes.VerticalAxis.ActualMinValue;
 ```
 2. **Get Horizontal Axis Scales:**
    Obtain major and minor unit scales for horizontal axis adjustment.
-   ```csharp
+```csharp
 double majorUnit = chart.Axes.HorizontalAxis.ActualMajorUnit;
 double minorUnit = chart.Axes.HorizontalAxis.ActualMinorUnit;
 ```

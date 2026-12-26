@@ -103,6 +103,7 @@ Met deze functie kunt u metadata uit presentaties ophalen zonder dat u een wacht
    ```java
    // Het presentatiebestand openen met de opgegeven laadopties
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -109,6 +109,7 @@ Na koniec zapisz prezentację w określonym katalogu:
 
 ```python
 # Zapisz prezentację za pomocą SmartArt\presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_organization_chart_layout_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

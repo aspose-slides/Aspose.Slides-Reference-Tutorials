@@ -104,6 +104,7 @@ Enfin, enregistrez votre présentation au format TIFF :
 ```python
         # Spécifiez le répertoire de sortie et le nom du fichier
         pres.save("YOUR_OUTPUT_DIRECTORY/convert_to_tiff_custom_size_out.tiff\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

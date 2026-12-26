@@ -103,6 +103,7 @@ public class SlideInitialization {
    ```java
    // فتح ملف العرض التقديمي باستخدام خيارات التحميل المحددة
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

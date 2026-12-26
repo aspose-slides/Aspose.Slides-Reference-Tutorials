@@ -110,7 +110,7 @@ Menyesuaikan properti boolean sangat penting untuk menjaga integritas presentasi
 
 2. **Ubah Properti Boolean**
    - Ubah pengaturan dokumen seperti `setLinksUpToDate`.
-   ```java
+```java
 documentProperties.setLinksUpToDate(benar);
 ``` 
 

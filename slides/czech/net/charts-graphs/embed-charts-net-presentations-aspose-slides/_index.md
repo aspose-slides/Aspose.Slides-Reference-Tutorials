@@ -98,6 +98,7 @@ Pojďme si projít kroky k vytvoření a přidání grafu do prezentace.
 1. **Přehled**: Po přidání grafu uložte prezentaci do souboru.
    ```csharp
    pres.Save("YOUR_DOCUMENT_DIRECTORY\\Chart_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

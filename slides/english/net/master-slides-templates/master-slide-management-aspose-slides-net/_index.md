@@ -133,6 +133,7 @@ This feature guides you through creating a blank slide and appending it to your 
    Ensure your changes are saved:
    ```csharp
    pres.Save(dataDir + "/ModifiedPresentation.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

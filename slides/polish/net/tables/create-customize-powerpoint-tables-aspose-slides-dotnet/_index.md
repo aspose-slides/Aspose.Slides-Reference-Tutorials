@@ -126,6 +126,7 @@ Na koniec zapisz prezentację do pliku na dysku. Ten krok zapewnia zachowanie ws
 ```csharp
 // Zapisz prezentację pod określoną nazwą pliku i w określonym formacie.
 pres.Save("StandardTables_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

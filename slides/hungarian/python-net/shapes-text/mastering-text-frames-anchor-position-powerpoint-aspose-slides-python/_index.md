@@ -147,6 +147,7 @@ Végül mentse el a prezentációt a kívánt helyre:
 
 ```python
 # Adja meg a kimeneti könyvtárat, és mentse el a presentation\presentation.save("A_KIMENETI_KÖNYVTÁRA/text_set_anchor_text_out.pptx\ fájlt.
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

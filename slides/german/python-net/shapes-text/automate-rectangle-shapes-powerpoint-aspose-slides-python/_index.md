@@ -89,6 +89,7 @@ Als Nächstes wenden wir eine Formatierung auf unsere Rechteckform an, einschlie
    Speichern Sie die Präsentation abschließend in einer Datei.
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

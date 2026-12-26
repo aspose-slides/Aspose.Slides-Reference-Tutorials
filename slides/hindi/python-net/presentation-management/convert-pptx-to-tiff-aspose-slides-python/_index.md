@@ -85,6 +85,7 @@ Aspose का उपयोग करके प्रस्तुति को TI
 
 ```python
 presentation.save(output_directory + "convert_to_tiff_out.tiff\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

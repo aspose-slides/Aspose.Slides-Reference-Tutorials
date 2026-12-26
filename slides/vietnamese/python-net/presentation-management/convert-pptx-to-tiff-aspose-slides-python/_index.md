@@ -85,6 +85,7 @@ Chuyển đổi và lưu bản trình bày thành định dạng TIFF bằng Asp
 
 ```python
 presentation.save(output_directory + "convert_to_tiff_out.tiff\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

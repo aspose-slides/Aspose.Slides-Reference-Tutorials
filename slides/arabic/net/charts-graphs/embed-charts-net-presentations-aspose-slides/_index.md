@@ -98,6 +98,7 @@ using Aspose.Slides;
 1. **ملخص**:احفظ العرض التقديمي في ملف بعد إضافة الرسم البياني.
    ```csharp
    pres.Save("YOUR_DOCUMENT_DIRECTORY\\Chart_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

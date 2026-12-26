@@ -125,6 +125,7 @@ public override void WriteFont(
     generator.AddHtml($"font-family: '{fontName}'; ");
     generator.AddHtml($"src: url('{path}');");
     generator.AddHtml(\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

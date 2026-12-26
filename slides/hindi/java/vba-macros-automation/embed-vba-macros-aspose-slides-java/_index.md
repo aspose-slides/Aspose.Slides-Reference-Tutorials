@@ -107,6 +107,7 @@ import com.aspose.slides.*;
 // मानक OLE प्रकार लाइब्रेरी संदर्भ को परिभाषित करें और जोड़ें
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

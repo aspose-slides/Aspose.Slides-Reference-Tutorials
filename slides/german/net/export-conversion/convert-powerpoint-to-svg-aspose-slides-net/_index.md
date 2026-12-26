@@ -98,6 +98,7 @@ Erstellen Sie einen Dateistream, um den Folieninhalt in eine SVG-Datei zu schrei
 
 ```csharp
 using (FileStream svgStream = new FileStream(dataDir + "/pptxFileName.svg\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

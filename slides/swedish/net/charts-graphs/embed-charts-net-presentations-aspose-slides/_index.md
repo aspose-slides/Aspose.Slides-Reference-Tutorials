@@ -98,6 +98,7 @@ Nu går vi igenom stegen för att skapa och lägga till ett diagram i din presen
 1. **Översikt**Spara presentationen till en fil efter att du har lagt till diagrammet.
    ```csharp
    pres.Save("YOUR_DOCUMENT_DIRECTORY\\Chart_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

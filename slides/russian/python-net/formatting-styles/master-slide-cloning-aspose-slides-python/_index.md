@@ -77,7 +77,7 @@ presentation = slides.Presentation()
 1. **Загрузите исходную презентацию:**
    Загрузите исходный файл презентации, чтобы получить доступ к его свойствам и содержимому.
    
-   ```python
+```python
 data_dir = "ВАШ_КАТАЛОГ_ДОКУМЕНТОВ/"
 out_dir = "ВАШ_ВЫХОДНОЙ_КАТАЛОГ/"
 
@@ -89,7 +89,7 @@ out_dir = "ВАШ_ВЫХОДНОЙ_КАТАЛОГ/"
 2. **Create an Auxiliary Presentation:**
    This is where you'll clone your slides.
 
-   ```python
+```python
 with slides.Presentation() as aux_presentation:
     ...
 ```
@@ -97,7 +97,7 @@ with slides.Presentation() as aux_presentation:
 3. **Установить размер слайда:**
    Сопоставьте размер слайда вспомогательной презентации с размером слайда источника.
    
-   ```python
+```python
 слайд = презентация.слайды[0]
 вспомогательная_презентация.размер_слайда.установка_размера(
     презентация.размер_слайда.тип,
@@ -108,7 +108,7 @@ with slides.Presentation() as aux_presentation:
 4. **Clone and Modify Slides:**
    Clone a specific slide to the new presentation.
 
-   ```python
+```python
 # Clone the first slide from original to auxiliary presentation
 aux_presentation.slides.insert_clone(0, slide)
 

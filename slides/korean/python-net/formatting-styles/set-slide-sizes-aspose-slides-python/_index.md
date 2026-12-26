@@ -71,7 +71,7 @@ license.set_license("path_to_your_license.lic")
 2. **프레젠테이션 로드**:
    문서와 출력 파일의 경로를 지정하세요.
    
-   ```python
+```python
 document_path = '문서 디렉토리/welcome-to-powerpoint.pptx'
 출력 경로 = '출력 디렉토리/레이아웃_슬라이드_크기_스케일_아웃.pptx'
 ```

@@ -68,7 +68,7 @@ Tato funkce zlepšuje čitelnost tím, že umožňuje upravit velikost písma te
    
    Přidejte graf na snímek prezentace na zadané pozici a s určeným rozměrem.
    
-   ```python
+```python
 třída PrezentacePříklad(PrezentacePříklad):
     def add_chart(self):
         s příkazem slides.Presentation() jako prezentací:
@@ -81,7 +81,7 @@ třída PrezentacePříklad(PrezentacePříklad):
    
    Adjust the font size of the legend to improve legibility.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def customize_legend(self):
         with slides.Presentation() as pres:
@@ -97,7 +97,7 @@ class PresentationExample(PresentationExample):
    
    Uložte změny, aby se vaše úpravy projevily.
    
-   ```python
+```python
 třída PrezentacePříklad(PrezentacePříklad):
     def uložit_prezentaci(self, cesta_k_souboru):
         s příkazem slides.Presentation() jako prezentací:
@@ -120,7 +120,7 @@ Customizing the vertical axis range allows you to better control how data is dis
    
    Similar to setting up for legend customization, start by adding your chart.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def add_chart(self):
         with slides.Presentation() as pres:
@@ -133,7 +133,7 @@ class PresentationExample(PresentationExample):
    
    Nastavte vlastní minimální a maximální hodnoty pro svislou osu.
    
-   ```python
+```python
 třída PrezentacePříklad(PrezentacePříklad):
     def přizpůsobit_axi(self):
         s příkazem slides.Presentation() jako prezentací:
@@ -153,7 +153,7 @@ třída PrezentacePříklad(PrezentacePříklad):
    
    Ensure your changes are stored.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def save_presentation(self, file_path):
         with slides.Presentation() as pres:

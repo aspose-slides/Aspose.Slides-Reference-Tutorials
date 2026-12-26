@@ -71,7 +71,7 @@ Trong phần này, chúng tôi sẽ hướng dẫn các bước để thiết l�
 2. **Tải bài thuyết trình của bạn**:
    Chỉ định đường dẫn đến tài liệu và tệp đầu ra của bạn.
    
-   ```python
+```python
 document_path = 'THƯ MỤC TÀI LIỆU CỦA BẠN/chào mừng đến với powerpoint.pptx'
 output_path = 'THƯ MỤC ĐẦU RA CỦA BẠN/layout_slide_size_scale_out.pptx'
 ```

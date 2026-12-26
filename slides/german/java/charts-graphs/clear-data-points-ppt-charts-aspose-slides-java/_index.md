@@ -145,7 +145,7 @@ Um Diagrammdatenpunkte zu löschen, öffnen Sie das PPTX mit `new Presentation("
 ### Schritt‑für‑Schritt-Implementierung
 
 1. **Laden Sie die Präsentation** – erstellen Sie eine `Presentation`‑Instanz, die auf Ihre Quelldatei verweist.  
-   ```xml
+```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -155,12 +155,12 @@ Um Diagrammdatenpunkte zu löschen, öffnen Sie das PPTX mit `new Presentation("
 ```
 
 2. **Zugriff auf Folie und Diagramm** – holen Sie die Folie (normalerweise Index 0) und casten Sie die erste Form zu `IChart`.  
-   ```gradle
+```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
 3. **Iterieren Sie durch die Zielserie** – wählen Sie die Serie aus, die Sie löschen möchten (z. B. `chart.getChartData().getSeries().get_Item(0)`) und durchlaufen Sie deren Datenpunkte, wobei Sie sowohl X‑ als auch Y‑Zellwerte auf `null` setzen.  
-   ```java
+```java
 import com.aspose.slides.*;
 
 public class ChartManipulation {

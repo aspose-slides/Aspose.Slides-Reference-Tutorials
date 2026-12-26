@@ -98,6 +98,7 @@ Crie um fluxo de arquivo para gravar o conteúdo do slide em um arquivo SVG:
 
 ```csharp
 using (FileStream svgStream = new FileStream(dataDir + "/pptxFileName.svg\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

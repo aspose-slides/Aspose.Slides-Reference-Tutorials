@@ -86,6 +86,7 @@ Tạo một đối tượng tác giả bằng cách sử dụng `CommentAuthors.
 ```csharp
 // Thêm tác giả cho các bình luận
 ICommentAuthor author1 = pres.CommentAuthors.AddAuthor("Author_1\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -77,7 +77,7 @@ Aspose.Slides for Python を使用してスライドのサイズを設定し、�
 1. **ソースプレゼンテーションを読み込みます:**
    元のプレゼンテーション ファイルをロードして、そのプロパティとコンテンツにアクセスします。
    
-   ```python
+```python
 data_dir = "ドキュメントディレクトリ/"
 out_dir = "出力ディレクトリ/"
 
@@ -89,7 +89,7 @@ out_dir = "出力ディレクトリ/"
 2. **Create an Auxiliary Presentation:**
    This is where you'll clone your slides.
 
-   ```python
+```python
 with slides.Presentation() as aux_presentation:
     ...
 ```
@@ -97,7 +97,7 @@ with slides.Presentation() as aux_presentation:
 3. **スライドのサイズを設定:**
    補助プレゼンテーションのスライドのサイズをソースのスライドのサイズに合わせます。
    
-   ```python
+```python
 スライド = プレゼンテーション.スライド[0]
 aux_presentation.slide_size.set_size()
     プレゼンテーション.スライドサイズ.タイプ、
@@ -108,7 +108,7 @@ aux_presentation.slide_size.set_size()
 4. **Clone and Modify Slides:**
    Clone a specific slide to the new presentation.
 
-   ```python
+```python
 # Clone the first slide from original to auxiliary presentation
 aux_presentation.slides.insert_clone(0, slide)
 

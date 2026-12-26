@@ -115,7 +115,7 @@ Adjusting boolean properties is crucial for maintaining presentation integrity o
 
 2. **Modify Boolean Properties**
    - Change document settings like `setLinksUpToDate`.
-   ```java
+```java
 documentProperties.setLinksUpToDate(true);
 ``` 
 

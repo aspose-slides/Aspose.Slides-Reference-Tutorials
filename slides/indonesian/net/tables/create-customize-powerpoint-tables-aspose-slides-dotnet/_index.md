@@ -126,6 +126,7 @@ Terakhir, simpan presentasi Anda ke dalam file di disk. Langkah ini memastikan s
 ```csharp
 // Simpan presentasi dengan nama file dan format yang ditentukan.
 pres.Save("StandardTables_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

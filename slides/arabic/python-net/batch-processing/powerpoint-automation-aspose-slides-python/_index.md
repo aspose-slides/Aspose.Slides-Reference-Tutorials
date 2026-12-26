@@ -68,7 +68,7 @@ with slides.Presentation() as presentation:
 #### خطوات التنفيذ
 1. **تحديد مسار المستند**
    
-   ```python
+```python
 مسار المستند = "دليل مستندك/welcome-to-powerpoint.pptx"
 ```
 
@@ -76,7 +76,7 @@ with slides.Presentation() as presentation:
    
    Use a context manager to ensure resources are managed efficiently:
 
-   ```python
+```python
 with slides.Presentation(document_path) as presentation:
     # Proceed to manipulate slides
 ```
@@ -85,7 +85,7 @@ with slides.Presentation(document_path) as presentation:
    
    الوصول إلى الشرائح باستخدام الفهرس الخاص بها، بدءًا من الصفر للشريحة الأولى:
 
-   ```python
+```python
 الشريحة = العرض التقديمي.الشرائح[0]
 يمكن الآن استخدام كائن الشريحة لإجراء عمليات أخرى
 ```
@@ -98,7 +98,7 @@ Creating a new PowerPoint presentation allows you to start with a fresh file and
 #### Implementation Steps
 1. **Define Output Path**
    
-   ```python
+```python
 output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
 ```
 
@@ -106,7 +106,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
    
    استخدم `Presentation` الفئة لإنشاء مثيل عرض تقديمي جديد:
 
-   ```python
+```python
 مع slides.Presentation() كعرض تقديمي:
     # أضف الشرائح أو المحتوى هنا
 ```
@@ -115,7 +115,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
    
    Utilize predefined layouts for adding blank slides:
 
-   ```python
+```python
 blank_slide_layout = presentation.layout_slides.get_by_type(slides.SlideLayoutType.BLANK)
 presentation.slides.add_empty_slide(blank_slide_layout)
 ```
@@ -124,7 +124,7 @@ presentation.slides.add_empty_slide(blank_slide_layout)
    
    احفظ العرض التقديمي الجديد في الموقع المطلوب:
 
-   ```python
+```python
 العرض التقديمي.حفظ (مسار الإخراج، الشرائح.تصدير.حفظ التنسيق.PPTX)
 ```
 
@@ -136,7 +136,7 @@ Adding text to a slide is crucial for delivering content effectively in presenta
 #### Implementation Steps
 1. **Define Input and Output Paths**
    
-   ```python
+```python
 input_path = "YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx"
 output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
 ```
@@ -145,7 +145,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
    
    استخدم مدير السياق للتعامل بكفاءة مع الموارد:
 
-   ```python
+```python
 مع slides.Presentation(input_path) كعرض تقديمي:
     الشريحة = العرض التقديمي.الشرائح[0]
 ```
@@ -154,7 +154,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
    
    Add and configure a text box shape:
 
-   ```python
+```python
 text_box = slide.shapes.add_auto_shape(slides.ShapeType.RECTANGLE, 100, 50, 300, 150)
 text_frame = text_box.text_frame
 text_frame.text = "Hello, Aspose.Slides!"
@@ -164,7 +164,7 @@ text_frame.text = "Hello, Aspose.Slides!"
    
    حفظ التغييرات في ملف جديد:
 
-   ```python
+```python
 العرض التقديمي.حفظ (مسار الإخراج، الشرائح.تصدير.حفظ التنسيق.PPTX)
 ```
 

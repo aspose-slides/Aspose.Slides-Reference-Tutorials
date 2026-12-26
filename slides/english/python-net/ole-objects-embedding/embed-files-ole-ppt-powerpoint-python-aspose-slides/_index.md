@@ -88,6 +88,7 @@ Read the binary content of the file you wish to embed. This involves opening the
 
 ```python
 test_zip_path = os.path.join("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

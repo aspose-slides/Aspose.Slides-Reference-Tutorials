@@ -347,7 +347,7 @@ Hızlı referans için sayısal değerleri yüksek‑düşük çizgileri üzerin
     for (IChartSeries ser : chart.getChartData().getSeries()) {
         ser.getLabels().getDefaultDataLabelFormat().setShowValue(true);
     }
-    ```
+```
 
 ### Yükseliş/düşüş çubuklarının dolgu rengini ayarlama
 #### Genel Bakış
@@ -368,7 +368,7 @@ Yükseliş çubuklarına yeşil, düşüş çubuklarına kırmızı dolgu verere
             ser.getFormat().getFill().getSolidFillColor().setColor(Color.DARKSEAGREEN); // Down bars in dark sea green
         }
     }
-    ```
+```
 
 ### PowerPoint dosyasını kaydetme
 #### Genel Bakış
@@ -381,7 +381,7 @@ Değişikliklerinizi yeni bir PPTX dosyasına kaydedin.
 
 ```java
     pres.save("Add_Stock_Chart.pptx", com.aspose.slides.SaveFormat.Pptx);
-    ```
+```
 
 ## Yaygın sorunlar ve hata ayıklama
 

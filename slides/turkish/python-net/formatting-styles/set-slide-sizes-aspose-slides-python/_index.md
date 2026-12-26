@@ -71,7 +71,7 @@ Bu bölümde, Aspose.Slides kullanarak slayt boyutlarını ayarlama adımların�
 2. **Sununuzu Yükleyin**:
    Belgenizin ve çıktı dosyalarınızın yolunu belirtin.
    
-   ```python
+```python
 belge_yolu = 'BELGE_DİZİNİNİZ/powerpoint'e-hoşgeldiniz.pptx'
 çıktı_yolu = 'ÇIKTI_DİZİNİNİZ/düzen_slayt_boyutu_ölçek_çıkışı.pptx'
 ```

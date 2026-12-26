@@ -134,6 +134,7 @@ Dit segment verwerkt elk gegevenspunt om het percentage van het totaal te bereke
 def save_presentation(presentation, output_directory):
     # Sla uw presentatie op met wijzigingen
     presentation.save(f"{output_directory}/charts_display_percentage_as_labels_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

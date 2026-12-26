@@ -97,6 +97,7 @@ Bu özellik, PowerPoint slaytlarınıza görsel olarak çekici SmartArt grafikle
    Son olarak sunumunuzu istediğiniz dizine kaydedin:
    ```csharp
    pres.Save(dataDir + "SimpleSmartArt_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

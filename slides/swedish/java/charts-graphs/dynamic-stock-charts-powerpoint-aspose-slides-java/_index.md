@@ -342,7 +342,7 @@ Aktivera datalabels med `chart.getChartData().getSeries().get(0).getDataPoints()
     for (IChartSeries ser : chart.getChartData().getSeries()) {
         ser.getLabels().getDefaultDataLabelFormat().setShowValue(true);
     }
-    ```
+```
 
 ### Ställ in fyllningsfärg för up/down‑staplar
 #### Översikt
@@ -363,7 +363,7 @@ Använd `chart.getUpDownBars().getUpBar().getFillFormat().setFillType(FillType.S
             ser.getFormat().getFill().getSolidFillColor().setColor(Color.DARKSEAGREEN); // Down bars in dark sea green
         }
     }
-    ```
+```
 
 ### Spara PowerPoint‑filen
 #### Översikt
@@ -376,7 +376,7 @@ Anropa `presentation.save("DynamicStockChart.pptx", SaveFormat.Pptx)` – detta 
 
 ```java
     pres.save("Add_Stock_Chart.pptx", com.aspose.slides.SaveFormat.Pptx);
-    ```
+```
 
 ## Vanliga problem och felsökning
 

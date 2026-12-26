@@ -68,7 +68,7 @@ Aspose.Slides for Python を使った具体的な機能の実装について詳�
 #### 実装手順
 1. **ドキュメントパスの定義**
    
-   ```python
+```python
 document_path = "YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx"
 ```
 
@@ -76,7 +76,7 @@ document_path = "YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx"
    
    Use a context manager to ensure resources are managed efficiently:
 
-   ```python
+```python
 with slides.Presentation(document_path) as presentation:
     # Proceed to manipulate slides
 ```
@@ -85,7 +85,7 @@ with slides.Presentation(document_path) as presentation:
    
    最初のスライドの 0 から始まるインデックスを使用してスライドにアクセスします。
 
-   ```python
+```python
 スライド = プレゼンテーション.スライド[0]
 スライドを返す # スライドオブジェクトはその後の操作に使用できるようになりました
 ```
@@ -98,7 +98,7 @@ Creating a new PowerPoint presentation allows you to start with a fresh file and
 #### Implementation Steps
 1. **Define Output Path**
    
-   ```python
+```python
 output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
 ```
 
@@ -106,7 +106,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/new-presentation.pptx"
    
    使用 `Presentation` 新しいプレゼンテーションインスタンスを作成するクラス:
 
-   ```python
+```python
 slides.Presentation() をプレゼンテーションとして使用します。
     # ここにスライドやコンテンツを追加
 ```
@@ -115,7 +115,7 @@ slides.Presentation() をプレゼンテーションとして使用します。
    
    Utilize predefined layouts for adding blank slides:
 
-   ```python
+```python
 blank_slide_layout = presentation.layout_slides.get_by_type(slides.SlideLayoutType.BLANK)
 presentation.slides.add_empty_slide(blank_slide_layout)
 ```
@@ -124,7 +124,7 @@ presentation.slides.add_empty_slide(blank_slide_layout)
    
    新しいプレゼンテーションを目的の場所に保存します。
 
-   ```python
+```python
 プレゼンテーション.save(出力パス、スライド.export.SaveFormat.PPTX)
 ```
 
@@ -136,7 +136,7 @@ Adding text to a slide is crucial for delivering content effectively in presenta
 #### Implementation Steps
 1. **Define Input and Output Paths**
    
-   ```python
+```python
 input_path = "YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx"
 output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
 ```
@@ -145,7 +145,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
    
    効率的なリソース処理にはコンテキスト マネージャーを使用します。
 
-   ```python
+```python
 プレゼンテーションとして slides.Presentation(input_path) を使用します:
     スライド = プレゼンテーション.スライド[0]
 ```
@@ -154,7 +154,7 @@ output_path = "YOUR_OUTPUT_DIRECTORY/modified-presentation.pptx"
    
    Add and configure a text box shape:
 
-   ```python
+```python
 text_box = slide.shapes.add_auto_shape(slides.ShapeType.RECTANGLE, 100, 50, 300, 150)
 text_frame = text_box.text_frame
 text_frame.text = "Hello, Aspose.Slides!"
@@ -164,7 +164,7 @@ text_frame.text = "Hello, Aspose.Slides!"
    
    変更を新しいファイルに保存します:
 
-   ```python
+```python
 プレゼンテーション.save(出力パス、スライド.export.SaveFormat.PPTX)
 ```
 

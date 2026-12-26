@@ -98,6 +98,7 @@ Nézzük meg a diagram létrehozásának és a prezentációhoz való hozzáadá
 1. **Áttekintés**: A diagram hozzáadása után mentse el a prezentációt egy fájlba.
    ```csharp
    pres.Save("YOUR_DOCUMENT_DIRECTORY\\Chart_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

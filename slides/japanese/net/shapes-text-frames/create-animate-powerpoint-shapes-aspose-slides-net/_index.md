@@ -140,6 +140,7 @@ using (Presentation presentation = new Presentation())
 {
     // プレゼンテーションをPPTX形式で指定したパスに保存します
     presentation.Save(dataDir + "presentation-out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

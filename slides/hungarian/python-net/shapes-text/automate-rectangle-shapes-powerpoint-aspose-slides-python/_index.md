@@ -89,6 +89,7 @@ Ezután formázást alkalmazunk a téglalap alakra, beleértve a kitöltőszínt
    Végül mentse el a prezentációt egy fájlba.
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

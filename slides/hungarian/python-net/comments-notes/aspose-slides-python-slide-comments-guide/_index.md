@@ -79,6 +79,7 @@ Adja meg, hogy ki írja hozzá a megjegyzést, és hol jelenjen meg a dián:
 ```python
 # Hozzászólás szerzőjének hozzáadása
 author = presentation.comment_authors.add_author("Jawad\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

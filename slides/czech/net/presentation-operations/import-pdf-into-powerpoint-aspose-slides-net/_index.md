@@ -126,6 +126,7 @@ Nakonec uložte upravenou prezentaci jako soubor PPTX:
 ```
 
 **Proč je to důležité:** Ukládání v `SaveFormat.Pptx` zajišťuje, že váš výstup je kompatibilní s aplikacemi PowerPoint.
+```
 
 ### Tipy pro řešení problémů
 

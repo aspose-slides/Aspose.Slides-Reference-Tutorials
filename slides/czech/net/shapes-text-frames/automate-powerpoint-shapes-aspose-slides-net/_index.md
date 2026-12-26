@@ -125,6 +125,7 @@ Projděte si každý bod úpravy a ukažte, jak tyto vlastnosti načíst a pří
 foreach (var adj in shape.Adjustments)
 {
     // Příklad: Console.WriteLine("\ Typ pro bod {0} je \"{1}\"\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

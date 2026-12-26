@@ -101,6 +101,7 @@ Converteer de dia met opmerkingen nu naar een afbeeldingsformaat.
 
 ```csharp
 string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

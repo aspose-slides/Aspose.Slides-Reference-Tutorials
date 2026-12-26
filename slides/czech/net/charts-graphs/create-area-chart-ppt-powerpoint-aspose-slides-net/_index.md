@@ -89,13 +89,13 @@ Tento krok zajišťuje, že všechny komponenty jsou správně zarovnány a zobr
 Pochopení hodnot os je pro reprezentaci dat klíčové. Zde je návod, jak je získat:
 1. **Získání hodnot svislé osy:**
    Získejte maximální a minimální hodnoty ze svislé osy.
-   ```csharp
+```csharp
 double maxValue = chart.Axes.VerticalAxis.ActualMaxValue;
 double minValue = chart.Axes.VerticalAxis.ActualMinValue;
 ```
 2. **Get Horizontal Axis Scales:**
    Obtain major and minor unit scales for horizontal axis adjustment.
-   ```csharp
+```csharp
 double majorUnit = chart.Axes.HorizontalAxis.ActualMajorUnit;
 double minorUnit = chart.Axes.HorizontalAxis.ActualMinorUnit;
 ```

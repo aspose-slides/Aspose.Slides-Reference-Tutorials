@@ -146,7 +146,7 @@ Tải bản trình bày của bạn, xác định biểu đồ, và đặt các 
 ### Triển khai từng bước
 
 1. **Tải bản trình bày** – tạo một thể hiện `Presentation` trỏ tới tệp nguồn của bạn.  
-   ```xml
+```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -156,12 +156,12 @@ Tải bản trình bày của bạn, xác định biểu đồ, và đặt các 
 ```
 
 2. **Truy cập slide và biểu đồ** – lấy slide (thường là chỉ mục 0) và ép kiểu hình dạng đầu tiên thành `IChart`.  
-   ```gradle
+```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
 3. **Lặp qua series mục tiêu** – chọn series bạn muốn xóa (ví dụ, `chart.getChartData().getSeries().get_Item(0)`) và lặp qua các điểm dữ liệu của nó, đặt cả giá trị ô X và Y thành `null`.  
-   ```java
+```java
 import com.aspose.slides.*;
 
 public class ChartManipulation {

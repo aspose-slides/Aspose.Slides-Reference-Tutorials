@@ -68,7 +68,7 @@ Funkcja ta zwiększa czytelność, umożliwiając dostosowanie rozmiaru czcionki
    
    Dodaj wykres do slajdu prezentacji w określonym miejscu i o określonych wymiarach.
    
-   ```python
+```python
 klasa PresentationExample(PresentationExample):
     def add_chart(self):
         ze slajdami.Presentation() jako pre:
@@ -81,7 +81,7 @@ klasa PresentationExample(PresentationExample):
    
    Adjust the font size of the legend to improve legibility.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def customize_legend(self):
         with slides.Presentation() as pres:
@@ -97,7 +97,7 @@ class PresentationExample(PresentationExample):
    
    Zapisz zmiany, aby mieć pewność, że zostaną zastosowane.
    
-   ```python
+```python
 klasa PresentationExample(PresentationExample):
     def save_presentation(self, ścieżka_pliku):
         ze slajdami.Presentation() jako pre:
@@ -120,7 +120,7 @@ Customizing the vertical axis range allows you to better control how data is dis
    
    Similar to setting up for legend customization, start by adding your chart.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def add_chart(self):
         with slides.Presentation() as pres:
@@ -133,7 +133,7 @@ class PresentationExample(PresentationExample):
    
    Ustaw niestandardowe wartości minimalne i maksymalne dla osi pionowej.
    
-   ```python
+```python
 klasa PresentationExample(PresentationExample):
     def customize_axis(self):
         ze slajdami.Presentation() jako pre:
@@ -153,7 +153,7 @@ klasa PresentationExample(PresentationExample):
    
    Ensure your changes are stored.
    
-   ```python
+```python
 class PresentationExample(PresentationExample):
     def save_presentation(self, file_path):
         with slides.Presentation() as pres:

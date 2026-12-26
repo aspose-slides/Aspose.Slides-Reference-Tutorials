@@ -89,6 +89,7 @@ Nästa steg är att formatera vår rektangel, inklusive fyllningsfärg och linje
    Slutligen, spara presentationen till en fil.
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -82,6 +82,7 @@ Funkcja ta umożliwia kompresję obrazów w prezentacji programu PowerPoint popr
 - Zacznij od załadowania pliku PowerPoint do Aspose.Slides `Presentation` obiekt.
 ```csharp
 string presentationName = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

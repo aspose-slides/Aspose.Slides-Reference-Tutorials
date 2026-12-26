@@ -110,7 +110,7 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 
 2. **修改布林屬性**
    - 更改文檔設置，例如 `setLinksUpToDate`。
-   ```java
+```java
 documentProperties.setLinksUpToDate（true）；
 ``` 
 

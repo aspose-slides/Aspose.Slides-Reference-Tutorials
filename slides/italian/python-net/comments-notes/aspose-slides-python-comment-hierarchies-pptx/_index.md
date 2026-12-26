@@ -56,7 +56,7 @@ Dopo aver installato la libreria, è possibile ottenere una licenza temporanea p
 - Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/).
 - Compila il modulo di richiesta e ricevi il tuo file di licenza.
 - Applica la licenza nel tuo script come segue:
-  ```python
+```python
 importa aspose.slides come diapositive
 
 # Carica la licenza

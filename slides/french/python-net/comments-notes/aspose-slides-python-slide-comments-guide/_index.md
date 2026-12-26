@@ -79,6 +79,7 @@ Définissez qui ajoute le commentaire et où il apparaîtra sur la diapositive 
 ```python
 # Ajouter un commentaire auteur
 author = presentation.comment_authors.add_author("Jawad\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

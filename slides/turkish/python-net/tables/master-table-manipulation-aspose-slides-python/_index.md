@@ -139,6 +139,7 @@ Son olarak, değiştirdiğiniz sununuzu belirtilen dizine kaydedin.
 ```python
 # Sunumu kaydet
 presentation.save("YOUR_OUTPUT_DIRECTORY/tables_clone_out.pptx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

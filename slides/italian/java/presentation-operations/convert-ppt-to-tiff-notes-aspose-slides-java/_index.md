@@ -99,6 +99,7 @@ Carica il tuo file PowerPoint in un `Presentation` oggetto e salvarlo come immag
 Presentation presentation = new Presentation(dataDir + "/NotesFile.pptx");
 try {
     presentation.save(outputDir + "/Notes_In_Tiff_out.tiff\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

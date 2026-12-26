@@ -99,7 +99,7 @@ Esta función permite duplicar una diapositiva de un archivo de PowerPoint e ins
    
    Utilice el `insert_clone` método para duplicar una diapositiva específica de la presentación de origen en la posición deseada en el destino:
    
-   ```python
+```python
 def insert_cloned_slide(destino, fuente, índice):
     colección_de_diapositivas = destino.diapositivas
     # Insertar la segunda diapositiva de la fuente en el índice 1 del destino
